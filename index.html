@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolarMei · Plug into the sun — l'énergie solaire pilotée</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+   <a class="brand" href="#top"><img src="images/img1.png" alt="SolarMei"></a>
+   <button type="button" class="cartbtn" onclick="smOpenPanier()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg><span id="cartLabel">Panier</span><span class="cartn" id="cartCount">0</span></button><button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+   <nav class="nav-links" id="navlinks">
+     <a href="#catalogue" data-i18n="nav.cat"></a>
+     <a href="#app" data-i18n="nav.app"></a>
+     <a href="#usages" data-i18n="nav.usages"></a>
+     <a href="#simulations" data-i18n="nav.sim"></a>
+     <a href="#markets" data-i18n="nav.markets"></a>
+     <a href="#faq" data-i18n="nav.faq"></a>
+     <div class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button><button data-lang="ar" lang="ar">العربية</button></div>
+     <a href="#cta" class="btn btn--primary btn--sm" data-i18n="nav.cta"></a>
+   </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero hero--cover">
+ <img class="hero-bg" src="https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Champ de panneaux solaires sous ciel dégagé">
+ <div class="hero-ov"></div>
+ <div class="wrap">
+   <div class="hero-copy">
+     <div class="eyebrow" data-i18n="hero.eyebrow"></div>
+     <h1 data-i18n="hero.title"></h1>
+     <p class="lead" data-i18n="hero.lead"></p>
+     <div class="hero-cta">
+       <a href="#catalogue" class="btn btn--primary" data-i18n="hero.cta1"></a>
+       <a href="#app" class="btn btn--ghost btn--onphoto" data-i18n="hero.cta2"></a>
+     </div>
+     <p class="hero-tag" data-i18n="hero.tagline"></p>
+   </div>
+ </div>
+</section>
+
+<section class="roi" id="roi">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="roi.eyebrow"></div>
+     <h2 data-i18n="roi.title"></h2>
+     <p class="lead" data-i18n="roi.lead"></p>
+   </div>
+   <div class="grid-roi">
+     <div class="roi-c reveal"><div class="roi-n" data-i18n="roi.s1.n"></div><div class="roi-u" data-i18n="roi.s1.u"></div><div class="roi-t" data-i18n="roi.s1.t"></div></div>
+     <div class="roi-c g reveal"><div class="roi-n" data-i18n="roi.s2.n"></div><div class="roi-u" data-i18n="roi.s2.u"></div><div class="roi-t" data-i18n="roi.s2.t"></div></div>
+     <div class="roi-c g reveal"><div class="roi-n" data-i18n="roi.s3.n"></div><div class="roi-u" data-i18n="roi.s3.u"></div><div class="roi-t" data-i18n="roi.s3.t"></div></div>
+     <div class="roi-c reveal"><div class="roi-n" data-i18n="roi.s4.n"></div><div class="roi-u" data-i18n="roi.s4.u"></div><div class="roi-t" data-i18n="roi.s4.t"></div></div>
+   </div>
+ </div>
+</section>
+
+<section class="cat" id="catalogue">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" id="catEyebrow"></div>
+     <h2 id="catTitle"></h2>
+     <p class="lead" id="catLead"></p>
+   </div>
+   <div class="cat-foyer" id="catFoyer"></div>
+   <div class="grid-prod" id="catGrid"></div>
+   <p class="cat-note" id="catNote"></p>
+ </div>
+</section>
+
+<div class="pmodal" id="pmodal" onclick="if(event.target===this)smCloseProd()">
+ <div class="pm-box">
+   <button type="button" class="pm-x" onclick="smCloseProd()" aria-label="Fermer">&times;</button>
+   <span class="pm-badge" id="pmBadge"></span>
+   <div class="pm-brand" id="pmBrand"></div>
+   <h3 class="pm-name" id="pmName"></h3>
+   <div id="pmBody"></div>
+   <div class="pm-cta">
+     <button type="button" class="btn btn--primary" id="pmAdd"></button>
+     <button type="button" class="btn btn--ghost" id="pmCall" onclick="smCloseProd();smOpenPanier()"></button>
+   </div>
+ </div>
+</div>
+
+<div class="cart" id="cart" onclick="if(event.target===this)smClosePanier()">
+ <div class="cart-box">
+   <button type="button" class="pm-x" onclick="smClosePanier()" aria-label="Fermer">&times;</button>
+   <h3 class="cart-h" id="cartTitle"></h3>
+   <div id="cartItems"></div>
+   <form class="cart-form" id="cartForm" onsubmit="smCartSubmit(event)">
+     <label><span data-l="nom"></span><input type="text" name="nom" required></label>
+     <label><span data-l="tel"></span><input type="tel" name="tel" required placeholder="+216 " pattern="[+0-9 ]{8,}"></label>
+     <label><span data-l="gouv"></span><select name="gouv" required></select></label>
+     <label><span data-l="usage"></span><textarea name="usage"></textarea></label>
+     <button type="submit" class="btn btn--primary" id="cartSend"></button>
+     <div class="cart-ok" id="cartOk"></div>
+   </form>
+ </div>
+</div>
+
+
+
+<section class="showcase" id="showcase">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow">En situation</div>
+     <h2>Le solaire, chez vous et sur votre terrain.</h2>
+   </div>
+   <div class="show-grid">
+     <div>
+       <img class="show-img" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1100&q=72" alt="Installation solaire agricole en plein champ" loading="lazy">
+       <p class="show-cap"><span class="dotc"></span>Solaire agricole · pompage &amp; irrigation</p>
+     </div>
+     <div>
+       <img class="show-img" src="https://images.unsplash.com/photo-1611365892117-00ac5ef43c90?w=1100&q=72" alt="Toiture solaire résidentielle et commerce" loading="lazy">
+       <p class="show-cap"><span class="dotc"></span>Toiture résidentielle &amp; commerce</p>
+     </div>
+   </div>
+ </div>
+</section>
+
+<section class="app" id="app">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="app.eyebrow"></div>
+     <h2 data-i18n="app.title"></h2>
+     <p class="lead" data-i18n="app.lead"></p>
+   </div>
+   <div class="grid-feat"><div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg></span><h4 data-i18n="app.f1.t"></h4><p data-i18n="app.f1.p"></p></div>
+<div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3 18a9 9 0 1 1 18 0"/></svg></span><h4 data-i18n="app.f2.t"></h4><p data-i18n="app.f2.p"></p></div>
+<div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.8A3.5 3.5 0 0 0 6 18z"/></svg></span><h4 data-i18n="app.f3.t"></h4><p data-i18n="app.f3.p"></p></div>
+<div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg></span><h4 data-i18n="app.f4.t"></h4><p data-i18n="app.f4.p"></p></div>
+<div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span><h4 data-i18n="app.f5.t"></h4><p data-i18n="app.f5.p"></p></div>
+<div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><h4 data-i18n="app.f6.t"></h4><p data-i18n="app.f6.p"></p></div></div>
+ </div>
+</section>
+
+<section class="usages" id="usages">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="usages.eyebrow"></div>
+     <h2 data-i18n="usages.title"></h2>
+   </div>
+   <div class="grid-use"><div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span><div><h4 data-i18n="u.clim.t"></h4><p data-i18n="u.clim.p"></p></div></div>
+<div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span><div><h4 data-i18n="u.foyer.t"></h4><p data-i18n="u.foyer.p"></p></div></div>
+<div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span><div><h4 data-i18n="u.admin.t"></h4><p data-i18n="u.admin.p"></p></div></div>
+<div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><div><h4 data-i18n="u.pompage.t"></h4><p data-i18n="u.pompage.p"></p></div></div>
+<div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2"/><path d="M3 11c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2"/></svg></span><div><h4 data-i18n="u.irrig.t"></h4><p data-i18n="u.irrig.p"></p></div></div>
+<div class="use reveal"><span class="use-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8c-1-3 2-4 3-2M19 8c1-3-2-4-3-2"/><path d="M5 8c0 4 3 8 7 8s7-4 7-8z"/><circle cx="9.5" cy="11" r="1"/><circle cx="14.5" cy="11" r="1"/></svg></span><div><h4 data-i18n="u.betail.t"></h4><p data-i18n="u.betail.p"></p></div></div></div>
+ </div>
+</section>
+
+<section class="sims" id="simulations">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="sim.eyebrow"></div>
+     <h2 data-i18n="sim.title"></h2>
+     <p class="lead" data-i18n="sim.lead"></p>
+   </div>
+   <div class="grid-sim">
+     <div class="sim reveal">
+       <div class="sim-top"><span class="sim-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span><h4 data-i18n="sim.menage.t"></h4></div>
+       <div class="sim-kwh" data-i18n="sim.menage.kwh"></div>
+       <p class="sim-sol" data-i18n="sim.menage.sol"></p>
+       <p class="sim-eco"><span class="gain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg></span><span data-i18n="sim.menage.eco"></span></p>
+       <p class="sim-note" data-i18n="sim.menage.note"></p>
+     </div>
+     <div class="sim reveal">
+       <div class="sim-top"><span class="sim-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span><h4 data-i18n="sim.commerce.t"></h4></div>
+       <div class="sim-kwh" data-i18n="sim.commerce.kwh"></div>
+       <p class="sim-sol" data-i18n="sim.commerce.sol"></p>
+       <p class="sim-eco"><span class="gain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg></span><span data-i18n="sim.commerce.eco"></span></p>
+       <p class="sim-note" data-i18n="sim.commerce.note"></p>
+     </div>
+     <div class="sim reveal">
+       <div class="sim-top"><span class="sim-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><h4 data-i18n="sim.ferme.t"></h4></div>
+       <div class="sim-kwh" data-i18n="sim.ferme.kwh"></div>
+       <p class="sim-sol" data-i18n="sim.ferme.sol"></p>
+       <p class="sim-eco"><span class="gain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg></span><span data-i18n="sim.ferme.eco"></span></p>
+       <p class="sim-note" data-i18n="sim.ferme.note"></p>
+     </div>
+   </div>
+ </div>
+</section>
+
+<section id="markets">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="markets.eyebrow"></div>
+     <h2 data-i18n="markets.title"></h2>
+   </div>
+   <div class="grid-mk"><div class="mk reveal"><span class="mk-flag">🇫🇷</span><h4 data-i18n="m.fr.t"></h4><p data-i18n="m.fr.p"></p></div>
+<div class="mk reveal"><span class="mk-flag">🇹🇳</span><h4 data-i18n="m.tn.t"></h4><p data-i18n="m.tn.p"></p></div>
+<div class="mk reveal"><span class="mk-flag">🌊</span><h4 data-i18n="m.med.t"></h4><p data-i18n="m.med.p"></p></div></div>
+ </div>
+</section>
+
+<section class="world" id="world">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="world.eyebrow"></div>
+     <h2 data-i18n="world.title"></h2>
+     <p class="lead" data-i18n="world.lead"></p>
+   </div>
+   <div class="grid-stat"><div class="stat reveal"><div class="stat-n" data-i18n="w.s1.n"></div><div class="stat-t" data-i18n="w.s1.t"></div></div>
+<div class="stat reveal"><div class="stat-n" data-i18n="w.s2.n"></div><div class="stat-t" data-i18n="w.s2.t"></div></div>
+<div class="stat reveal"><div class="stat-n" data-i18n="w.s3.n"></div><div class="stat-t" data-i18n="w.s3.t"></div></div>
+<div class="stat reveal"><div class="stat-n" data-i18n="w.s4.n"></div><div class="stat-t" data-i18n="w.s4.t"></div></div></div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="faq.eyebrow"></div>
+     <h2 data-i18n="faq.title"></h2>
+   </div>
+   <div class="faqs"><details class="faq reveal"><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+<details class="faq reveal"><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+<details class="faq reveal"><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+<details class="faq reveal"><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+<details class="faq reveal"><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details></div>
+ </div>
+</section>
+
+<section class="csec" id="cta">
+ <div class="wrap"><div class="cta">
+   <h2 data-i18n="cta.title"></h2>
+   <p data-i18n="cta.p"></p>
+   <form class="devis" id="devis" onsubmit="return smDevis(event)">
+     <div><label>Nom / société</label><input name="nom" required placeholder="Votre nom"></div>
+     <div><label>Téléphone</label><input name="tel" placeholder="+216 …"></div>
+     <div class="full"><label>E-mail</label><input type="email" name="email" required placeholder="vous@exemple.com"></div>
+     <div class="full"><label>Votre besoin</label><select name="besoin">
+       <option>Solution tout-en-un (à brancher)</option>
+       <option>Solution avec batterie / stockage</option>
+       <option>Projet sur mesure (agricole, commerce)</option>
+       <option>Je ne sais pas encore</option>
+     </select></div>
+     <div class="full"><label>Message (optionnel)</label><textarea name="msg" placeholder="Surface, localisation, facture actuelle…"></textarea></div>
+     <div class="full"><button type="submit" class="btn btn--primary">Demander mon devis</button></div>
+   </form>
+   <div class="devis-ok" id="devisOk">Merci ! Votre demande est prête — votre messagerie va s'ouvrir.</div>
+   <a class="mail" href="mailto:contact@solarmei.com" data-i18n="cta.contact"></a>
+ </div></div>
+</section>
+
+</main>
+
+
+<footer>
+ <div class="wrap">
+   <div class="foot">
+     <div>
+       <img src="images/img2.png" alt="SolarMei">
+       <p class="ft-tag" data-i18n="ft.tag"></p>
+     </div>
+     <div><h5 data-i18n="ft.h1"></h5>
+       <a href="#catalogue" data-i18n="nav.cat"></a><a href="#usages" data-i18n="nav.usages"></a><a href="#cta" data-i18n="nav.cta"></a>
+       <a href="#app" data-i18n="nav.app"></a>
+     </div>
+     <div><h5 data-i18n="ft.h2"></h5>
+       <a href="#markets" data-i18n="nav.markets"></a><a href="#world" data-i18n="nav.world"></a><a href="#faq" data-i18n="nav.faq"></a>
+     </div>
+     <div><h5 data-i18n="ft.h3"></h5>
+       <a href="mailto:contact@solarmei.com">contact@solarmei.com</a>
+       <a href="#cta" data-i18n="nav.cta"></a>
+     </div>
+   </div>
+   <div class="foot-bottom">
+     <span data-i18n="ft.legal"></span>
+     <span><a href="terms.html" data-i18n="ft.mentions"></a> · <a href="privacy.html" data-i18n="ft.privacy"></a></span>
+   </div>
+   <p class="foot-note" data-i18n="ft.note"></p>
+ </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="image-slot.js"></script>
+<script src="catalogue.js"></script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#0F172A"/><circle cx="50" cy="50" r="20" fill="#FE8A44"/><path d="M38 60 L50 42 L62 60" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></template><!-- Cloudflare Web Analytics — remplacez VOTRE_TOKEN par le token fourni par Cloudflare -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "VOTRE_TOKEN"}'></script>
+</body>
+</html>
