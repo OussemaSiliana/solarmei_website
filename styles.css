@@ -544,3 +544,54 @@ footer::before{
 .pcard-aio{display:inline-flex;align-items:center;gap:.4rem;align-self:flex-start;margin-top:.45rem;padding:.22rem .65rem .22rem .3rem;border-radius:999px;background:#fff;border:1px solid var(--sky-200);color:var(--teal-d);font-size:.82rem;font-weight:700}
 .pcard-aio svg{width:20px;height:20px;flex-shrink:0}
 .ft-logo{height:44px!important;width:auto}
+
+/* ===== Couleurs du logo : bleu-vert #2F8784 au centre, soleil orange #FF883F en signature =====
+   #2F8784 sert aux aplats, traits, icônes et grands titres ; ses variantes plus sombres portent le petit texte (contraste AA). */
+:root{
+ --logo:#2F8784; --logo-btn:#2A7C79; --logo-d:#226C69; --logo-l:#E4F3F2; --logo-sun:#FF883F; --logo-sun-l:#FFE9DA;
+ --teal:var(--logo); --teal-l:var(--logo-l);
+ --sun-mark:url("images/logo-mark.svg");
+}
+.btn--teal{background:var(--logo-btn)}
+.btn--teal:hover{background:var(--logo-d)}
+.btn--ghost{color:var(--logo-d);border-color:var(--logo)}
+.eyebrow{color:var(--logo-d)}
+.pm-block h4{color:var(--logo-d)}
+.hero .sub{color:var(--logo-d)}
+.pcard-pow .num,.pcard-sub{color:var(--logo-d)}
+.ic{background:var(--logo-l);color:var(--logo)}
+.pcard:hover{border-color:var(--logo)}
+h2{color:var(--ink)}
+
+/* Petits soleils du logo devant les sur-titres */
+.eyebrow::before{content:"";display:inline-block;width:1.05em;height:1.05em;margin-inline-end:.5em;vertical-align:-.18em;background:var(--sun-mark) center/contain no-repeat}
+
+/* Grand soleil levant derrière le dessin du haut */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;width:min(640px,70vw);aspect-ratio:1;inset-inline-end:-8%;top:-14%;background:var(--sun-mark) center/contain no-repeat;opacity:.07;pointer-events:none}
+[dir="rtl"] .hero::before{transform:scaleX(-1)}
+
+/* Soleil qui se lève au bas du bloc « Être rappelé » et dans le bandeau tout-en-un */
+.cta{position:relative;overflow:hidden;isolation:isolate}
+.cta::after{content:"";position:absolute;z-index:-1;width:340px;aspect-ratio:1;inset-inline-end:-60px;bottom:-190px;background:var(--sun-mark) center/contain no-repeat;opacity:.22;pointer-events:none}
+.aio{position:relative;overflow:hidden}
+.aio::after{content:"";position:absolute;width:120px;aspect-ratio:1;inset-inline-end:-30px;top:-38px;background:var(--sun-mark) center/contain no-repeat;opacity:.16;pointer-events:none}
+.aio-t,.aio-eq,.aio-p{position:relative;z-index:1}
+.aio{border-color:rgba(47,135,132,.35);background:radial-gradient(420px 180px at 100% 0%,rgba(255,136,63,.10),transparent 70%),linear-gradient(180deg,#fff 0%,var(--logo-l) 140%)}
+.aio-t{color:var(--logo-d)}
+.aio-i--kit{border-color:var(--logo);box-shadow:0 0 0 3px rgba(47,135,132,.14)}
+.aio-i .aio-ic{background:var(--logo-l)}
+.aio-i--ok .aio-ic{background:var(--logo-sun-l)}
+.pcard-aio,.hero-aio{border-color:rgba(47,135,132,.45)}
+.hero-aio .aio-ic{background:var(--logo-l)}
+.pcard-aio{color:var(--logo-d)}
+
+/* Liseré bleu-vert du logo sous l'en-tête et au-dessus du pied */
+header{box-shadow:inset 0 -2px 0 rgba(47,135,132,.18)}
+footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;background:linear-gradient(90deg,var(--logo) 0%,var(--logo) 70%,var(--logo-sun) 70%,var(--logo-sun) 100%);opacity:.85}
+[dir="rtl"] footer::after{background:linear-gradient(270deg,var(--logo) 0%,var(--logo) 70%,var(--logo-sun) 70%,var(--logo-sun) 100%)}
+
+.calc-app.on{background:var(--logo-l);border-color:var(--logo);color:var(--logo-d)}
+.calc-app.on small{color:var(--logo-d)}
+.calc-bar i{background:linear-gradient(90deg,var(--logo),#5FB3B0)}
+.calc-h{color:var(--logo-d)}
