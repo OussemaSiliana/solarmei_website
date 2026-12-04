@@ -166,6 +166,7 @@ fr:{
  "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
  "f.kit":"Kit choisi :","f.kitX":"Retirer le kit","f.lieu":"Type de lieu","l.maison":"Maison","l.appart":"Appartement","l.commerce":"Commerce ou bureau","l.pro":"Je suis installateur","f.app":"Les appareils à garder allumés pendant la coupure","a.frigo":"Frigo","a.lum":"Lumières et box","a.tele":"Télé","a.ventil":"Ventilateur","a.clim":"Clim","a.pompe":"Pompe à eau","f.pv":"Des panneaux solaires sont-ils déjà posés ?","pv.oui":"Oui","pv.non":"Non","pv.nsp":"Je ne sais pas","f.rappel":"Langue du rappel","r.fr":"Français","r.darija":"Darija","r.en":"Anglais","f.consent":"J'accepte que SolarMei utilise ces informations uniquement pour me rappeler au sujet de ma demande. Elles ne sont ni vendues ni partagées ; je peux demander leur suppression à contact@solarmei.com (loi organique 2004-63).",
  "f.send":"Être rappelé","f.sending":"Envoi…",
+ "wa.btn":"WhatsApp SolarMei","wa.msg":"Bonjour SolarMei, je voudrais être rappelé au sujet d'une batterie solaire.",
 
  "f.ok":"Merci, votre demande est envoyée.",
  "f.mailto":"Votre messagerie s'ouvre avec la demande prête : il reste à l'envoyer. Sinon, écrivez à contact@solarmei.com.",
@@ -334,6 +335,7 @@ en:{
  "f.nom":"First name","f.tel":"Phone / WhatsApp","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
  "f.kit":"Chosen kit:","f.kitX":"Remove the kit","f.lieu":"Type of place","l.maison":"House","l.appart":"Flat","l.commerce":"Shop or office","l.pro":"I am an installer","f.app":"Appliances to keep on during the outage","a.frigo":"Fridge","a.lum":"Lights and router","a.tele":"TV","a.ventil":"Fan","a.clim":"A/C","a.pompe":"Water pump","f.pv":"Are solar panels already installed?","pv.oui":"Yes","pv.non":"No","pv.nsp":"I don't know","f.rappel":"Language for the call","r.fr":"French","r.darija":"Darija","r.en":"English","f.consent":"I agree that SolarMei may use this information only to call me back about my request. It is neither sold nor shared; I can ask for it to be deleted at contact@solarmei.com (Tunisian Organic Law 2004-63).",
  "f.send":"Get a call back","f.sending":"Sending…",
+ "wa.btn":"WhatsApp SolarMei","wa.msg":"Hello SolarMei, I would like a call back about a solar battery.",
 
  "f.ok":"Thank you, your request has been sent.",
  "f.mailto":"Your email app opens with the request ready: you just need to send it. Otherwise, write to contact@solarmei.com.",
@@ -502,6 +504,7 @@ ar:{
  "f.nom":"الاسم","f.tel":"التليفون / واتساب","f.cc":"مفتاح البلاد","f.gouv":"الولاية","f.gouvPh":"اختار…","f.gouvOut":"برّا تونس",
  "f.kit":"الكيت اللي اخترتو:","f.kitX":"نحّي الكيت","f.lieu":"شنوّة البلاصة","l.maison":"دار","l.appart":"أبارتمان","l.commerce":"حانوت ولا مكتب","l.pro":"أنا تقني مركّب","f.app":"الأجهزة اللي تحبّها تخدم وقت القصّة","a.frigo":"الفريجيدار","a.lum":"الضو والبوكس","a.tele":"التلفزة","a.ventil":"الفنتيلاتور","a.clim":"المكيّف","a.pompe":"بومبة الماء","f.pv":"عندك ألواح شمسية مركّبة؟","pv.oui":"إيه","pv.non":"لا","pv.nsp":"ما نعرفش","f.rappel":"بأي لغة نكلموك","r.fr":"بالفرنسي","r.darija":"بالدارجة","r.en":"بالأنقليزي","f.consent":"نقبل اللي SolarMei تستعمل المعلومات هاذي كان باش تعاود تكلّمني على الطلب متاعي. ما تتباعش وما تتعطاش لحدّ؛ نجّم نطلب نفسخها على contact@solarmei.com (القانون الأساسي 2004-63).",
  "f.send":"كلّموني","f.sending":"قاعد يتبعث…",
+ "wa.btn":"واتساب SolarMei","wa.msg":"عسلامة SolarMei، نحب تكلّموني على باتري شمسية.",
 
  "f.ok":"يعيشك، الطلب متاعك تبعث.",
  "f.mailto":"الميساجري متاعك تتحلّ والطلب حاضر: باقي كان تبعثو. وإلا اكتبلنا على contact@solarmei.com.",
@@ -627,7 +630,7 @@ function applyLang(l){
   document.querySelectorAll('[data-i18n]').forEach(el => { const v = T(el.getAttribute('data-i18n')); if(v !== undefined) el.textContent = v; });
   document.querySelectorAll('[data-i18n-alt]').forEach(el => { const v = T(el.getAttribute('data-i18n-alt')); if(v !== undefined) el.alt = v; });
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T(el.getAttribute('data-i18n-aria')); if(v !== undefined) el.setAttribute('aria-label', v); });
-  smRappelDefaut();
+  smRappelDefaut(); smWaLinks();
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
   document.documentElement.lang = lang === 'ar' ? 'ar-TN' : lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -641,6 +644,13 @@ document.getElementById('burger').addEventListener('click', () => document.getEl
 document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
 const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* WhatsApp SolarMei : lien wa.me avec un message prérempli dans la langue du site. */
+const SM_WA = '33635321561';
+function smWaLinks(){
+  const href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(T('wa.msg') || '');
+  document.querySelectorAll('a.wa').forEach(a => { a.href = href; });
+}
 
 /* Préselectionne le type de lieu (ex. « Je suis installateur » depuis la section Installateurs) */
 function smPreselect(v){ const s = document.getElementById('d-lieu'); if(s) s.value = v; }
