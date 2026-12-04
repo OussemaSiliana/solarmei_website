@@ -11,6 +11,22 @@ fr:{
  "nav.how":"Comprendre","nav.gamme":"La gamme","nav.achat":"L'achat","nav.faq":"Questions","nav.pro":"Installateurs","nav.about":"Qui sommes-nous","nav.cta":"Être rappelé",
  "hero.eyebrow":"Le secours solaire · Tunisie",
  "hero.title":"Restez serein pendant les coupures.",
+ "wpm.other":"Bonjour SolarMei, j'ai une question : ",
+ "wpm.pro":"Bonjour SolarMei, je suis installateur et je voudrais devenir partenaire.",
+ "wpm.unsure":"Bonjour SolarMei, je voudrais être rappelé pour choisir la solution adaptée à mon logement.",
+ "wpm.sol":"Bonjour SolarMei, je voudrais être rappelé au sujet de votre solution : {x}.",
+ "wp.other":"J'ai une autre question",
+ "wp.pro":"Je suis installateur",
+ "wp.unsure":"Je ne sais pas encore : aidez-moi à choisir",
+ "wp.g2":"Autres demandes",
+ "wp.ref":"Gamme Référence : onduleur Kostal, sur commande",
+ "wp.sm16":"Jusqu'à 4 kW, longues coupures : Villa 16 kWh",
+ "wp.sm10":"Jusqu'à 4 kW : Maison 10 kWh",
+ "wp.sm5":"Jusqu'à 2,6 kW : Maison 5 kWh",
+ "wp.prise":"Jusqu'à 2,5 kW, sans travaux : batterie sur prise (en essai)",
+ "wp.g1":"Selon la puissance à secourir",
+ "wp.lead":"Choisissez une réponse : WhatsApp s'ouvre avec votre message prêt à envoyer.",
+ "wp.title":"Quelle solution vous intéresse ?",
  "bd.link":"Lire la bande dessinée : Nour et le soleil",
  "nav.menu":"Menu",
  "meta.desc":"Le secours solaire en Tunisie : batterie et onduleur SAJ ou Solinteg, de 1 h 30 à 27 h de secours, posés par un installateur agréé. SolarMei dépose le dossier STEG du matériel.",
@@ -192,7 +208,7 @@ fr:{
  "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.telErr":"Indiquez un numéro d'au moins 8 chiffres.","pm.close":"Fermer","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
  "f.kit":"Kit choisi :","f.kitX":"Retirer le kit","f.lieu":"Type de lieu","l.maison":"Maison","l.appart":"Appartement","l.commerce":"Commerce ou bureau","l.pro":"Je suis installateur","f.app":"Les appareils à garder allumés pendant la coupure","a.frigo":"Frigo","a.lum":"Lumières et box","a.tele":"Télé","a.ventil":"Ventilateur","a.clim":"Clim","a.pompe":"Pompe à eau","f.pv":"Des panneaux solaires sont-ils déjà posés ?","pv.oui":"Oui","pv.non":"Non","pv.nsp":"Je ne sais pas","f.rappel":"Langue du rappel","r.fr":"Français","r.darija":"Darija","r.en":"Anglais","f.consent":"J'accepte que SolarMei utilise ces informations uniquement pour me rappeler au sujet de ma demande. Elles ne sont jamais vendues ; elles sont transmises à un installateur partenaire seulement avec mon accord. Je peux demander leur suppression à contact@solarmei.com (loi organique n° 2004-63).",
  "f.send":"Être rappelé","f.sending":"Envoi…",
- "wa.btn":"WhatsApp SolarMei","wa.msg":"Bonjour SolarMei, je voudrais être rappelé au sujet d'une batterie solaire.",
+ "wa.btn":"WhatsApp SolarMei","wa.msg":"Bonjour SolarMei, je voudrais être rappelé au sujet de vos solutions.",
 
  "f.ok":"Merci, votre demande est envoyée.",
  "f.mailto":"Votre messagerie s'ouvre avec la demande prête : il reste à l'envoyer. Sinon, écrivez à contact@solarmei.com.",
@@ -207,6 +223,22 @@ en:{
  "nav.how":"How it works","nav.gamme":"The range","nav.achat":"Buying","nav.faq":"Questions","nav.pro":"Installers","nav.about":"About us","nav.cta":"Get a call back",
  "hero.eyebrow":"Solar backup · Tunisia",
  "hero.title":"Stay calm through power cuts.",
+ "wpm.other":"Hello SolarMei, I have a question: ",
+ "wpm.pro":"Hello SolarMei, I am an installer and I would like to become a partner.",
+ "wpm.unsure":"Hello SolarMei, I would like a call back to choose the right solution for my home.",
+ "wpm.sol":"Hello SolarMei, I would like a call back about your solution: {x}.",
+ "wp.other":"I have another question",
+ "wp.pro":"I am an installer",
+ "wp.unsure":"I don't know yet: help me choose",
+ "wp.g2":"Other requests",
+ "wp.ref":"Reference range: Kostal inverter, to order",
+ "wp.sm16":"Up to 4 kW, long outages: Villa 16 kWh",
+ "wp.sm10":"Up to 4 kW: Home 10 kWh",
+ "wp.sm5":"Up to 2.6 kW: Home 5 kWh",
+ "wp.prise":"Up to 2.5 kW, no works: plug-in battery (in trial)",
+ "wp.g1":"By the power to back up",
+ "wp.lead":"Choose an answer: WhatsApp opens with your message ready to send.",
+ "wp.title":"Which solution are you interested in?",
  "bd.link":"Read the comic: Nour and the sun",
  "nav.menu":"Menu",
  "meta.desc":"Solar backup in Tunisia: SAJ or Solinteg battery and inverter, from 1.5 h to 27 h of backup, installed by an approved installer. SolarMei files the STEG application for the equipment.",
@@ -388,7 +420,7 @@ en:{
  "f.nom":"First name","f.tel":"Phone / WhatsApp","f.telErr":"Enter a number with at least 8 digits.","pm.close":"Close","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
  "f.kit":"Chosen kit:","f.kitX":"Remove the kit","f.lieu":"Type of place","l.maison":"House","l.appart":"Flat","l.commerce":"Shop or office","l.pro":"I am an installer","f.app":"Appliances to keep on during the outage","a.frigo":"Fridge","a.lum":"Lights and router","a.tele":"TV","a.ventil":"Fan","a.clim":"A/C","a.pompe":"Water pump","f.pv":"Are solar panels already installed?","pv.oui":"Yes","pv.non":"No","pv.nsp":"I don't know","f.rappel":"Language for the call","r.fr":"French","r.darija":"Darija","r.en":"English","f.consent":"I agree that SolarMei may use this information only to call me back about my request. It is never sold; it is passed to a partner installer only with my consent. I can ask for it to be deleted at contact@solarmei.com (Tunisian Organic Law No. 2004-63).",
  "f.send":"Get a call back","f.sending":"Sending…",
- "wa.btn":"WhatsApp SolarMei","wa.msg":"Hello SolarMei, I would like a call back about a solar battery.",
+ "wa.btn":"WhatsApp SolarMei","wa.msg":"Hello SolarMei, I would like a call back about your solutions.",
 
  "f.ok":"Thank you, your request has been sent.",
  "f.mailto":"Your email app opens with the request ready: you just need to send it. Otherwise, write to contact@solarmei.com.",
@@ -402,6 +434,22 @@ ar:{
  "nav.how":"افهم","nav.gamme":"المنتجات","nav.achat":"الشراء","nav.faq":"الأسئلة","nav.pro":"المركّبون","nav.about":"من نحن","nav.cta":"اطلب اتصالاً",
  "hero.eyebrow":"الطاقة الشمسية الاحتياطية · تونس",
  "hero.title":"ابقَ مطمئنًا عند انقطاع الكهرباء.",
+ "wpm.other":"مرحبًا SolarMei، لديّ سؤال: ",
+ "wpm.pro":"مرحبًا SolarMei، أنا مركّب وأودّ أن أصبح شريكًا.",
+ "wpm.unsure":"مرحبًا SolarMei، أودّ أن تتصلوا بي لاختيار الحلّ المناسب لمسكني.",
+ "wpm.sol":"مرحبًا SolarMei، أودّ أن تتصلوا بي بخصوص حلّكم: {x}.",
+ "wp.other":"لديّ سؤال آخر",
+ "wp.pro":"أنا مركّب",
+ "wp.unsure":"لا أعرف بعد: ساعدوني على الاختيار",
+ "wp.g2":"طلبات أخرى",
+ "wp.ref":"تشكيلة المرجع: عاكس Kostal، بالطلب",
+ "wp.sm16":"حتى ⁦4 kW⁩، للانقطاعات الطويلة: فيلا ⁦16 kWh⁩",
+ "wp.sm10":"حتى ⁦4 kW⁩: منزل ⁦10 kWh⁩",
+ "wp.sm5":"حتى ⁦2,6 kW⁩: منزل ⁦5 kWh⁩",
+ "wp.prise":"حتى ⁦2,5 kW⁩، دون أشغال: بطارية على المقبس (قيد التجربة)",
+ "wp.g1":"حسب القدرة المطلوب تأمينها",
+ "wp.lead":"اختاروا إجابة: يُفتح واتساب ورسالتكم جاهزة للإرسال.",
+ "wp.title":"أيّ حلّ يهمّكم؟",
  "bd.link":"اقرؤوا القصة المصوّرة: نور والشمس",
  "nav.menu":"القائمة",
  "meta.desc":"الطاقة الشمسية الاحتياطية في تونس: بطارية وعاكس SAJ أو Solinteg، من ساعة ونصف إلى 27 ساعة من الكهرباء الاحتياطية، يركّبها مركّب معتمد. تودع SolarMei ملف الستاغ الخاص بالمعدّات.",
@@ -583,7 +631,7 @@ ar:{
  "f.nom":"الاسم","f.tel":"الهاتف / WhatsApp","f.telErr":"أدخلوا رقمًا من 8 أرقام على الأقل.","pm.close":"إغلاق","f.cc":"رمز البلد","f.gouv":"الولاية","f.gouvPh":"اختر…","f.gouvOut":"خارج تونس",
  "f.kit":"الطقم المختار:","f.kitX":"إزالة الطقم","f.lieu":"نوع المكان","l.maison":"منزل","l.appart":"شقة","l.commerce":"متجر أو مكتب","l.pro":"أنا مركّب","f.app":"الأجهزة التي تريد إبقاءها مشتغلة أثناء الانقطاع","a.frigo":"الثلاجة","a.lum":"الإنارة والمودم","a.tele":"التلفاز","a.ventil":"المروحة","a.clim":"المكيّف","a.pompe":"مضخة الماء","f.pv":"هل لديك ألواح شمسية مركّبة بالفعل؟","pv.oui":"نعم","pv.non":"لا","pv.nsp":"لا أعرف","f.rappel":"لغة الاتصال","r.fr":"الفرنسية","r.darija":"الدارجة","r.en":"الإنجليزية","f.consent":"أوافق على أن تستعمل SolarMei هذه المعلومات فقط للاتصال بي بخصوص طلبي. لا تُباع أبدًا، ولا تُرسَل إلى مركّب شريك إلا بموافقتي؛ ويمكنني طلب حذفها عبر contact@solarmei.com (القانون الأساسي عدد 63 لسنة 2004).",
  "f.send":"اطلب اتصالاً","f.sending":"جارٍ الإرسال…",
- "wa.btn":"WhatsApp SolarMei","wa.msg":"مرحبًا SolarMei، أودّ أن تتصلوا بي بخصوص بطارية شمسية.",
+ "wa.btn":"WhatsApp SolarMei","wa.msg":"مرحبًا SolarMei، أودّ أن تتصلوا بي بخصوص حلولكم.",
 
  "f.ok":"شكرًا، تمّ إرسال طلبك.",
  "f.mailto":"يُفتح بريدك الإلكتروني والطلب جاهز: لم يبقَ سوى إرساله. وإلا، فاكتب إلى contact@solarmei.com.",
@@ -603,6 +651,22 @@ zh:{
  "nav.cta":"请回电给我",
  "hero.eyebrow":"太阳能备用电源 · 突尼斯",
  "hero.title":"停电时，安心如常。",
+ "wpm.other":"您好 SolarMei，我有一个问题：",
+ "wpm.pro":"您好 SolarMei，我是安装商，希望成为合作伙伴。",
+ "wpm.unsure":"您好 SolarMei，请回电帮我选择适合我住所的方案。",
+ "wpm.sol":"您好 SolarMei，我想了解你们的方案：{x}，请回电给我。",
+ "wp.other":"我有其他问题",
+ "wp.pro":"我是安装商",
+ "wp.unsure":"还不确定：请帮我选择",
+ "wp.g2":"其他需求",
+ "wp.ref":"标杆系列：Kostal 逆变器，按订单供货",
+ "wp.sm16":"4 kW 以内，长时间停电：别墅 16 kWh",
+ "wp.sm10":"4 kW 以内：住宅 10 kWh",
+ "wp.sm5":"2.6 kW 以内：住宅 5 kWh",
+ "wp.prise":"2.5 kW 以内，无需施工：插座式电池（试用中）",
+ "wp.g1":"按需要备用的功率",
+ "wp.lead":"请选择一项：WhatsApp 会打开，并附上已写好的消息。",
+ "wp.title":"您对哪种方案感兴趣？",
  "bd.link":"阅读漫画：努尔与太阳",
  "nav.menu":"菜单",
  "meta.desc":"突尼斯太阳能备用电源：SAJ 或 Solinteg 电池与逆变器，备用时间 1.5 至 27 小时，由认证安装商安装。SolarMei 负责提交设备的 STEG 申请。",
@@ -918,7 +982,7 @@ zh:{
  "f.send":"请回电给我",
  "f.sending":"发送中…",
  "wa.btn":"WhatsApp SolarMei",
- "wa.msg":"您好 SolarMei，我想咨询太阳能储能电池，请回电给我。",
+ "wa.msg":"您好 SolarMei，我想了解你们的方案，请回电给我。",
  "f.ok":"谢谢，您的请求已发送。",
  "f.mailto":"您的邮件应用已打开，请求已填好：请点击发送。或者直接发邮件至 contact@solarmei.com。",
  "f.err":"发送失败。请发邮件至 contact@solarmei.com。",
@@ -1110,7 +1174,47 @@ const SM_WA = '33635321561';
 function smWaLinks(){
   const href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(T('wa.msg') || '');
   document.querySelectorAll('a.wa').forEach(a => { a.href = href; });
+  smWaList();
 }
+
+/* WhatsApp : avant d'ouvrir l'application, le visiteur choisit la solution qui l'intéresse ; le message part prêt. */
+const SM_WP = [
+  {g:'wp.g1'}, {k:'wp.prise', x:'prise'}, {k:'wp.sm5', x:'sm5'}, {k:'wp.sm10', x:'sm10'}, {k:'wp.sm16', x:'sm16'}, {k:'wp.ref', x:'ref'},
+  {g:'wp.g2'}, {k:'wp.unsure', m:'wpm.unsure'}, {k:'wp.pro', m:'wpm.pro'}, {k:'wp.other', m:'wpm.other'}
+];
+function smWaMsg(o){
+  if(o.m) return T(o.m);
+  const p = (typeof PRODUITS !== 'undefined') && PRODUITS.find(q => q.id === o.x);
+  const nom = p ? p.name[lang].replace(/[\u2066\u2069]/g, '') : (o.x === 'ref' ? ({fr:'gamme Référence (Kostal)', en:'Reference range (Kostal)', ar:'تشكيلة المرجع (Kostal)', zh:'标杆系列（Kostal）'})[lang] : '');
+  return T('wpm.sol').replace('{x}', nom);
+}
+function smWaList(){
+  const box = document.getElementById('wpList'); if(!box) return;
+  box.innerHTML = SM_WP.map(o => o.g ? '<p class="wp-g">' + T(o.g) + '</p>' :
+    '<a class="wp-opt" target="_blank" rel="noopener" data-wp="' + (o.x || o.m) + '" href="https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(smWaMsg(o)) + '">' + T(o.k) + '</a>').join('');
+  box.querySelectorAll('.wp-opt').forEach(a => a.addEventListener('click', () => {
+    if(window.smTrack) smTrack('whatsapp_choice', {choice: a.dataset.wp});
+    setTimeout(smWaClose, 300);
+  }));
+}
+let smWaPrev = null;
+function smWaOpen(){
+  const m = document.getElementById('waPick'); if(!m) return false;
+  smWaList(); smWaPrev = document.activeElement;
+  m.classList.add('open'); document.body.style.overflow = 'hidden';
+  m.querySelector('.wp-box').focus();
+  return true;
+}
+function smWaClose(){
+  const m = document.getElementById('waPick'); if(!m || !m.classList.contains('open')) return;
+  m.classList.remove('open'); document.body.style.overflow = '';
+  if(smWaPrev && smWaPrev.focus) smWaPrev.focus({preventScroll: true});
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.wa');
+  if(a && smWaOpen()) e.preventDefault();
+});
+document.addEventListener('keydown', e => { if(e.key === 'Escape') smWaClose(); });
 
 /* Préselectionne le type de lieu (ex. « Je suis installateur » depuis la section Installateurs) */
 function smPreselect(v){ const s = document.getElementById('d-lieu'); if(s) s.value = v; }

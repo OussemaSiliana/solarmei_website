@@ -690,3 +690,12 @@ html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
 .pm-box:focus{outline:none}
 .bd-link{margin-top:1rem}
 .bd-link .btn{white-space:normal;text-align:center}
+.wp-box{max-width:520px}
+.wp-box h3{margin:0 2.5rem .4rem 0;font-size:1.25rem}
+[dir="rtl"] .wp-box h3{margin:0 0 .4rem 2.5rem}
+.wp-lead{color:var(--muted);margin:0 0 1rem}
+.wp-g{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--copper);margin:1rem 0 .4rem}
+.wp-list{display:flex;flex-direction:column;gap:.45rem}
+.wp-opt{display:block;padding:.8rem 1rem;min-height:44px;border:1.5px solid var(--line,#dfe7e6);border-radius:12px;color:var(--ink,#14201F);text-decoration:none;font-weight:600;line-height:1.35;transition:.15s}
+.wp-opt:hover,.wp-opt:focus-visible{border-color:#2F8784;background:var(--logo-l,#eef6f5)}
+.wapick{z-index:130}
