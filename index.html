@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolarMei · Le secours solaire — Restez serein pendant les coupures</title>
 <meta name="description" content="Le secours solaire en Tunisie : batterie et onduleur SAJ, Solinteg ou Marstek, de 1 h 30 à 27 h de secours, posés par un installateur agréé. SolarMei dépose le dossier STEG du matériel.">
-<meta name="theme-color" content="#0E6461">
+<meta name="theme-color" content="#2F8784">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,10 +16,11 @@
 <body>
 <header>
  <div class="wrap nav">
-   <a class="brand" href="#top"><img src="images/img1.png" alt="SolarMei"></a>
+   <a class="brand" href="#top"><img src="images/logo.svg" alt="SolarMei" width="96" height="44"></a>
    <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
+     <a href="#calcul" data-i18n="nav.calc"></a>
      <a href="#catalogue" data-i18n="nav.gamme"></a>
      <a href="#achat" data-i18n="nav.achat"></a>
      <a href="#faq" data-i18n="nav.faq"></a>
@@ -44,6 +47,7 @@
        <a href="#cta" class="btn btn--primary" data-i18n="hero.cta1"></a>
        <a href="#catalogue" class="btn btn--ghost" data-i18n="hero.cta2"></a>
      </div>
+     <p class="hero-aio"><span class="aio-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="11" height="20" rx="2.5" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 15h4M7.5 19h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="17" y="9" width="11" height="17" rx="2.5" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8"/><path d="M23.6 12.5l-2.4 4.2h3l-2.4 4.3" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><a href="#catalogue" data-i18n="hero.aio"></a></p>
      <ul class="hero-proof">
        <li><b class="num" data-i18n="hero.p1v"></b><span data-i18n="hero.p1l"></span></li>
        <li><b class="num" data-i18n="hero.p2v"></b><span data-i18n="hero.p2l"></span></li>
@@ -93,6 +97,7 @@
      <h2 data-i18n="how.title"></h2>
      <p class="lead" data-i18n="how.lead"></p>
    </div>
+   <img class="sm-frise" src="images/logo/morph.svg" alt="" aria-hidden="true" width="600" height="160">
    <div class="moments">
      <div class="moment reveal"><h4 data-i18n="how.m1.t"></h4><p data-i18n="how.m1.p"></p></div>
      <div class="moment reveal"><h4 data-i18n="how.m2.t"></h4><p data-i18n="how.m2.p"></p></div>
@@ -124,6 +129,7 @@
 <!-- 4. Pourquoi une batterie, et pourquoi avec nous -->
 <section id="pourquoi">
  <div class="wrap">
+   <img class="sm-sep" src="images/logo/separateur.svg" alt="" aria-hidden="true" width="600" height="44">
    <div class="head">
      <div class="eyebrow" data-i18n="why.eyebrow"></div>
      <h2 data-i18n="why.title"></h2>
@@ -141,6 +147,24 @@
  </div>
 </section>
 
+<!-- 4 bis. Calculateur -->
+<section id="calcul">
+ <div class="wrap calc-grid">
+   <div class="head">
+     <div class="eyebrow" data-i18n="calc.eyebrow"></div>
+     <h2 data-i18n="calc.title"></h2>
+     <p class="lead" data-i18n="calc.lead"></p>
+     <div class="calc-apps" id="calcApps"></div>
+     <p class="calc-total"><span data-i18n="calc.total"></span> <b class="num" id="calcW"></b></p>
+   </div>
+   <div class="calc-card">
+     <div class="calc-out" id="calcOut" aria-live="polite"></div>
+     <p class="calc-note" data-i18n="calc.note"></p>
+     <button type="button" class="btn btn--primary" onclick="smCalcToForm()" data-i18n="calc.cta"></button>
+   </div>
+ </div>
+</section>
+
 <!-- 5. La gamme -->
 <section class="cat" id="catalogue">
  <div class="wrap">
@@ -149,6 +173,9 @@
      <h2 id="catTitle"></h2>
      <p class="lead" id="catLead"></p>
    </div>
+   <div class="aio" id="catAio"></div>
+   <figure class="schema schema--reseau schema--large" data-schema="images/schemas/11_reseau.svg"><img src="images/schemas/11_reseau.svg" alt="" loading="lazy"></figure>
+   <figure class="schema schema--reseau schema--tel" data-schema="images/schemas/11_reseau_tel.svg"><img src="images/schemas/11_reseau_tel.svg" alt="" loading="lazy"></figure>
    <div class="grid-prod" id="catGrid"></div>
    <div class="cat-notes">
      <p class="cat-status" id="catStatus"></p>
@@ -177,6 +204,18 @@
 </div>
 
 <!-- 6. Ce que je reçois -->
+<section id="materiel" class="mat">
+ <div class="wrap">
+   <img class="sm-sep" src="images/logo/separateur.svg" alt="" aria-hidden="true" width="600" height="44">
+   <div class="head">
+     <div class="eyebrow" id="matEyebrow"></div>
+     <h2 id="matTitle"></h2>
+     <p class="lead" id="matLead"></p>
+   </div>
+   <div id="matGrid"></div>
+ </div>
+</section>
+
 <section class="alt" id="recois">
  <div class="wrap">
    <div class="head">
@@ -246,6 +285,7 @@
 <!-- 9. Vos questions -->
 <section id="faq">
  <div class="wrap">
+   <img class="sm-sep" src="images/logo/separateur.svg" alt="" aria-hidden="true" width="600" height="44">
    <div class="head">
      <div class="eyebrow" data-i18n="faq.eyebrow"></div>
      <h2 data-i18n="faq.title"></h2>
@@ -411,7 +451,7 @@
  <div class="wrap">
    <div class="foot">
      <div>
-       <img src="images/img2.png" alt="SolarMei">
+       <img class="ft-logo" src="images/logo.svg" alt="SolarMei" width="120" height="56">
        <p class="ft-tag" data-i18n="ft.tag"></p>
      </div>
      <div><h5 data-i18n="ft.h1"></h5>
@@ -428,6 +468,7 @@
    </div>
    <div class="foot-bottom">
      <span data-i18n="ft.legal"></span>
+     <span class="ft-stats" data-i18n="ft.stats"></span>
      <span><a href="terms.html" data-i18n="ft.mentions"></a> · <a href="privacy.html" data-i18n="ft.privacy"></a></span>
    </div>
    <p class="foot-note" data-i18n="ft.note"></p>
@@ -438,5 +479,8 @@
 
 <script src="script.js"></script>
 <script src="catalogue.js"></script>
+<script src="calc.js"></script>
+<script src="analytics.js"></script>
+<script src="materiel.js"></script>
 </body>
 </html>

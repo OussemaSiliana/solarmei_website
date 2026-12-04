@@ -5,6 +5,16 @@
 
 const CAT_L = {
  fr:{
+  aioT:'Tout-en-un, vraiment simple',
+  aioA:'Batterie + onduleur',
+  aioAs:'livrés ensemble, déjà assortis',
+  aioB:'+ vos panneaux',
+  aioBs:'seuls à raccorder, posés par l’installateur',
+  aioC:'= maison secourue',
+  aioCs:'le kit prend le relais tout seul à la coupure',
+  aioP:'Batterie sur prise : tout-en-un, même sans panneaux. Branchez-la, c’est prêt.',
+  aioTag:'Tout-en-un · batterie + onduleur',
+  aioTagP:'Tout-en-un · sans panneaux, sur prise',
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques reconnues, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'de secours, selon ce qui est branché', clim:'Une clim inverter', price:'Prix estimé, TTC posé, hors panneaux',
@@ -19,6 +29,16 @@ const CAT_L = {
   panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire.'
  },
  en:{
+  aioT:'All-in-one, truly simple',
+  aioA:'Battery + inverter',
+  aioAs:'delivered together, already matched',
+  aioB:'+ your solar panels',
+  aioBs:'the only thing to connect, fitted by the installer',
+  aioC:'= home backed up',
+  aioCs:'the kit takes over on its own when the power cuts',
+  aioP:'Plug-in battery: all-in-one, no panels needed. Plug it in and you are set.',
+  aioTag:'All-in-one · battery + inverter',
+  aioTagP:'All-in-one · no panels, plugs in',
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from recognised brands, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'of backup, depending on what is plugged in', clim:'One inverter A/C', price:'Estimated price, incl. tax, installed, panels excluded',
@@ -33,20 +53,40 @@ const CAT_L = {
   panelsTxt:'ANME-approved, supplied and fitted by the partner installer.'
  },
  ar:{
-  eyebrow:'منتوجات Accès', title:'اختار قدّاش من ساعة إسعاف تحبّ.',
-  lead:'أوندولور هيبريد وباتري ليثيوم-حديد-فوسفات (LFP) من ماركات معروفة، يركّبهم تقني مرخّص. السوايع محسوبة بباتري مشحونة وبلاش شمس.',
-  hoursLbl:'إسعاف، على حساب اللي مبريّز', clim:'مكيّف إنفرتر', price:'سوم تقديري، بالأداءات ومركّب، من غير الألواح',
-  details:'التفاصيل', notify:'علّمني كي تخرج', callKit:'كلّموني على هالكيت',
-  compo:'شنوّة فيها', usage:'شنوّة تشغّل', autonomy:'سوايع الإسعاف', warranty:'الضمان', panels:'الألواح', how:'كيفاش تخدم',
-  status:'ماركات مختارة · العقد مع المزوّد في الطريق · تاخو الماركة اللي قبلتها الستاغ، مكتوبة في الدوفي متاعك. ملفات الستاغ: أوندولور Solinteg تحطّ في أكتوبر 2026، وSAJ قاعد يتحضّر.',
-  money:'الأسوام: تقدير ديسمبر 2026؛ السوم النهائي في الدوفي، نفسو للناس الكل. العربون يرجعلك كان الستاغ ترفض المعدّات. تنجم تخلّص على مراحل: بنك، تمويل صغير ولا تمويل إسلامي؛ نوجّهوك.',
-  ref:'منتوجات Référence، بالكوموند: أوندولور Fronius ولا Kostal، باتري Pylontech ولا Alpha ESS. السوم والمدّة في الدوفي.',
-  panneaux:'الألواح: مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.',
-  heat:'في السخانة الكبيرة، بالمكيّف، احسب قريب 20 % أقل.',
-  warrantyTxt:'5 سنين على الأقل، الأوندولور والباتري؛ حتى لـ 10 سنين على الباتري على حساب الموديل. المدّة بالضبط، بالسنين وبالدورات، مكتوبة في الدوفي متاعك.',
-  panelsTxt:'مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.'
+  aioT:'الكلّ في واحد، وبسيط حقًا',
+  aioA:'بطارية + عاكس',
+  aioAs:'يُسلَّمان معًا ومتوافقان مسبقًا',
+  aioB:'+ ألواحك الشمسية',
+  aioBs:'هي وحدها ما يُوصَل، ويركّبها المركّب',
+  aioC:'= منزل بتزويد احتياطي',
+  aioCs:'يتولّى الطقم التزويد تلقائيًا عند الانقطاع',
+  aioP:'بطارية على المقبس: الكلّ في واحد، حتى دون ألواح. صِلها بالمقبس وتصبح جاهزة.',
+  aioTag:'الكلّ في واحد · بطارية + عاكس',
+  aioTagP:'الكلّ في واحد · دون ألواح، على المقبس',
+  eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
+  lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات معروفة، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
+  hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'مكيّف إنفرتر واحد', price:'سعر تقديري، شامل الضرائب والتركيب، دون الألواح',
+  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب اتصالاً بشأن هذا الطقم',
+  compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
+  status:'علامات مختارة · عقد المورّد قيد الإبرام · تحصل على العلامة التي قبلتها الستاغ، مكتوبة في عرض السعر الخاص بك. ملفات الستاغ: قُدّم ملف عاكس Solinteg في أكتوبر 2026، وملف SAJ قيد الإعداد.',
+  money:'الأسعار: تقدير ديسمبر 2026؛ والسعر النهائي في عرض السعر، وهو نفسه للجميع. يُردّ العربون إذا رفضت الستاغ المعدّات. الدفع بالتقسيط: عبر البنك أو التمويل الصغير أو التمويل الإسلامي؛ ونحن نرشدك.',
+  ref:'مجموعة Référence، حسب الطلب: عاكسات Fronius أو Kostal، وبطاريات Pylontech أو Alpha ESS. السعر والآجال في عرض السعر.',
+  panneaux:'الألواح: معتمدة من ANME، يوفّرها ويركّبها المركّب الشريك.',
+  heat:'في الحرّ الشديد، ومع تشغيل المكيّف، احسب نحو 20 % أقل.',
+  warrantyTxt:'5 سنوات على الأقل للعاكس والبطارية؛ وحتى 10 سنوات للبطارية حسب الطراز. المدة الدقيقة، بالسنوات وبعدد الدورات، مكتوبة في عرض السعر الخاص بك.',
+  panelsTxt:'معتمدة من ANME، يوفّرها ويركّبها المركّب الشريك.'
  },
  zh:{
+  aioT:'一体化，真正简单',
+  aioA:'电池 + 逆变器',
+  aioAs:'一起交付，预先匹配',
+  aioB:'+ 您的光伏板',
+  aioBs:'只需连接光伏板，由安装商安装',
+  aioC:'= 停电家里照常',
+  aioCs:'停电时套装自动接管',
+  aioP:'插座式电池：一体化，无需光伏板。插上即可使用。',
+  aioTag:'一体化 · 电池 + 逆变器',
+  aioTagP:'一体化 · 无需光伏板，即插即用',
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'知名品牌的混合逆变器和磷酸铁锂（LFP）电池，由持证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'一台变频空调', price:'估算价，含税含安装，不含光伏板',
@@ -64,57 +104,57 @@ const CAT_L = {
 
 const INV = {
  fr:'Onduleur hybride SAJ H2 6 kW ou Solinteg M2HS 5 kW', en:'SAJ H2 6 kW or Solinteg M2HS 5 kW hybrid inverter',
- ar:'أوندولور هيبريد SAJ H2 6 kW ولا Solinteg M2HS 5 kW', zh:'SAJ H2 6 kW 或 Solinteg M2HS 5 kW 混合逆变器'};
+ ar:'عاكس هجين SAJ H2 6 kW أو Solinteg M2HS 5 kW', zh:'SAJ H2 6 kW 或 Solinteg M2HS 5 kW 混合逆变器'};
 
 const PRODUITS = [
  {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 9 500 DT',en:'≈ 9,500 TND',ar:'≈ 9 500 DT',zh:'约 9 500 第纳尔'},
-  name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'دار \u20665 kWh\u2069', zh:'住宅 5 kWh'},
+  name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'منزل \u20665 kWh\u2069', zh:'住宅 5 kWh'},
   hours:{fr:'1 h 30 → 8 h', en:'1 h 30 → 8 h', ar:'1h30 → 8h', zh:'1.5 → 8 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
-  usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h.', en:'Fridge, lights, router, TV and fan: about 8 h.', ar:'الفريجيدار، الضو، البوكس، التلفزة والفنتيلاتور: قريب 8 سوايع.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时。'},
+  usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h.', en:'Fridge, lights, router, TV and fan: about 8 h.', ar:'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时。'},
   compo:{fr:[INV.fr,'Batterie LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
          en:[INV.en,'5 kWh LFP battery from the same brand','STEG-accepted brand written on your quote'],
-         ar:[INV.ar,'باتري LFP 5 kWh من نفس الماركة','الماركة اللي قبلتها الستاغ مكتوبة في الدوفي متاعك'],
+         ar:[INV.ar,'بطارية LFP 5 kWh من العلامة نفسها','العلامة التي قبلتها الستاغ مكتوبة في عرض السعر الخاص بك'],
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 13 300 DT',en:'≈ 13,300 TND',ar:'≈ 13 300 DT',zh:'约 13 300 第纳尔'},
-  name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'دار \u206610 kWh\u2069', zh:'住宅 10 kWh'},
+  name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'منزل \u206610 kWh\u2069', zh:'住宅 10 kWh'},
   hours:{fr:'3 h → 16 h', en:'3 h → 16 h', ar:'3h → 16h', zh:'3 → 16 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
-  usage:{fr:'Deux batteries de 5 kWh : toute la soirée, et la clim plusieurs heures.', en:'Two 5 kWh batteries: the whole evening, and the A/C for several hours.', ar:'زوز باتريات 5 kWh: السهرية الكل، والمكيّف برشة سوايع.', zh:'两块 5 kWh 电池：整个晚上，外加空调运行数小时。'},
+  usage:{fr:'Deux batteries de 5 kWh : toute la soirée, et la clim plusieurs heures.', en:'Two 5 kWh batteries: the whole evening, and the A/C for several hours.', ar:'بطاريتان من 5 kWh: السهرة كلها، والمكيّف لعدة ساعات.', zh:'两块 5 kWh 电池：整个晚上，外加空调运行数小时。'},
   compo:{fr:[INV.fr,'2 batteries LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
          en:[INV.en,'2 × 5 kWh LFP batteries from the same brand','STEG-accepted brand written on your quote'],
-         ar:[INV.ar,'زوز باتريات LFP 5 kWh من نفس الماركة','الماركة اللي قبلتها الستاغ مكتوبة في الدوفي متاعك'],
+         ar:[INV.ar,'بطاريتان LFP 5 kWh من العلامة نفسها','العلامة التي قبلتها الستاغ مكتوبة في عرض السعر الخاص بك'],
          zh:[INV.zh,'2 块同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm16', kwh:16, vente:true, brand:'SAJ', price:{fr:'≈ 17 000 DT',en:'≈ 17,000 TND',ar:'≈ 17 000 DT',zh:'约 17 000 第纳尔'},
   name:{fr:'Villa 16 kWh', en:'Villa 16 kWh', ar:'فيلا \u206616 kWh\u2069', zh:'别墅 16 kWh'},
   hours:{fr:'4 h 45 → 27 h', en:'4 h 45 → 27 h', ar:'4h45 → 27h', zh:'4.75 → 27 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30', ar:'≈ 9h30', zh:'约 9.5 小时'},
-  usage:{fr:'La maison secourue toute la nuit, la clim comprise.', en:'The backed-up home through the night, A/C included.', ar:'الدار المحمية الليل الكل، والمكيّف معاها.', zh:'备用回路整夜供电，包括空调。'},
+  usage:{fr:'La maison secourue toute la nuit, la clim comprise.', en:'The backed-up home through the night, A/C included.', ar:'المنزل مزوَّد احتياطيًا طوال الليل، بما في ذلك المكيّف.', zh:'备用回路整夜供电，包括空调。'},
   compo:{fr:['Onduleur hybride SAJ H2 6 kW','Batterie SAJ B3 LFP 16 kWh, un seul bloc','Bloc de plus de 15 kWh : posé dans un local adapté'],
          en:['SAJ H2 6 kW hybrid inverter','SAJ B3 16 kWh LFP battery, single block','Block above 15 kWh: installed in a suitable room'],
-         ar:['أوندولور هيبريد SAJ H2 6 kW','باتري SAJ B3 LFP 16 kWh، بلوك واحد','بلوك فوق 15 kWh: يتركّب في بلاصة مناسبة'],
+         ar:['عاكس هجين SAJ H2 6 kW','بطارية SAJ B3 LFP 16 kWh، كتلة واحدة','كتلة تفوق 15 kWh: تُركَّب في غرفة مناسبة'],
          zh:['SAJ H2 6 kW 混合逆变器','SAJ B3 16 kWh 磷酸铁锂电池，单体','超过 15 kWh 的电池需安装在合适的房间']}},
 
  {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
-  name:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'باتري على البريزة \u20665 kWh\u2069', zh:'插座式电池 5 kWh'},
+  name:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'بطارية على المقبس \u20665 kWh\u2069', zh:'插座式电池 5 kWh'},
   hours:{fr:'1 h 30 → 24 h', en:'1 h 30 → 24 h', ar:'1h30 → 24h', zh:'1.5 → 24 小时'},
-  range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من 2,5 kW لـ 150 W', zh:'负载 2.5 kW 至 150 W'},
+  range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من ⁦2,5 kW⁩ إلى ⁦150 W⁩', zh:'负载 2.5 kW 至 150 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
-  title:{fr:'Restez connecté pendant les coupures.', en:'Stay connected through power cuts.', ar:'ابقى مكونكتي وقت القصّان.', zh:'停电时保持在线。'},
+  title:{fr:'Restez connecté pendant les coupures.', en:'Stay connected through power cuts.', ar:'ابقَ متصلاً أثناء انقطاع الكهرباء.', zh:'停电时保持在线。'},
   steps:{fr:['Branchez-la sur une prise murale avec terre : elle se charge en 2 à 4 h.','Branchez sur elle la box internet, le frigo, la télé ou une clim inverter jusqu’à 12 000 BTU, et laissez-les branchés.','Coupure : elle prend le relais toute seule, en ≈ 15 ms.'],
          en:['Plug it into an earthed wall socket: it charges in 2 to 4 h.','Plug the internet router, fridge, TV or an inverter A/C up to 12,000 BTU into it, and leave them plugged in.','Power cut: it takes over on its own, in ≈ 15 ms.'],
-         ar:['بريّزها في بريزة حيط فيها تيرّ: تتشحن في 2 لـ 4 سوايع.','بريّز فيها البوكس، الفريجيدار، التلفزة ولا مكيّف إنفرتر حتى لـ 12 000 BTU، وخلّيهم مبريّزين.','كي يقصّ الضو: تخدم وحدها، في ≈ 15 ms.'],
+         ar:['صِلها بمقبس جداري مؤرَّض: تُشحن في 2 إلى 4 ساعات.','صِل بها المودم أو الثلاجة أو التلفاز أو مكيّف إنفرتر حتى 12 000 BTU، واتركها موصولة.','عند الانقطاع: تتولّى التزويد تلقائيًا، في ≈ 15 ms.'],
          zh:['插入带接地的墙壁插座：2 至 4 小时充满。','把路由器、冰箱、电视或 12 000 BTU 以内的变频空调插在它上面，并保持插着。','停电时：约 15 毫秒内自动接管供电。']},
-  note:{fr:'Branchement direct au mur, sans rallonge.', en:'Plug straight into the wall, without an extension lead.', ar:'بريّزها طول في الحيط، من غير رالونج.', zh:'直接插墙，不用延长线。'},
-  status:{fr:'En test chez SolarMei · vente après nos essais et le cadre STEG.', en:'Being tested by SolarMei · on sale after our tests and the STEG framework.', ar:'في التجربة عند SolarMei · تتباع بعد التجارب متاعنا وإطار الستاغ.', zh:'SolarMei 测试中 · 测试完成且 STEG 框架明确后上市。'},
+  note:{fr:'Branchement direct au mur, sans rallonge.', en:'Plug straight into the wall, without an extension lead.', ar:'توصيل مباشر بالمقبس الجداري، دون سلك تمديد.', zh:'直接插墙，不用延长线。'},
+  status:{fr:'En test chez SolarMei · vente après nos essais et le cadre STEG.', en:'Being tested by SolarMei · on sale after our tests and the STEG framework.', ar:'قيد التجربة لدى SolarMei · البيع بعد تجاربنا وإطار الستاغ.', zh:'SolarMei 测试中 · 测试完成且 STEG 框架明确后上市。'},
   compo:{fr:['Batterie LFP 5,12 kWh et onduleur intégré 2,5 kW','Prise secours : vos appareils se branchent dessus','Usage en secours uniquement'],
          en:['5.12 kWh LFP battery with built-in 2.5 kW inverter','Backup socket: your appliances plug into it','Backup use only'],
-         ar:['باتري LFP 5,12 kWh وأوندولور مدمج 2,5 kW','بريزة إسعاف: الأجهزة متاعك تتبريّز فيها','للإسعاف برك'],
+         ar:['بطارية LFP 5,12 kWh وعاكس مدمج 2,5 kW','مقبس احتياطي: تُوصَل به أجهزتك','للاستعمال الاحتياطي فقط'],
          zh:['5.12 kWh 磷酸铁锂电池，内置 2.5 kW 逆变器','备用插座：电器直接插在上面','仅作备用电源']}}
 ];
 
@@ -123,20 +163,19 @@ let CATLANG = 'fr';
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 /* Batterie en perspective : un bloc par 5 kWh (16 kWh : un grand bloc), jauge ciel. */
+/* Visuel de carte : dessin « produire · stocker · utiliser » sous le soleil du logo, un par solution. */
 function smVisuel(p){
-  const on = p.vente, body = on ? '#0E6461' : '#5B6563', top = on ? '#1F9FC5' : '#8A9593', side = on ? '#0A4744' : '#46504E';
-  const blocs = p.id === 'sm10' ? 2 : 1, tall = p.id === 'sm16' ? 1.35 : 1;
-  let g = '';
-  for(let i = 0; i < blocs; i++){
-    const x = 38 + i * 30 - (blocs - 1) * 15, h = 40 * tall, y = 70 - h;
-    g += '<g><path d="M' + x + ' ' + y + 'l22 -8 l22 8 l-22 8z" fill="' + top + '"/>' +
-      '<path d="M' + x + ' ' + y + 'l22 8 v' + h + ' l-22 -8z" fill="' + body + '"/>' +
-      '<path d="M' + (x + 22) + ' ' + (y + 8) + 'l22 -8 v' + h + ' l-22 8z" fill="' + side + '"/>' +
-      '<path d="M' + (x + 6) + ' ' + (y + 12) + 'l10 3.6 v' + (h - 18) + ' l-10 -3.6z" fill="#8BD3E8" opacity=".9"/></g>';
-  }
-  if(p.id === 'prise') g += '<g transform="translate(84 46)"><rect width="22" height="22" rx="5" fill="#fff" stroke="' + body + '" stroke-width="2"/><circle cx="8" cy="11" r="2" fill="' + body + '"/><circle cx="14" cy="11" r="2" fill="' + body + '"/></g>';
-  return '<svg viewBox="0 0 120 84" aria-hidden="true"><circle cx="100" cy="16" r="8" fill="#FBBF24"/><ellipse cx="60" cy="76" rx="40" ry="5" fill="#0A4744" opacity=".12"/>' + g + '</svg>';
+  const f = {sm5:'kit5', sm10:'kit10', sm16:'kit16', prise:'prise'}[p.id] || 'kit5';
+  return '<img src="images/sol/' + f + '.svg" alt="" width="450" height="300" loading="lazy" decoding="async">';
 }
+
+/* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
+const SM_IC = {
+  kit:'<svg viewBox="0 0 32 32"><rect x="4" y="6" width="11" height="20" rx="2.5" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 15h4M7.5 19h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="17" y="9" width="11" height="17" rx="2.5" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8"/><path d="M23.6 12.5l-2.4 4.2h3l-2.4 4.3" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  pan:'<svg viewBox="0 0 32 32"><path d="M5 22l4-12h18l-4 12z" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.7 10l-2.7 12M18.3 10l-2.7 12M7 16h18" stroke="currentColor" stroke-width="1.4"/><path d="M14 22v4M10 26h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="26" cy="5.5" r="2.4" fill="#FF883F"/></svg>',
+  home:'<svg viewBox="0 0 32 32"><path d="M5 15L16 6l11 9v11H5z" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="13" y="17" width="6" height="9" rx="1" fill="#FF883F" stroke="currentColor" stroke-width="1.6"/></svg>',
+  plug:'<svg viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="4" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="5.5" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="16" r="1.1" fill="currentColor"/><circle cx="18" cy="16" r="1.1" fill="currentColor"/></svg>'
+};
 
 function smRenderCatalogue(){
   const t = CAT_L[CATLANG], L = CATLANG;
@@ -149,20 +188,28 @@ function smRenderCatalogue(){
   const s = q('catStatus'); if(s) s.textContent = t.status;
   const m = q('catMoney'); if(m) m.textContent = t.money;
   const r = q('catRef'); if(r) r.textContent = t.ref;
+  const a = q('catAio'); if(a) a.innerHTML =
+    '<p class="aio-t">' + esc(t.aioT) + '</p><ol class="aio-eq">' +
+    '<li class="aio-i aio-i--kit"><span class="aio-ic" aria-hidden="true">' + SM_IC.kit + '</span><b>' + esc(t.aioA) + '</b><small>' + esc(t.aioAs) + '</small></li>' +
+    '<li class="aio-i"><span class="aio-ic" aria-hidden="true">' + SM_IC.pan + '</span><b>' + esc(t.aioB) + '</b><small>' + esc(t.aioBs) + '</small></li>' +
+    '<li class="aio-i aio-i--ok"><span class="aio-ic" aria-hidden="true">' + SM_IC.home + '</span><b>' + esc(t.aioC) + '</b><small>' + esc(t.aioCs) + '</small></li>' +
+    '</ol><p class="aio-p"><span class="aio-ic aio-ic--s" aria-hidden="true">' + SM_IC.plug + '</span>' + esc(t.aioP) + '</p>';
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
+    const share = '<a class="share-kit" data-kit="' + p.id + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://wa.me/?text=' + encodeURIComponent(T('share.msg') + ' ' + p.name[L] + ' (' + p.brand + ') · ' + p.hours[L] + ' — https://solarmei.com/#catalogue') + '" aria-label="' + esc(T('share') + ' · ' + p.name[L]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="18" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="19" r="2.6" fill="currentColor"/></svg>' + esc(T('share')) + '</a>';
     const body = p.steps
       ? '<p class="pcard-use"><b>' + esc(p.title[L]) + '</b></p><ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p class="pcard-ex">' + esc(p.note[L]) + '</p><p class="pcard-status">' + esc(p.status[L]) + '</p>'
       : '<p class="pcard-use">' + esc(p.usage[L]) + '</p>';
     const head = '<div class="pcard-vis">' + smVisuel(p) + '</div>' +
       '<span class="pcard-badge" dir="ltr">' + esc(p.brand) + '</span>' +
+      '<span class="pcard-aio">' + (p.vente ? SM_IC.kit : SM_IC.plug) + esc(p.vente ? t.aioTag : t.aioTagP) + '</span>' +
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span class="num">' + esc(p.hours[L]) + '</span></div>' +
-      '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></div>' +
+      '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></div>' +
       '<p class="pcard-clim">' + esc(t.clim) + ' : <b class="num">' + esc(p.climH[L]) + '</b></p>';
     const foot = '<div class="pcard-foot">' +
-        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + action +
+        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
       '</div>';
     const open = '<article class="pcard' + (p.vente ? '' : ' pcard--trial pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
     return p.steps
@@ -177,7 +224,7 @@ function smOpenProd(id){
   document.getElementById('pmName').textContent = p.name[L];
   const blk = (h, inner) => '<div class="pm-block"><h4>' + esc(h) + '</h4>' + inner + '</div>';
   document.getElementById('pmBody').innerHTML =
-    '<div class="pm-power"><b><span class="num">' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></em></div>' +
+    '<div class="pm-power"><b><span class="num">' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + ', <span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></em></div>' +
     (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
     (p.steps ? blk(t.how, '<ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p>' + esc(p.note[L]) + '</p>')
              : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
@@ -216,4 +263,4 @@ function smCatLang(l){
 }
 document.addEventListener('smlang', e => smCatLang(e.detail));
 document.addEventListener('keydown', e => { if(e.key === 'Escape'){ smCloseProd(); } });
-smCatLang('fr');
+smCatLang(typeof lang !== 'undefined' ? lang : 'fr');
