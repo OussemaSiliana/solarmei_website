@@ -123,7 +123,7 @@ Deux visuels sont encore chargés depuis Unsplash et Pexels : pour les rendre au
 Les deux formulaires (devis et « Ma sélection ») envoient la demande **directement** vers contact@solarmei.com via **Web3Forms**.
 
 1. Créer une clé d'accès sur web3forms.com avec l'adresse contact@solarmei.com.
-2. Dans `script.js`, tout en haut, la coller dans `const WEB3FORMS_KEY = '';`.
+2. Dans `script.js`, tout en haut, la coller dans `const WEB3FORMS_KEY` (renseignée le 04/12/2026).
 3. Commiter sur `main`.
 
 Tant que la clé est vide, les formulaires ouvrent la messagerie du visiteur (mailto) : c'est la solution de secours.

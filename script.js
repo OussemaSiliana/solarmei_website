@@ -4,7 +4,7 @@
  * Clé Web3Forms (créée sur web3forms.com avec contact@solarmei.com).
  * Tant qu'elle est vide, les formulaires ouvrent la messagerie du visiteur (solution de secours).
  * Cette clé est publique par nature : elle peut figurer dans le code. */
-const WEB3FORMS_KEY = '';
+const WEB3FORMS_KEY = 'e22a79d3-c075-4c37-a3cf-6c20f2a30d45';
 const SM_EMAIL = 'contact@solarmei.com';
 
 const I18N = {
