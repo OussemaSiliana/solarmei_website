@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolarMei · Le solaire qui tient pendant la coupure — Plug into the sun</title>
-<meta name="description" content="Batterie et onduleur hybride posés par un installateur agréé, dossier STEG déposé par SolarMei. Comprendre le solaire en dix schémas. Prix sur devis, le même pour tous.">
+<meta name="description" content="Batterie et onduleur hybride posés par un installateur agréé ; SolarMei dépose le dossier STEG du matériel. Comprendre le solaire en dix schémas. Prix du matériel le même pour tous.">
 <meta name="theme-color" content="#0E6461">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,13 +15,14 @@
 <header>
  <div class="wrap nav">
    <a class="brand" href="#top"><img src="images/img1.png" alt="SolarMei"></a>
-   <button type="button" class="cartbtn" onclick="smOpenPanier()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg><span id="cartLabel"></span><span class="cartn" id="cartCount">0</span></button><button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+   <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
      <a href="#catalogue" data-i18n="nav.gamme"></a>
      <a href="#achat" data-i18n="nav.achat"></a>
      <a href="#faq" data-i18n="nav.faq"></a>
      <a href="#installateurs" data-i18n="nav.pro"></a>
+     <a href="#partners" class="en-only" lang="en">Partners</a>
      <a href="#mission" data-i18n="nav.about"></a>
      <div class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button><button data-lang="ar" lang="ar">العربية</button></div>
      <a href="#cta" class="btn btn--primary btn--sm" data-i18n="nav.cta"></a>
@@ -163,27 +164,7 @@
    <div id="pmBody"></div>
    <div class="pm-cta">
      <button type="button" class="btn btn--primary" id="pmAdd"></button>
-     <a href="#cta" class="btn btn--ghost" id="pmCall" onclick="smCloseProd()"></a>
    </div>
- </div>
-</div>
-
-<div class="cart" id="cart" onclick="if(event.target===this)smClosePanier()">
- <div class="cart-box" role="dialog" aria-modal="true">
-   <button type="button" class="pm-x" onclick="smClosePanier()" aria-label="×">&times;</button>
-   <h3 class="cart-h" id="cartTitle"></h3>
-   <div id="cartItems"></div>
-   <form class="cart-form" id="cartForm" onsubmit="smCartSubmit(event)">
-     <label><span data-i18n="f.nom"></span><input type="text" name="nom" required autocomplete="name"></label>
-     <label><span data-i18n="f.tel"></span>
-       <span class="tel"><span class="tel-cc"><span class="flag"></span><span class="dial"></span><span class="chev" aria-hidden="true">▾</span><select name="cc" class="sel-cc" data-i18n-aria="f.cc"></select></span><input type="tel" name="tel" required inputmode="tel" pattern="[+0-9 ()\-]{6,20}" autocomplete="tel-national"></span></label>
-     <label><span data-i18n="f.email"></span><input type="email" name="email" autocomplete="email" dir="ltr"></label>
-     <label><span data-i18n="f.gouv"></span><select name="gouv" required class="sel-gouv"></select></label>
-     <label><span data-i18n="f.msg"></span><textarea name="msg"></textarea></label>
-     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-     <button type="submit" class="btn btn--primary" data-i18n="f.send"></button>
-     <div class="form-ok" role="status"></div>
-   </form>
  </div>
 </div>
 
@@ -227,7 +208,6 @@
      <li class="step reveal"><span class="step-n">4</span><h4 data-i18n="buy.4.t"></h4><p data-i18n="buy.4.p"></p></li>
      <li class="step reveal"><span class="step-n">5</span><h4 data-i18n="buy.5.t"></h4><p data-i18n="buy.5.p"></p></li>
    </ol>
-   <div class="pay reveal"><h4 data-i18n="buy.pay.t"></h4><p data-i18n="buy.pay.p"></p></div>
  </div>
 </section>
 
@@ -328,6 +308,26 @@
  </div>
 </section>
 
+<!-- 11 bis. Partners (English only: funders, manufacturers, businesses) -->
+<section id="partners" class="en-only" lang="en">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow">Partners</div>
+     <h2>Work with SolarMei</h2>
+     <p class="lead">SolarMei brings home batteries and hybrid inverters to Tunisian households, fitted by ANME-approved installers, with equipment filed for STEG acceptance. We are talking to three kinds of partners.</p>
+   </div>
+   <div class="grid-3">
+     <div class="card reveal"><h4>Funders</h4><p>Impact investors, development banks and climate funds: the first installations are planned for the first half of 2027, after STEG acceptance. Ask us for the plan and the figures.</p></div>
+     <div class="card reveal"><h4>Manufacturers</h4><p>Hybrid inverter and LFP battery makers ready to give a written warranty for Tunisia, in years and in cycles, and to file each model for STEG acceptance.</p></div>
+     <div class="card reveal"><h4>Businesses in Tunisia</h4><p>Shops, offices, clinics and workshops on a low-voltage supply that lose sales or stock during outages: we size a system with you.</p></div>
+   </div>
+   <div class="join reveal">
+     <p><strong>Write to us:</strong> <a href="mailto:contact@solarmei.com?subject=Partnership" dir="ltr">contact@solarmei.com</a>, or leave your number below and we will call you.</p>
+     <a href="#cta" class="btn btn--primary" onclick="smPreselect('commerce')">Get a call back</a>
+   </div>
+ </div>
+</section>
+
 <!-- 12. Notre mission, qui nous sommes -->
 <section class="alt" id="mission">
  <div class="wrap">
@@ -371,20 +371,22 @@
        <p class="who-sells" data-i18n="cta.who"></p>
      </div>
      <form class="devis" id="devis" onsubmit="smDevis(event)">
-       <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="name"></div>
+       <div class="full kitpick" id="kitPick" hidden><span data-i18n="f.kit"></span> <b></b><button type="button" class="kit-x" onclick="smClearKit()" data-i18n-aria="f.kitX">&times;</button></div>
+       <input type="hidden" name="kit" id="d-kit">
+       <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="given-name"></div>
        <div><label for="d-tel" data-i18n="f.tel"></label>
          <div class="tel"><span class="tel-cc"><span class="flag"></span><span class="dial"></span><span class="chev" aria-hidden="true">▾</span><select name="cc" class="sel-cc" data-i18n-aria="f.cc"></select></span><input id="d-tel" type="tel" name="tel" required inputmode="tel" pattern="[+0-9 ()\-]{6,20}" autocomplete="tel-national"></div></div>
-       <div><label for="d-email" data-i18n="f.email"></label><input id="d-email" type="email" name="email" autocomplete="email" dir="ltr"></div>
        <div><label for="d-gouv" data-i18n="f.gouv"></label><select id="d-gouv" name="gouv" required class="sel-gouv"></select></div>
-       <div class="full"><label for="d-besoin" data-i18n="f.besoin"></label><select id="d-besoin" name="besoin" required>
-         <option value="soir" data-i18n="b.soir"></option>
-         <option value="clim" data-i18n="b.clim"></option>
-         <option value="prise" data-i18n="b.prise"></option>
-         <option value="pro" data-i18n="b.pro"></option>
-         <option value="commerce" data-i18n="b.commerce"></option>
-         <option value="nsp" data-i18n="b.nsp"></option>
+       <div><label for="d-lieu" data-i18n="f.lieu"></label><select id="d-lieu" name="lieu" required>
+         <option value="maison" data-i18n="l.maison"></option>
+         <option value="appart" data-i18n="l.appart"></option>
+         <option value="commerce" data-i18n="l.commerce"></option>
+         <option value="pro" data-i18n="l.pro"></option>
        </select></div>
-       <div class="full"><label for="d-msg" data-i18n="f.msg"></label><textarea id="d-msg" name="msg"></textarea></div>
+       <fieldset class="full opts"><legend data-i18n="f.app"></legend><label class="opt"><input type="checkbox" name="app" value="frigo"><span data-i18n="a.frigo"></span></label><label class="opt"><input type="checkbox" name="app" value="lum"><span data-i18n="a.lum"></span></label><label class="opt"><input type="checkbox" name="app" value="tele"><span data-i18n="a.tele"></span></label><label class="opt"><input type="checkbox" name="app" value="ventil"><span data-i18n="a.ventil"></span></label><label class="opt"><input type="checkbox" name="app" value="clim"><span data-i18n="a.clim"></span></label><label class="opt"><input type="checkbox" name="app" value="pompe"><span data-i18n="a.pompe"></span></label></fieldset>
+       <fieldset class="full opts"><legend data-i18n="f.pv"></legend><label class="opt"><input type="radio" name="pv" value="oui" required><span data-i18n="pv.oui"></span></label><label class="opt"><input type="radio" name="pv" value="non"><span data-i18n="pv.non"></span></label><label class="opt"><input type="radio" name="pv" value="nsp"><span data-i18n="pv.nsp"></span></label></fieldset>
+       <fieldset class="full opts"><legend data-i18n="f.rappel"></legend><label class="opt"><input type="radio" name="rappel" value="fr"><span data-i18n="r.fr"></span></label><label class="opt"><input type="radio" name="rappel" value="darija"><span data-i18n="r.darija"></span></label><label class="opt"><input type="radio" name="rappel" value="en"><span data-i18n="r.en"></span></label></fieldset>
+       <label class="full consent"><input type="checkbox" name="consent" required><span data-i18n="f.consent"></span></label>
        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
        <div class="full"><button type="submit" class="btn btn--primary" data-i18n="f.send"></button></div>
        <div class="full form-ok" role="status"></div>
