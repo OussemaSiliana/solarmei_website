@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Une rue dans le noir pendant la coupure ; une seule maison reste éclairée grâce à sa batterie" data-aria-en="A street in the dark during the outage; one house stays lit thanks to its battery" data-aria-ar="نهج في الظلام وقت القصّة؛ دار وحدة تبقى مضوّية بفضل الباتري متاعها" data-aria-zh="停电时整条街一片漆黑；只有一栋房子因为有电池而灯火通明" style="border-radius:18px">
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .h00-lit{animation:h00-on .9s ease-out .7s both}
+ .h00-glow{animation:h00-glow 1.4s ease-out .7s both}
+ .h00-star{animation:h00-tw 3.2s ease-in-out infinite alternate}
+}
+@keyframes h00-on{from{opacity:.12}to{opacity:1}}
+@keyframes h00-glow{from{opacity:0}to{opacity:.55}}
+@keyframes h00-tw{from{opacity:.35}to{opacity:1}}
+</style>
+<defs>
+ <linearGradient id="h00-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B3A52"/><stop offset=".6" stop-color="#102A2C"/><stop offset="1" stop-color="#14201F"/></linearGradient>
+ <radialGradient id="h00-halo" cx=".82" cy=".1" r=".6"><stop offset="0" stop-color="#1F9FC5" stop-opacity=".45"/><stop offset="1" stop-color="#1F9FC5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="h00-warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FBBF24" stop-opacity=".9"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="440" rx="18" fill="url(#h00-sky)"/>
+<rect width="600" height="440" rx="18" fill="url(#h00-halo)"/>
+<g fill="#DFF2FA"><circle class="h00-star" cx="60" cy="70" r="1.6"/><circle class="h00-star" cx="140" cy="40" r="1.2" style="animation-delay:.8s"/><circle class="h00-star" cx="230" cy="95" r="1.4" style="animation-delay:1.6s"/><circle class="h00-star" cx="330" cy="50" r="1.2" style="animation-delay:.4s"/><circle class="h00-star" cx="420" cy="110" r="1.5" style="animation-delay:1.2s"/><circle class="h00-star" cx="545" cy="150" r="1.2" style="animation-delay:2s"/></g>
+<path d="M512 58a26 26 0 1 0 22 40a21 21 0 1 1 -22 -40z" fill="#DFF2FA" opacity=".9"/>
+<rect x="24" y="24" width="250" height="34" rx="9" fill="#C2410C"/>
+<text x="38" y="47" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" data-en="8 PM → 1 AM · STEG OUTAGE" data-ar="20h → 1h · قصّة الستاغ" data-zh="20:00 → 1:00 · STEG 停电">20 h → 1 h · COUPURE STEG</text>
+<rect x="0" y="360" width="600" height="80" fill="#0E1817"/>
+<path d="M0 372h600" stroke="#2A3837" stroke-width="3" stroke-dasharray="26 18"/>
+<g fill="#1E2B2A" stroke="#2A3837" stroke-width="2">
+ <path d="M18 362v-110l62 -44l62 44v110z"/><path d="M458 362v-96l68 -48l68 48v96z"/>
+</g>
+<g fill="#26332F"><rect x="44" y="270" width="26" height="26" rx="3"/><rect x="92" y="270" width="26" height="26" rx="3"/><rect x="488" y="282" width="26" height="26" rx="3"/><rect x="540" y="282" width="26" height="26" rx="3"/></g>
+<ellipse class="h00-glow" cx="300" cy="290" rx="190" ry="120" fill="url(#h00-warm)" opacity=".55"/>
+<g>
+ <path d="M168 362v-140l132 -92l132 92v140z" fill="#F3E6CC" stroke="#7C2D12" stroke-width="3"/>
+ <path d="M152 232l148 -104l148 104" fill="none" stroke="#C2410C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <g transform="translate(212 168) rotate(-35)"><rect width="96" height="40" rx="3" fill="#0F3A52" stroke="#8BD3E8" stroke-width="1.5"/><path d="M24 0v40M48 0v40M72 0v40M0 20h96" stroke="#8BD3E8" stroke-width="1"/></g>
+ <g class="h00-lit">
+  <rect x="196" y="250" width="50" height="46" rx="4" fill="#FBBF24" stroke="#7C2D12" stroke-width="2.5"/>
+  <rect x="354" y="250" width="50" height="46" rx="4" fill="#FBBF24" stroke="#7C2D12" stroke-width="2.5"/>
+  <path d="M221 250v46M196 273h50M379 250v46M354 273h50" stroke="#D97706" stroke-width="2"/>
+  <circle cx="300" cy="214" r="15" fill="#FBBF24" stroke="#7C2D12" stroke-width="2.5"/>
+ </g>
+ <rect x="276" y="300" width="48" height="62" rx="4" fill="#9A3412"/>
+ <circle cx="314" cy="332" r="3" fill="#FBBF24"/>
+</g>
+<g transform="translate(446 296)">
+ <rect width="40" height="64" rx="8" fill="#1F9FC5" stroke="#DFF2FA" stroke-width="2.5"/>
+ <rect x="14" y="-6" width="12" height="7" rx="2" fill="#DFF2FA"/>
+ <g class="h00-lit" fill="#DFF2FA"><rect x="8" y="12" width="24" height="9" rx="2"/><rect x="8" y="26" width="24" height="9" rx="2"/><rect x="8" y="40" width="24" height="9" rx="2"/></g>
+ <path d="M-14 30h14" stroke="#1F9FC5" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(334 64)">
+ <rect width="232" height="58" rx="16" fill="#FFFFFF"/>
+ <path d="M150 58l-8 20l26 -20z" fill="#FFFFFF"/>
+ <text x="116" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="فريجيدار · ضو · بوكس" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
+ <text x="116" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="all still on" data-ar="الكل يخدم" data-zh="照常运行">tout reste allumé</text>
+</g>
+</svg>
