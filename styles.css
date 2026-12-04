@@ -687,3 +687,4 @@ html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
 .mat-photo{font-size:.75rem}
 [dir="rtl"] body{font-family:'Noto Sans Arabic','Inter',Tahoma,sans-serif}
 .mat-photo{inset-inline-start:auto;inset-inline-end:.6rem;bottom:auto;inset-block-start:.6rem}
+.pm-box:focus{outline:none}

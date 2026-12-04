@@ -239,16 +239,34 @@ function smOpenProd(id){
   const add = document.getElementById('pmAdd');
   add.textContent = p.vente ? t.callKit : t.notify;
   add.onclick = () => smPickKit(p.id);
+  smPmPrev = document.activeElement;
   document.getElementById('pmodal').classList.add('open');
   document.body.style.overflow = 'hidden';
+  document.querySelector('#pmodal .pm-box').focus();
 }
-function smCloseProd(){document.getElementById('pmodal').classList.remove('open');document.body.style.overflow='';}
+let smPmPrev = null;
+function smCloseProd(back){
+  const m = document.getElementById('pmodal');
+  if(!m.classList.contains('open')) return;
+  m.classList.remove('open'); document.body.style.overflow = '';
+  if(back !== false && smPmPrev && smPmPrev.focus) smPmPrev.focus({preventScroll: true});
+}
+/* Tab reste dans la fenêtre détail */
+document.addEventListener('keydown', e => {
+  const m = document.getElementById('pmodal');
+  if(e.key !== 'Tab' || !m || !m.classList.contains('open')) return;
+  const f = [...m.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])')].filter(x => x.offsetParent);
+  if(!f.length) return;
+  const first = f[0], last = f[f.length - 1];
+  if(e.shiftKey && (document.activeElement === first || document.activeElement === m.querySelector('.pm-box'))){ e.preventDefault(); last.focus(); }
+  else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+});
 
 /* « Être rappelé avec ce kit » : le kit choisi s'affiche au-dessus du formulaire et part avec la demande. */
 let KIT = '';
 function smPickKit(id){
-  KIT = id; smCloseProd(); smRenderKit();
-  document.getElementById('cta').scrollIntoView({behavior: 'smooth'});
+  KIT = id; smCloseProd(false); smRenderKit();
+  document.getElementById('kitPick').scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function smRenderKit(){
   const box = document.getElementById('kitPick'), inp = document.getElementById('d-kit');

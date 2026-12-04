@@ -185,7 +185,7 @@ fr:{
  "cta.p1":"SolarMei vous rappelle sous 24 h ouvrées, en français, en darija ou en anglais ; l'étude chez vous suit l'acceptation STEG (objectif premier semestre 2027) ; vous ne payez rien avant d'avoir signé votre devis.",
  "cta.p2":"SolarMei vous rappelle elle-même ; un installateur agréé ANME de votre région fera l'étude chez vous dès les premières poses.",
  "cta.who":"SolarMei SARL (Tunis, en création) vend en dinars. Les produits sont sélectionnés, achetés et contrôlés par Anchor Consulting (Paris).",
- "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
+ "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.telErr":"Indiquez un numéro d'au moins 8 chiffres.","pm.close":"Fermer","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
  "f.kit":"Kit choisi :","f.kitX":"Retirer le kit","f.lieu":"Type de lieu","l.maison":"Maison","l.appart":"Appartement","l.commerce":"Commerce ou bureau","l.pro":"Je suis installateur","f.app":"Les appareils à garder allumés pendant la coupure","a.frigo":"Frigo","a.lum":"Lumières et box","a.tele":"Télé","a.ventil":"Ventilateur","a.clim":"Clim","a.pompe":"Pompe à eau","f.pv":"Des panneaux solaires sont-ils déjà posés ?","pv.oui":"Oui","pv.non":"Non","pv.nsp":"Je ne sais pas","f.rappel":"Langue du rappel","r.fr":"Français","r.darija":"Darija","r.en":"Anglais","f.consent":"J'accepte que SolarMei utilise ces informations uniquement pour me rappeler au sujet de ma demande. Elles ne sont jamais vendues ; elles sont transmises à un installateur partenaire seulement avec mon accord. Je peux demander leur suppression à contact@solarmei.com (loi organique n° 2004-63).",
  "f.send":"Être rappelé","f.sending":"Envoi…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"Bonjour SolarMei, je voudrais être rappelé au sujet d'une batterie solaire.",
@@ -377,7 +377,7 @@ en:{
  "cta.p1":"SolarMei calls you back within 24 hours on working days, in French, Darija or English; the survey at your home follows STEG acceptance (target: first half of 2027); you pay nothing until you have signed your quote.",
  "cta.p2":"SolarMei calls you itself; an ANME-approved installer from your region will carry out the survey at your home once the first installations begin.",
  "cta.who":"SolarMei SARL (Tunis, being set up) sells in dinars. The products are selected, bought and checked by Anchor Consulting (Paris).",
- "f.nom":"First name","f.tel":"Phone / WhatsApp","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
+ "f.nom":"First name","f.tel":"Phone / WhatsApp","f.telErr":"Enter a number with at least 8 digits.","pm.close":"Close","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
  "f.kit":"Chosen kit:","f.kitX":"Remove the kit","f.lieu":"Type of place","l.maison":"House","l.appart":"Flat","l.commerce":"Shop or office","l.pro":"I am an installer","f.app":"Appliances to keep on during the outage","a.frigo":"Fridge","a.lum":"Lights and router","a.tele":"TV","a.ventil":"Fan","a.clim":"A/C","a.pompe":"Water pump","f.pv":"Are solar panels already installed?","pv.oui":"Yes","pv.non":"No","pv.nsp":"I don't know","f.rappel":"Language for the call","r.fr":"French","r.darija":"Darija","r.en":"English","f.consent":"I agree that SolarMei may use this information only to call me back about my request. It is never sold; it is passed to a partner installer only with my consent. I can ask for it to be deleted at contact@solarmei.com (Tunisian Organic Law No. 2004-63).",
  "f.send":"Get a call back","f.sending":"Sending…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"Hello SolarMei, I would like a call back about a solar battery.",
@@ -568,7 +568,7 @@ ar:{
  "cta.p1":"تتصل بك SolarMei خلال 24 ساعة عمل، بالفرنسية أو بالدارجة أو بالإنجليزية؛ وتُجرى المعاينة في منزلك بعد موافقة الستاغ (الهدف: النصف الأول من 2027)؛ ولا تدفع شيئًا قبل توقيع عرض السعر.",
  "cta.p2":"تتصل بك SolarMei بنفسها؛ وسيُجري مركّب معتمد من ANME في منطقتك الدراسة في منزلك منذ أولى التركيبات.",
  "cta.who":"SolarMei SARL (تونس، قيد التأسيس) تبيع بالدينار. تختار Anchor Consulting (باريس) المنتجات وتشتريها وتفحصها.",
- "f.nom":"الاسم","f.tel":"الهاتف / WhatsApp","f.cc":"رمز البلد","f.gouv":"الولاية","f.gouvPh":"اختر…","f.gouvOut":"خارج تونس",
+ "f.nom":"الاسم","f.tel":"الهاتف / WhatsApp","f.telErr":"أدخلوا رقمًا من 8 أرقام على الأقل.","pm.close":"إغلاق","f.cc":"رمز البلد","f.gouv":"الولاية","f.gouvPh":"اختر…","f.gouvOut":"خارج تونس",
  "f.kit":"الطقم المختار:","f.kitX":"إزالة الطقم","f.lieu":"نوع المكان","l.maison":"منزل","l.appart":"شقة","l.commerce":"متجر أو مكتب","l.pro":"أنا مركّب","f.app":"الأجهزة التي تريد إبقاءها مشتغلة أثناء الانقطاع","a.frigo":"الثلاجة","a.lum":"الإنارة والمودم","a.tele":"التلفاز","a.ventil":"المروحة","a.clim":"المكيّف","a.pompe":"مضخة الماء","f.pv":"هل لديك ألواح شمسية مركّبة بالفعل؟","pv.oui":"نعم","pv.non":"لا","pv.nsp":"لا أعرف","f.rappel":"لغة الاتصال","r.fr":"الفرنسية","r.darija":"الدارجة","r.en":"الإنجليزية","f.consent":"أوافق على أن تستعمل SolarMei هذه المعلومات فقط للاتصال بي بخصوص طلبي. لا تُباع أبدًا، ولا تُرسَل إلى مركّب شريك إلا بموافقتي؛ ويمكنني طلب حذفها عبر contact@solarmei.com (القانون الأساسي عدد 63 لسنة 2004).",
  "f.send":"اطلب اتصالاً","f.sending":"جارٍ الإرسال…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"مرحبًا SolarMei، أودّ أن تتصلوا بي بخصوص بطارية شمسية.",
@@ -871,7 +871,7 @@ zh:{
  "cta.p2":"SolarMei 亲自回电；首批安装开始后，由您所在地区经 ANME 认证的安装商上门勘察。",
  "cta.who":"SolarMei SARL（突尼斯市，注册中）以第纳尔销售。产品由 Anchor Consulting（巴黎）选品、采购和检验。",
  "f.nom":"名字",
- "f.tel":"电话 / WhatsApp",
+ "f.tel":"电话 / WhatsApp","f.telErr":"请输入至少 8 位数字的号码。","pm.close":"关闭",
  "f.cc":"国家区号",
  "f.gouv":"省份",
  "f.gouvPh":"请选择…",
@@ -1131,7 +1131,7 @@ async function smEnvoyer(form, sujet, champs){
     if(!r.ok || j.success === false) throw new Error(j.message || r.status);
     smStatus(form, 'ok', T('f.ok'));
     const cc = form.cc ? form.cc.value : null;
-    form.reset(); smFillGouvs(); smRappelTouched = false; smRappelDefaut();
+    form.reset(); form.gouv.value = ''; smFillGouvs(); smRappelTouched = false; smRappelDefaut();
     if(cc){ form.cc.value = cc; smShowCc(form.cc); }
     if(typeof smClearKit === 'function') smClearKit();
   }catch(err){
@@ -1144,6 +1144,12 @@ async function smEnvoyer(form, sujet, champs){
 function smDevis(e){
   e.preventDefault();
   const f = e.target;
+  /* au moins 8 chiffres dans le numéro */
+  if((f.tel.value.match(/[0-9]/g) || []).length < 8){
+    f.tel.setCustomValidity(T('f.telErr')); f.tel.reportValidity();
+    f.tel.addEventListener('input', () => f.tel.setCustomValidity(''), {once: true});
+    return;
+  }
   const fr = k => I18N.fr[k] || k;
   const coches = [...f.querySelectorAll('input[name="app"]:checked')].map(c => fr('a.' + c.value)).join(', ');
   const val = n => { const r = f.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ''; };
