@@ -877,11 +877,40 @@ function smFillCc(){
   });
 }
 /* Pays de connexion : Cloudflare (hébergeur du site) donne le pays de l'adresse IP via /cdn-cgi/trace, sans service tiers. */
+/* Langue selon le pays du visiteur (adresse IP lue par Cloudflare) : langue de départ et ordre des boutons.
+ * Tunisie et Maghreb : FR, AR, EN · France, Belgique, Suisse : FR, AR, EN · Afrique francophone : FR, EN, AR
+ * Golfe et Machrek : AR, EN, FR · Chine : 中文, EN, FR · ailleurs : EN, FR, AR. Le choix du visiteur (bouton ou ?lang=) prime. */
+const SM_LANGS = ['fr','en','ar','zh'];
+function smLangOrder(cc){
+  const has = l => l.includes(cc);
+  let o;
+  if(has(['TN','DZ','MA','LY','MR','FR','BE','CH','LU','MC'])) o = ['fr','ar','en'];
+  else if(has(['SN','CI','ML','BF','NE','CM','GA','CG','CD','TD','GN','BJ','TG','MG','HT','DJ','KM','RW','BI','CF'])) o = ['fr','en','ar'];
+  else if(has(['SA','AE','QA','KW','BH','OM','JO','LB','EG','IQ','SY','PS','YE','SD'])) o = ['ar','en','fr'];
+  else if(has(['CN','HK','MO','TW'])) o = ['zh','en','fr'];
+  else o = ['en','fr','ar'];
+  return o.concat(SM_LANGS.filter(l => !o.includes(l)));
+}
+function smLangChoisie(){
+  const q = new URLSearchParams(location.search).get('lang');
+  if(q && SM_LANGS.includes(q)) return q;
+  try{ const v = localStorage.getItem('smLang'); if(v && SM_LANGS.includes(v)) return v; }catch(e){}
+  return null;
+}
+function smOrdonnerLangues(order){
+  document.querySelectorAll('.lang').forEach(box => order.forEach(l => { const b = box.querySelector('button[data-lang="' + l + '"]'); if(b) box.appendChild(b); }));
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { try{ localStorage.setItem('smLang', b.dataset.lang); }catch(e){} }));
+
 async function smDetectCc(){
+  let loc = '';
   try{
     const r = await fetch('/cdn-cgi/trace', {cache: 'no-store'});
-    if(r.ok){ const m = (await r.text()).match(/^loc=([A-Z]{2})$/m); if(m && DIALS[m[1]]) SM_CC = m[1]; }
+    if(r.ok){ const m = (await r.text()).match(/^loc=([A-Z]{2})$/m); if(m){ loc = m[1]; if(DIALS[loc]) SM_CC = loc; } }
   }catch(e){}
+  const order = smLangOrder(loc || 'TN');
+  smOrdonnerLangues(order);
+  if(!smLangChoisie() && lang !== order[0]) applyLang(order[0]);
   if(!smCcTouched) document.querySelectorAll('select.sel-cc').forEach(sel => { sel.value = SM_CC; smShowCc(sel); });
 }
 /* Numéro complet envoyé : « +indicatif numéro » (le 0 de tête est retiré). Un numéro tapé avec + ou 00 est gardé tel quel. */
@@ -1040,6 +1069,6 @@ function smDevis(e){
 }
 document.querySelectorAll('#devis input[name="rappel"]').forEach(r => r.addEventListener('change', () => { smRappelTouched = true; }));
 
-applyLang('fr');
+applyLang(smLangChoisie() || 'fr');
 smLoadSchemas();
 smDetectCc();
