@@ -163,26 +163,17 @@ let CATLANG = 'fr';
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 /* Batterie en perspective : un bloc par 5 kWh (16 kWh : un grand bloc), jauge ciel. */
+/* Visuel de carte : dessin « produire · stocker · utiliser » sous le soleil du logo, un par solution. */
 function smVisuel(p){
-  const on = p.vente, body = on ? '#0E6461' : '#5B6563', top = on ? '#1F9FC5' : '#8A9593', side = on ? '#0A4744' : '#46504E';
-  const blocs = p.id === 'sm10' ? 2 : 1, tall = p.id === 'sm16' ? 1.35 : 1;
-  let g = '';
-  for(let i = 0; i < blocs; i++){
-    const x = 38 + i * 30 - (blocs - 1) * 15, h = 40 * tall, y = 70 - h;
-    g += '<g><path d="M' + x + ' ' + y + 'l22 -8 l22 8 l-22 8z" fill="' + top + '"/>' +
-      '<path d="M' + x + ' ' + y + 'l22 8 v' + h + ' l-22 -8z" fill="' + body + '"/>' +
-      '<path d="M' + (x + 22) + ' ' + (y + 8) + 'l22 -8 v' + h + ' l-22 8z" fill="' + side + '"/>' +
-      '<path d="M' + (x + 6) + ' ' + (y + 12) + 'l10 3.6 v' + (h - 18) + ' l-10 -3.6z" fill="#8BD3E8" opacity=".9"/></g>';
-  }
-  if(p.id === 'prise') g += '<g transform="translate(84 46)"><rect width="22" height="22" rx="5" fill="#fff" stroke="' + body + '" stroke-width="2"/><circle cx="8" cy="11" r="2" fill="' + body + '"/><circle cx="14" cy="11" r="2" fill="' + body + '"/></g>';
-  return '<svg viewBox="0 0 120 84" aria-hidden="true"><circle cx="100" cy="16" r="8" fill="#FBBF24"/><ellipse cx="60" cy="76" rx="40" ry="5" fill="#0A4744" opacity=".12"/>' + g + '</svg>';
+  const f = {sm5:'kit5', sm10:'kit10', sm16:'kit16', prise:'prise'}[p.id] || 'kit5';
+  return '<img src="images/sol/' + f + '.svg" alt="" width="450" height="300" loading="lazy" decoding="async">';
 }
 
 /* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
 const SM_IC = {
   kit:'<svg viewBox="0 0 32 32"><rect x="4" y="6" width="11" height="20" rx="2.5" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 15h4M7.5 19h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="17" y="9" width="11" height="17" rx="2.5" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8"/><path d="M23.6 12.5l-2.4 4.2h3l-2.4 4.3" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  pan:'<svg viewBox="0 0 32 32"><path d="M5 22l4-12h18l-4 12z" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.7 10l-2.7 12M18.3 10l-2.7 12M7 16h18" stroke="currentColor" stroke-width="1.4"/><path d="M14 22v4M10 26h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="26" cy="5.5" r="2.4" fill="#FBBF24"/></svg>',
-  home:'<svg viewBox="0 0 32 32"><path d="M5 15L16 6l11 9v11H5z" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="13" y="17" width="6" height="9" rx="1" fill="#FBBF24" stroke="currentColor" stroke-width="1.6"/></svg>',
+  pan:'<svg viewBox="0 0 32 32"><path d="M5 22l4-12h18l-4 12z" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.7 10l-2.7 12M18.3 10l-2.7 12M7 16h18" stroke="currentColor" stroke-width="1.4"/><path d="M14 22v4M10 26h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="26" cy="5.5" r="2.4" fill="#FF883F"/></svg>',
+  home:'<svg viewBox="0 0 32 32"><path d="M5 15L16 6l11 9v11H5z" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="13" y="17" width="6" height="9" rx="1" fill="#FF883F" stroke="currentColor" stroke-width="1.6"/></svg>',
   plug:'<svg viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="4" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="5.5" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="16" r="1.1" fill="currentColor"/><circle cx="18" cy="16" r="1.1" fill="currentColor"/></svg>'
 };
 
