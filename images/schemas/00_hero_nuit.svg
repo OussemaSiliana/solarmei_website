@@ -21,16 +21,16 @@
 <rect x="24" y="24" width="250" height="34" rx="9" fill="#C2410C"/>
 <text x="38" y="47" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" data-en="8 PM → 1 AM · STEG OUTAGE" data-ar="20h → 1h · انقطاع الستاغ" data-zh="20:00 → 1:00 · STEG 停电">20 h → 1 h · COUPURE STEG</text>
 <rect x="0" y="360" width="600" height="80" fill="#0E1817"/>
-<path d="M0 372h600" stroke="#2A3837" stroke-width="3" stroke-dasharray="26 18"/>
+<path d="M0 372h600" stroke="#2A3837" stroke-width="3" stroke-dasharray="26 18" stroke-dashoffset="21"/>
 <g fill="#1E2B2A" stroke="#2A3837" stroke-width="2">
- <path d="M18 362v-110l62 -44l62 44v110z"/><path d="M458 362v-96l68 -48l68 48v96z"/>
+ <path d="M18 362v-110l62 -44l62 44v110z"/><path d="M494 362v-96l68 -48l68 48v96z"/>
 </g>
-<g fill="#26332F"><rect x="44" y="270" width="26" height="26" rx="3"/><rect x="92" y="270" width="26" height="26" rx="3"/><rect x="488" y="282" width="26" height="26" rx="3"/><rect x="540" y="282" width="26" height="26" rx="3"/></g>
+<g fill="#26332F"><rect x="44" y="270" width="26" height="26" rx="3"/><rect x="92" y="270" width="26" height="26" rx="3"/><rect x="524" y="282" width="26" height="26" rx="3"/><rect x="576" y="282" width="26" height="26" rx="3"/></g>
 <ellipse class="h00-glow" cx="300" cy="290" rx="190" ry="120" fill="url(#h00-warm)" opacity=".55"/>
 <g>
  <path d="M168 362v-140l132 -92l132 92v140z" fill="#F3E6CC" stroke="#7C2D12" stroke-width="3"/>
  <path d="M152 232l148 -104l148 104" fill="none" stroke="#C2410C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
- <g transform="translate(212 168) rotate(-35)"><rect width="96" height="40" rx="3" fill="#0F3A52" stroke="#8BD3E8" stroke-width="1.5"/><path d="M24 0v40M48 0v40M72 0v40M0 20h96" stroke="#8BD3E8" stroke-width="1"/></g>
+ <g transform="translate(160.28 169.96) rotate(-35.10)"><rect width="96" height="40" rx="3" fill="#0F3A52" stroke="#8BD3E8" stroke-width="1.5"/><path d="M24 0v40M48 0v40M72 0v40M0 20h96" stroke="#8BD3E8" stroke-width="1"/></g>
  <g class="h00-lit">
   <rect x="196" y="250" width="50" height="46" rx="4" fill="#FF883F" stroke="#7C2D12" stroke-width="2.5"/>
   <rect x="354" y="250" width="50" height="46" rx="4" fill="#FF883F" stroke="#7C2D12" stroke-width="2.5"/>
@@ -41,14 +41,13 @@
  <circle cx="314" cy="332" r="3" fill="#FF883F"/>
 </g>
 <g transform="translate(446 296)">
+ <path d="M-12.5 30H0" stroke="#1F9FC5" stroke-width="5"/>
+ <rect x="14" y="-7" width="12" height="8" rx="2" fill="#DFF2FA"/>
  <rect width="40" height="64" rx="8" fill="#1F9FC5" stroke="#DFF2FA" stroke-width="2.5"/>
- <rect x="14" y="-6" width="12" height="7" rx="2" fill="#DFF2FA"/>
  <g class="h00-lit" fill="#DFF2FA"><rect x="8" y="12" width="24" height="9" rx="2"/><rect x="8" y="26" width="24" height="9" rx="2"/><rect x="8" y="40" width="24" height="9" rx="2"/></g>
- <path d="M-14 30h14" stroke="#1F9FC5" stroke-width="5" stroke-linecap="round"/>
 </g>
-<g transform="translate(334 64)">
+<g transform="translate(24 70)">
  <rect width="232" height="58" rx="16" fill="#FFFFFF"/>
- <path d="M150 58l-8 20l26 -20z" fill="#FFFFFF"/>
  <text x="116" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="ثلاجة · إنارة · مودم" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
  <text x="116" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">L’essentiel reste allumé</text>
 </g>
