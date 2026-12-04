@@ -1,9 +1,8 @@
 # SolarMei — Site web
 
-Site vitrine et catalogue SolarMei. Page unique, sans framework ni étape de build : du HTML, du CSS et du JavaScript qui s'ouvrent directement dans un navigateur.
+Site vitrine SolarMei : batteries solaires (onduleur hybride + batterie) pour la Tunisie. Page unique, sans framework ni étape de build : du HTML, du CSS et du JavaScript qui s'ouvrent directement dans un navigateur.
 
-**Trilingue** français / anglais / arabe tunisien (RTL complet) · **devise liée à la langue** (€ pour FR-EN, DT pour AR) · **panier menant à une demande de rappel**, sans paiement en ligne.
-
+**Trilingue** français / anglais / arabe tunisien (RTL complet) · **prix sur devis** (aucun prix affiché) · **sélection menant à une demande de devis**, sans paiement en ligne.
 ---
 
 ## Structure
@@ -11,9 +10,9 @@ Site vitrine et catalogue SolarMei. Page unique, sans framework ni étape de bui
 ```
 ├── index.html          Page principale (structure + contenu)
 ├── styles.css          Tous les styles (22 Ko)
-├── script.js           Traductions FR/EN/AR, navigation, panier (24 Ko)
-├── catalogue.js        Les 5 produits : specs, prix, ROI, origine
-├── image-slot.js       Emplacements photo (glisser-déposer)
+├── script.js           Traductions FR/EN/AR, navigation, envoi des formulaires
+├── catalogue.js        La gamme : SolarMei 5, SolarMei 16, SolarMei Prise (en essai)
+├── image-slot.js       Ancien composant photo (plus chargé par la page)
 ├── privacy.html        Politique de confidentialité
 ├── terms.html          Conditions générales
 ├── images/             Logo et visuels
@@ -79,33 +78,24 @@ Analytics **gratuit, illimité, sans cookies** — donc **aucun bandeau RGPD né
 
 Vous obtenez : visites, pages vues, pays — utile pour comparer France et Tunisie —, appareil, sites référents, vitesse de chargement.
 
-Pour du suivi d'événements (« a cliqué sur Ajouter au panier »), ajouter **Plausible** (~9 €/mois, sans cookies) plutôt que Google Analytics, qui imposerait un bandeau de consentement.
+Pour du suivi d'événements (« a cliqué sur Demander mon devis »), ajouter **Plausible** (~9 €/mois, sans cookies) plutôt que Google Analytics, qui imposerait un bandeau de consentement.
 
 ---
 
 ## Modifier le site
 
-### Un prix, une spec, un produit → `catalogue.js`
+### Un produit → `catalogue.js`
 
-Chaque produit est un bloc lisible :
-
-```js
-{id:'ef800', brand:'ECOFLOW', name:'Kit balcon 800 W',
- price:660,                      // TOUJOURS en euros
- power:'800 W',
- badge:{fr:'ROI ≈ 5,5–6 ans', en:'…', ar:'…'},
- specs:{fr:[…], en:[…], ar:[…]},
- origin:{fr:'…', en:'…', ar:'…'},
- roiShort:{fr:'≈ 118 €/an · ROI ≈ 5,5–6 ans', …}}
-```
-
-Les prix se saisissent **toujours en euros** : l'affichage en dinars est calculé automatiquement.
-
-### Le taux de change → une seule ligne, en haut de `catalogue.js`
+Chaque produit est un bloc lisible (`PRODUITS`), avec ses textes FR / EN / AR :
 
 ```js
-const TAUX_DT = 3.4;   // 1 € = 3,4 DT
+{id:'sm5', name:'SolarMei 5', key:{fr:'5 kWh',…}, vente:true,
+ sub:{fr:'Batterie · onduleur hybride 6 kW', …},
+ badge:{…}, usage:{…}, compo:{…}, example:{…}}
 ```
+
+`vente:false` affiche « En essai » et le bouton « Être prévenu » à la place de « Détails ».
+Aucun nom de marque de fournisseur tant que le contrat n'est pas signé : la marque, le modèle et le pays d'usine sont écrits sur le devis.
 
 ### Un texte du site → `script.js`
 
@@ -130,22 +120,23 @@ Deux visuels sont encore chargés depuis Unsplash et Pexels : pour les rendre au
 
 ## Réception des demandes
 
-Le formulaire ouvre la messagerie du visiteur vers **contact@solarmei.com** (chercher cette adresse dans `index.html` pour la changer).
+Les deux formulaires (devis et « Ma sélection ») envoient la demande **directement** vers contact@solarmei.com via **Web3Forms**.
 
-Pour recevoir les demandes **sans dépendre de la messagerie du visiteur** — nettement meilleur taux de retour :
+1. Créer une clé d'accès sur web3forms.com avec l'adresse contact@solarmei.com.
+2. Dans `script.js`, tout en haut, la coller dans `const WEB3FORMS_KEY` (renseignée le 04/12/2026).
+3. Commiter sur `main`.
 
-- **Cloudflare Pages Functions** + Resend ou Mailgun (gratuit jusqu'à ~3 000 courriels/mois)
-- **Formspree** ou **Web3Forms** : une ligne à changer dans le formulaire, aucun serveur à gérer
-
----
+Tant que la clé est vide, les formulaires ouvrent la messagerie du visiteur (mailto) : c'est la solution de secours.
 
 ## Points de vigilance avant lancement
 
-- **Prix** affichés « à partir de », avec la mention « Prix indicatif — confirmé lors du rappel ». À réviser dès que les tarifs fournisseurs sont fermes.
-- **Arabe tunisien** rédigé en darija soignée — à faire relire par un locuteur avant lancement commercial.
-- **Aucune mention réglementaire** (STEG, ANME) n'est portée sur les fiches produit : c'est volontaire tant que les homologations ne sont pas obtenues.
-- **Pas de paiement en ligne** : le parcours s'arrête à la demande de rappel sous 24 h.
-- `privacy.html` et `terms.html` couvrent le RGPD et la loi tunisienne 2004-63 — à faire valider juridiquement avant mise en production.
+- **Arabe tunisien** à faire relire par un locuteur avant publication.
+- **Mentions légales et CGV** (`terms.html`, `privacy.html`) à faire relire par l'experte-comptable ou un avocat ; elles ne sont qu'en français.
+- **Délai de rappel** : aucun délai promis (« nous vous rappelons ») tant qu'il n'est pas fixé.
+- **Acompte de prévente** : aucun acompte affiché.
+- **Web Analytics** : le token Cloudflare est encore `VOTRE_TOKEN`.
+- **Photos** : la photo du bandeau (Pexels) et les deux photos « En situation » (Unsplash) sont chargées depuis l'extérieur.
+- **Pas de paiement en ligne** : le parcours s'arrête à la demande de devis.
 
 ---
 
