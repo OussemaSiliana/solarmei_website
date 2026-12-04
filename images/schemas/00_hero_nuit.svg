@@ -50,6 +50,6 @@
  <rect width="232" height="58" rx="16" fill="#FFFFFF"/>
  <path d="M150 58l-8 20l26 -20z" fill="#FFFFFF"/>
  <text x="116" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="ثلاجة · إنارة · مودم" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
- <text x="116" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="the essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">l’essentiel reste allumé</text>
+ <text x="116" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">L’essentiel reste allumé</text>
 </g>
 </svg>

@@ -1,27 +1,27 @@
 /* SolarMei — La gamme Accès (Maison 5 / 10 kWh, Villa 16 kWh, Batterie sur prise) · FR / EN / AR-tunisien / ZH
  * Marques retenues affichées avec leur statut (contrat fournisseur en cours, dossier STEG).
  * Heures de secours : capacité × 0,81 ÷ puissance, arrondi vers le bas (batterie pleine, sans soleil).
- * Prix : estimations TTC posé, hors panneaux ; prix ferme sur devis. Aucun paiement en ligne. */
+ * Aucun prix affiché : prix ferme sur devis, le même pour tous. Aucun paiement en ligne. */
 
 const CAT_L = {
  fr:{
   aioT:'Tout-en-un, vraiment simple',
   aioA:'Batterie + onduleur',
-  aioAs:'livrés ensemble, déjà assortis',
-  aioB:'+ vos panneaux',
-  aioBs:'si vous en avez ou en voulez, posés par l’installateur',
-  aioC:'= maison secourue',
-  aioCs:'le kit prend le relais tout seul à la coupure',
+  aioAs:'Livrés ensemble, déjà assortis',
+  aioB:'+ Vos panneaux',
+  aioBs:'Si vous en avez ou en voulez, posés par l’installateur',
+  aioC:'= Maison secourue',
+  aioCs:'Le kit prend le relais tout seul à la coupure',
   aioP:'Batterie sur prise : tout-en-un, même sans panneaux. Branchez-la, c’est prêt.',
   aioTag:'Tout-en-un · batterie + onduleur',
   aioTagP:'Tout-en-un · sans panneaux, sur prise',
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques présentes en Europe, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
-  hoursLbl:'de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix estimé, TTC posé, hors panneaux',
+  hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix sur devis',
   details:'Détails', notify:'Être prévenu', callKit:'Être rappelé avec ce kit',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
   status:'Marques retenues · contrat fournisseur en cours · vous recevez la marque acceptée par la STEG, écrite sur votre devis. Dossiers STEG : onduleur Solinteg déposé en octobre 2026, SAJ en préparation.',
-  money:'Prix : estimation de décembre 2026 ; prix ferme sur devis, le même pour tous. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
+  money:'Prix ferme sur devis, pose comprise, le même pour tous, écrit avant toute commande. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
   ref:'Gamme Référence, sur commande : onduleur hybride Kostal (Allemagne) et batterie BYD, après nos produits Accès. Pas encore accepté par la STEG ; fiche, prix et délai sur devis.',
   panneaux:'Panneaux : homologués ANME, fournis et posés par l’installateur partenaire.',
   heat:'Par forte chaleur, avec la clim, comptez environ 20 % de moins.',
@@ -31,21 +31,21 @@ const CAT_L = {
  en:{
   aioT:'All-in-one, truly simple',
   aioA:'Battery + inverter',
-  aioAs:'delivered together, already matched',
-  aioB:'+ your solar panels',
-  aioBs:'if you have or want them, fitted by the installer',
-  aioC:'= home backed up',
-  aioCs:'the kit takes over on its own when the power cuts',
+  aioAs:'Delivered together, already matched',
+  aioB:'+ Your solar panels',
+  aioBs:'If you have or want them, fitted by the installer',
+  aioC:'= Home backed up',
+  aioCs:'The kit takes over on its own when the power cuts',
   aioP:'Plug-in battery: all-in-one, no panels needed. Plug it in and you are set.',
   aioTag:'All-in-one · battery + inverter',
   aioTagP:'All-in-one · no panels, plugs in',
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from brands sold in Europe, fitted by an approved installer. Hours estimated on a full battery, without sun.',
-  hoursLbl:'of backup, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Estimated price, incl. tax, installed, panels excluded',
+  hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Price on quote',
   details:'Details', notify:'Notify me', callKit:'Get a call about this kit',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
   status:'Selected brands · supplier contract in progress · you receive the STEG-accepted brand, written on your quote. STEG applications: Solinteg inverter filed in October 2026, SAJ in preparation.',
-  money:'Prices: December 2026 estimate; firm price on the quote, the same for everyone. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
+  money:'Firm price on the quote, installation included, the same for everyone, written before any order. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
   ref:'Référence range, to order: Kostal hybrid inverter (Germany) with a BYD battery, after our Accès products. Not yet STEG-accepted; datasheet, price and lead time on the quote.',
   panneaux:'Panels: ANME-approved, supplied and fitted by the partner installer.',
   heat:'In strong heat, with the A/C on, allow about 20% less.',
@@ -65,11 +65,11 @@ const CAT_L = {
   aioTagP:'الكلّ في واحد · دون ألواح، على المقبس',
   eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات حاضرة في أوروبا، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
-  hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'سعر تقديري، شامل الضرائب والتركيب، دون الألواح',
+  hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'السعر حسب عرض السعر',
   details:'التفاصيل', notify:'أعلمني', callKit:'اطلب اتصالاً بشأن هذا الطقم',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
   status:'علامات مختارة · عقد المورّد قيد الإبرام · تحصل على العلامة التي قبلتها الستاغ، مكتوبة في عرض السعر الخاص بك. ملفات الستاغ: قُدّم ملف عاكس Solinteg في أكتوبر 2026، وملف SAJ قيد الإعداد.',
-  money:'الأسعار: تقدير ديسمبر 2026؛ والسعر النهائي في عرض السعر، وهو نفسه للجميع. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
+  money:'سعر نهائي في عرض السعر، شامل التركيب، نفسه للجميع، ومكتوب قبل أي طلب شراء. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
   ref:'مجموعة Référence، حسب الطلب: عاكس هجين Kostal (ألمانيا) مع بطارية BYD، بعد منتجات Accès. لم تقبله الستاغ بعد؛ البطاقة التقنية والسعر والآجال في عرض السعر.',
   panneaux:'الألواح: معتمدة من ANME، يوفّرها ويركّبها المركّب الشريك.',
   heat:'في الحرّ الشديد، ومع تشغيل المكيّف، احسب نحو 20 % أقل.',
@@ -89,11 +89,11 @@ const CAT_L = {
   aioTagP:'一体化 · 无需光伏板，即插即用',
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'欧洲市场在售品牌的混合逆变器和磷酸铁锂（LFP）电池，由持证安装商安装。时长按电池充满、无日照估算。',
-  hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'估算价，含税含安装，不含光伏板',
+  hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'价格按报价',
   details:'详情', notify:'上市时通知我', callKit:'就此套装请回电给我',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
   status:'选定品牌 · 供应商合同洽谈中 · 您将获得经 STEG 认可的品牌，写在报价单上。STEG 申请：Solinteg 逆变器已于 2026 年 10 月提交，SAJ 准备中。',
-  money:'价格：2026 年 12 月估算；最终价格以报价单为准，人人相同。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们可为您介绍银行、小额信贷或伊斯兰金融渠道。',
+  money:'确定价格以报价单为准，含安装，人人相同，下单前写明。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们可为您介绍银行、小额信贷或伊斯兰金融渠道。',
   ref:'Référence 系列，按订单供货：Kostal 混合逆变器（德国）配 BYD 电池，排在 Accès 产品之后。尚未获 STEG 认可；技术规格书、价格和交期见报价单。',
   panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
   heat:'高温天气下开空调，时长约减少 20%。',
@@ -107,7 +107,7 @@ const INV = {
  ar:'عاكس هجين SAJ H2 6 kW أو Solinteg M2HS 5 kW', zh:'SAJ H2 6 kW 或 Solinteg M2HS 5 kW 混合逆变器'};
 
 const PRODUITS = [
- {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 9 500 DT',en:'≈ 9,500 TND',ar:'≈ 9 500 DT',zh:'约 9,500 第纳尔'},
+ {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg',
   name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'منزل \u20665 kWh\u2069', zh:'住宅 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 15', en:'1.5 h → 8 h 15 min', ar:'من 1h30 إلى 8h15', zh:'1小时30分 → 8小时15分'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
@@ -118,7 +118,7 @@ const PRODUITS = [
          ar:[INV.ar,'بطارية LFP 5 kWh من العلامة نفسها','العلامة التي قبلتها الستاغ مكتوبة في عرض السعر الخاص بك'],
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
- {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 13 300 DT',en:'≈ 13,300 TND',ar:'≈ 13 300 DT',zh:'约 13,300 第纳尔'},
+ {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg',
   name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'منزل \u206610 kWh\u2069', zh:'住宅 10 kWh'},
   hours:{fr:'3 h → 16 h 45', en:'3 h → 16 h 45 min', ar:'من 3h إلى 16h45', zh:'3小时 → 16小时45分'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
@@ -129,7 +129,7 @@ const PRODUITS = [
          ar:[INV.ar,'بطاريتان SAJ B3 من ⁦5 kWh⁩، أو بطارية Solinteg واحدة من ⁦10 kWh⁩ (LFP)','العلامة التي قبلتها الستاغ مكتوبة في عرض السعر الخاص بك'],
          zh:[INV.zh,'2 块 SAJ B3 5 kWh 电池，或 1 块 Solinteg 10 kWh 电池（磷酸铁锂）','经 STEG 认可的品牌写在报价单上']}},
 
- {id:'sm16', kwh:16, vente:true, brand:'SAJ', price:{fr:'≈ 17 000 DT',en:'≈ 17,000 TND',ar:'≈ 17 000 DT',zh:'约 17,000 第纳尔'},
+ {id:'sm16', kwh:16, vente:true, brand:'SAJ',
   name:{fr:'Villa 16 kWh', en:'Villa 16 kWh', ar:'فيلا \u206616 kWh\u2069', zh:'别墅 16 kWh'},
   hours:{fr:'4 h 45 → 27 h', en:'4 h 45 min → 27 h', ar:'من 4h45 إلى 27h', zh:'4小时45分 → 27小时'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
@@ -212,7 +212,7 @@ function smRenderCatalogue(){
       '<div class="pcard-sub">' + esc(t.hoursLbl) + SEP[L] + '<span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></div>' +
       '<p class="pcard-clim">' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b></p>';
     const foot = '<div class="pcard-foot">' +
-        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
+        (p.vente ? '<div class="pcard-price"><b>' + esc(t.price) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
       '</div>';
     const open = '<article class="pcard' + (p.vente ? '' : ' pcard--trial pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
     return p.steps
@@ -235,7 +235,7 @@ function smOpenProd(id){
     blk(t.compo, '<ul>' + p.compo[L].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
     blk(t.warranty, '<p>' + esc(p.warranty ? p.warranty[L] : t.warrantyTxt) + '</p>') +
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
-    (p.price ? blk(t.price, '<p class="pm-price"><b class="num">' + esc(p.price[L]) + '</b> · ' + esc(t.money) + '</p>') : '');
+    (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
   const add = document.getElementById('pmAdd');
   add.textContent = p.vente ? t.callKit : t.notify;
   add.onclick = () => smPickKit(p.id);
