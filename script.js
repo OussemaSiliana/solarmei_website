@@ -169,7 +169,7 @@ fr:{
  "ab.who3.t":"Où","ab.who3.p":"Le Grand Tunis d'abord, avec des installateurs agréés partenaires. Demain : le Maghreb et la Méditerranée.",
 
  "cta.eyebrow":"Parlons-en","cta.title":"Laissez votre numéro, SolarMei vous rappelle.",
- "cta.p1":"SolarMei vous rappelle sous 3 jours ouvrés, en français ou en darija ; l'étude chez vous suit l'acceptation STEG (objectif premier semestre 2027) ; rien à payer avant de signer.",
+ "cta.p1":"SolarMei vous rappelle sous 24 h ouvrées, en français ou en darija ; l'étude chez vous suit l'acceptation STEG (objectif premier semestre 2027) ; rien à payer avant de signer.",
  "cta.p2":"SolarMei vous rappelle elle-même ; un installateur agréé ANME de votre région fera l'étude chez vous dès les premières poses.",
  "cta.who":"SolarMei SARL (Tunis, en création) vend en dinars. Les produits sont sélectionnés, achetés et contrôlés par Anchor Consulting (Paris).",
  "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
@@ -348,7 +348,7 @@ en:{
  "ab.who3.t":"Where","ab.who3.p":"Greater Tunis first, with approved partner installers. Tomorrow: the Maghreb and the Mediterranean.",
 
  "cta.eyebrow":"Let's talk","cta.title":"Leave your number, SolarMei calls you back.",
- "cta.p1":"SolarMei calls you back within 3 working days, in French, Darija or English; the survey at your home follows STEG acceptance (target: first half of 2027); nothing to pay before you sign.",
+ "cta.p1":"SolarMei calls you back within 24 hours on working days, in French, Darija or English; the survey at your home follows STEG acceptance (target: first half of 2027); nothing to pay before you sign.",
  "cta.p2":"SolarMei calls you itself; an ANME-approved installer from your region will carry out the survey at your home once the first installations begin.",
  "cta.who":"SolarMei SARL (Tunis, being set up) sells in dinars. The products are selected, bought and checked by Anchor Consulting (Paris).",
  "f.nom":"First name","f.tel":"Phone / WhatsApp","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
@@ -526,7 +526,7 @@ ar:{
  "ab.who3.t":"وين","ab.who3.p":"تونس الكبرى قبل كل شي، مع تقنيين مرخّصين شركاء. وغدوة: المغرب العربي والمتوسط.",
 
  "cta.eyebrow":"نحكيو","cta.title":"خلّي النومرو متاعك، SolarMei تعاود تكلّمك.",
- "cta.p1":"SolarMei تكلّمك في ظرف 3 أيّام خدمة، بالفرنسي ولا بالدارجة؛ الدراسة في دارك تجي بعد قبول الستاغ (الهدف: النص الأوّل من 2027)؛ حتى شي ما تخلّصو قبل ما تصحّح.",
+ "cta.p1":"SolarMei تكلّمك في ظرف 24 ساعة في أيّام الخدمة، بالفرنسي ولا بالدارجة؛ الدراسة في دارك تجي بعد قبول الستاغ (الهدف: النص الأوّل من 2027)؛ حتى شي ما تخلّصو قبل ما تصحّح.",
  "cta.p2":"SolarMei هي اللي تكلّمك بروحها؛ وتقني مرخّص من ANME من جهتك يعمل الدراسة في دارك من أوّل التركيبات.",
  "cta.who":"SolarMei SARL (تونس، في طور التأسيس) تبيع بالدينار. المنتوجات تختارها، تشريها وتراقبها Anchor Consulting (باريس).",
  "f.nom":"الاسم","f.tel":"التليفون / واتساب","f.cc":"مفتاح البلاد","f.gouv":"الولاية","f.gouvPh":"اختار…","f.gouvOut":"برّا تونس",
@@ -815,7 +815,7 @@ zh:{
  "ab.who3.p":"先从大突尼斯地区开始，与持证合作安装商一起。未来：马格里布和地中海地区。",
  "cta.eyebrow":"联系我们",
  "cta.title":"留下您的电话，SolarMei 会回电给您。",
- "cta.p1":"SolarMei 将在 3 个工作日内回电，可使用法语、突尼斯阿拉伯语或英语；上门勘察在 STEG 批准后进行（目标：2027 年上半年）；签约前无需付款。",
+ "cta.p1":"SolarMei 将在工作日 24 小时内回电，可使用法语、突尼斯阿拉伯语或英语；上门勘察在 STEG 批准后进行（目标：2027 年上半年）；签约前无需付款。",
  "cta.p2":"SolarMei 亲自回电；首批安装开始后，由您所在地区经 ANME 认证的安装商上门勘察。",
  "cta.who":"SolarMei SARL（突尼斯市，注册中）以第纳尔销售。产品由 Anchor Consulting（巴黎）选品、采购和检验。",
  "f.nom":"名字",
