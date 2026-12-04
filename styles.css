@@ -209,7 +209,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.9);backdrop
 /* fenêtres produit et sélection */
 .pmodal{position:fixed;inset:0;z-index:120;background:rgba(20,32,31,.6);backdrop-filter:blur(3px);display:none;overflow:auto;padding:3vh 1rem}
 .pmodal.open{display:block}
-.pm-box,.pm-x{position:absolute;top:.8rem;inset-inline-end:.9rem;background:none;border:none;font-size:1.8rem;line-height:1;color:var(--muted);cursor:pointer}
+.pm-box{position:relative;max-width:640px;margin:0 auto;background:#fff;border-radius:var(--r,16px);padding:clamp(1.2rem,3vw,2rem);box-shadow:0 24px 60px rgba(20,32,31,.25)}
+.pm-x{position:absolute;top:.5rem;inset-inline-end:.5rem;width:44px;height:44px;display:grid;place-items:center;background:none;border:none;font-size:1.8rem;line-height:1;color:var(--muted);cursor:pointer;border-radius:50%}
+.pm-x:hover{background:var(--logo-l)}
 .pm-badge{display:inline-block;background:var(--copper);color:#fff;font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:.24rem .62rem;border-radius:999px}
 .pm-name{margin:.6rem 0 1.1rem;font-size:1.55rem;font-weight:800}
 .pm-power{background:var(--teal-l);border-radius:14px;padding:1rem 1.2rem;display:flex;flex-direction:column;gap:.1rem;margin-bottom:1.2rem}
@@ -659,3 +661,29 @@ footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;ba
 .pcard--wide .pcard-vis{aspect-ratio:auto;height:220px}
 .schema--tel{display:none;background:transparent;box-shadow:none}
 @media (max-width:700px){.schema--large{display:none}.schema--tel{display:block;overflow:visible}.schema--tel svg,.schema--tel img{min-width:0;max-width:420px;margin:0 auto}}
+
+/* ===== Revue finale (04/12) : lisibilité, contraste, cibles tactiles, RTL/ZH ===== */
+.step-n,.lang button.on{background:var(--logo-d)}
+.lang button{white-space:nowrap;min-height:36px}
+.burger{min-width:44px;min-height:44px;place-items:center}
+@media (max-width:1180px){.burger{display:grid}}
+.share-kit,.btn--sm{min-height:44px}
+.site-footer a,footer a{display:inline-block;padding-block:.35rem}
+html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
+[dir="rtl"] .hero-proof li:first-child b{direction:rtl}
+/* Planche réseau : la version verticale aussi sur tablette */
+@media (max-width:960px){.schema--large{display:none}.schema--tel{display:block;overflow:visible}.schema--tel svg,.schema--tel img{min-width:0;max-width:440px;margin:0 auto}}
+/* Batterie sur prise : dessin entier */
+.pcard--wide .pcard-vis{height:auto;aspect-ratio:3/2}
+.pcard--wide .pcard-vis img{object-fit:contain}
+/* Soleil du bloc demande : plus de tache sous le bouton */
+.cta::after{opacity:.1;bottom:-230px}
+/* Gamme Référence */
+.mat-g--ref{margin-top:2.6rem}
+.mat-grid--ref{grid-template-columns:repeat(auto-fill,minmax(250px,320px))}
+.mat-card--ref .mat-vis{background:radial-gradient(160px 110px at 50% 60%,#fff 0%,var(--logo-l) 100%)}
+/* Photos fabricant : même hauteur, pastille en bas */
+.mat-vis img{max-height:150px;object-fit:contain}
+.mat-photo{font-size:.75rem}
+[dir="rtl"] body{font-family:'Noto Sans Arabic','Inter',Tahoma,sans-serif}
+.mat-photo{inset-inline-start:auto;inset-inline-end:.6rem;bottom:auto;inset-block-start:.6rem}
