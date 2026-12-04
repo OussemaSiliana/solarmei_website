@@ -11,6 +11,7 @@ fr:{
  "nav.how":"Comprendre","nav.gamme":"La gamme","nav.achat":"L'achat","nav.faq":"Questions","nav.pro":"Installateurs","nav.about":"Qui sommes-nous","nav.cta":"Être rappelé",
  "hero.eyebrow":"Le secours solaire · Tunisie",
  "hero.title":"Restez serein pendant les coupures.",
+ "bd.link":"Lire la bande dessinée : Nour et le soleil",
  "nav.menu":"Menu",
  "meta.desc":"Le secours solaire en Tunisie : batterie et onduleur SAJ ou Solinteg, de 1 h 30 à 27 h de secours, posés par un installateur agréé. SolarMei dépose le dossier STEG du matériel.",
  "meta.title":"SolarMei · Le secours solaire — Restez serein pendant les coupures",
@@ -206,6 +207,7 @@ en:{
  "nav.how":"How it works","nav.gamme":"The range","nav.achat":"Buying","nav.faq":"Questions","nav.pro":"Installers","nav.about":"About us","nav.cta":"Get a call back",
  "hero.eyebrow":"Solar backup · Tunisia",
  "hero.title":"Stay calm through power cuts.",
+ "bd.link":"Read the comic: Nour and the sun",
  "nav.menu":"Menu",
  "meta.desc":"Solar backup in Tunisia: SAJ or Solinteg battery and inverter, from 1.5 h to 27 h of backup, installed by an approved installer. SolarMei files the STEG application for the equipment.",
  "meta.title":"SolarMei · Solar backup — Stay calm during power cuts",
@@ -400,6 +402,7 @@ ar:{
  "nav.how":"افهم","nav.gamme":"المنتجات","nav.achat":"الشراء","nav.faq":"الأسئلة","nav.pro":"المركّبون","nav.about":"من نحن","nav.cta":"اطلب اتصالاً",
  "hero.eyebrow":"الطاقة الشمسية الاحتياطية · تونس",
  "hero.title":"ابقَ مطمئنًا عند انقطاع الكهرباء.",
+ "bd.link":"اقرؤوا القصة المصوّرة: نور والشمس",
  "nav.menu":"القائمة",
  "meta.desc":"الطاقة الشمسية الاحتياطية في تونس: بطارية وعاكس SAJ أو Solinteg، من ساعة ونصف إلى 27 ساعة من الكهرباء الاحتياطية، يركّبها مركّب معتمد. تودع SolarMei ملف الستاغ الخاص بالمعدّات.",
  "meta.title":"SolarMei · الطاقة الشمسية الاحتياطية — اطمئنّوا أثناء انقطاع الكهرباء",
@@ -600,6 +603,7 @@ zh:{
  "nav.cta":"请回电给我",
  "hero.eyebrow":"太阳能备用电源 · 突尼斯",
  "hero.title":"停电时，安心如常。",
+ "bd.link":"阅读漫画：努尔与太阳",
  "nav.menu":"菜单",
  "meta.desc":"突尼斯太阳能备用电源：SAJ 或 Solinteg 电池与逆变器，备用时间 1.5 至 27 小时，由认证安装商安装。SolarMei 负责提交设备的 STEG 申请。",
  "meta.title":"SolarMei · 太阳能备用电源 — 停电时安心无忧",
@@ -1084,6 +1088,7 @@ function applyLang(l){
   document.querySelectorAll('[data-i18n]').forEach(el => { const v = T(el.getAttribute('data-i18n')); if(v !== undefined) el.textContent = v; });
   document.querySelectorAll('[data-i18n-alt]').forEach(el => { const v = T(el.getAttribute('data-i18n-alt')); if(v !== undefined) el.alt = v; });
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T(el.getAttribute('data-i18n-aria')); if(v !== undefined) el.setAttribute('aria-label', v); });
+  const bdl = document.getElementById('bdLink'); if(bdl) bdl.href = 'bd.html?lang=' + lang;
   document.title = T('meta.title'); const md = document.querySelector('meta[name="description"]'); if(md) md.content = T('meta.desc');
   smRappelDefaut(); smWaLinks();
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
