@@ -1,24 +1,238 @@
-/* SolarMei — interactions du site : traductions FR/EN/AR, navigation, panier */
-const I18N = {"fr":{"hero.photocap":"Toiture solaire SolarMei · production suivie par l’app","nav.app":"Suivi","nav.usages":"Usages","nav.markets":"Marchés","nav.world":"Le solaire aujourd'hui","nav.faq":"FAQ","nav.cta":"Nous contacter","hero.eyebrow":"Énergie solaire · Méditerranée & international","hero.title":"Plug into the sun.","hero.lead":"La bonne solution solaire, choisie pour votre site et votre budget — du micro-solaire à brancher soi-même aux installations avec stockage posées par un professionnel qualifié. Objectif : réduire durablement votre facture d'électricité, avec un matériel fiable et un suivi simple.","hero.cta1":"Voir le catalogue","hero.cta2":"Voir le suivi","hero.tagline":"Simple à brancher. Efficace au quotidien. Maîtrisé sur la durée.","roi.eyebrow":"Chiffres clés · nos solutions","roi.title":"Ce que ça donne, en watts et en euros.","roi.lead":"Puissance, prix, gain sur la facture et retour sur investissement — les ordres de grandeur de nos solutions SolarMei. Chiffres indicatifs, affinés après une étude rapide de votre site.","roi.s1.n":"300 – 9 000 W","roi.s1.u":"0,3 à 9 kWc de puissance","roi.s1.t":"Du micro-solaire à brancher soi-même jusqu’à l’installation posée par un professionnel.","roi.s2.n":"500 – 8 000 €","roi.s2.u":"prix de la solution","roi.s2.t":"Du tout-en-un à 500 € aux installations posées avec stockage. Sans surprise, prix annoncé.","roi.s3.n":"400 – 2 500 €","roi.s3.u":"économisés par an","roi.s3.t":"Jusqu’à −50 % sur la facture d’électricité, selon l’usage et l’ensoleillement.","roi.s4.n":"4 – 6 ans","roi.s4.u":"retour sur investissement","roi.s4.t":"Puis ≈20 ans de production quasi gratuite : matériel garanti et suivi par l’app.","app.eyebrow":"Suivi de production","app.title":"Un suivi simple, via l'application du constructeur.","app.lead":"Chaque solution est fournie avec l'application de son constructeur — reliée à l'onduleur ou à la prise connectée. Elle suit votre production et votre autoconsommation depuis votre téléphone. Rien à développer de notre côté : vous gardez simplement un œil sur vos gains.","app.f1.t":"Production en temps réel","app.f1.p":"Vous voyez ce que vous produisez, instant par instant, sur votre smartphone.","app.f2.t":"Maintenance prédictive","app.f2.p":"L'app repère une baisse de performance avant la panne, et vous prévient.","app.f3.t":"Prévision météo","app.f3.p":"Elle anticipe la production des prochains jours selon la météo locale.","app.f4.t":"Optimisation automatique","app.f4.p":"Stocker, consommer ou injecter — l'app déclenche vos appareils au bon moment.","app.f5.t":"Alertes claires","app.f5.p":"Pas de jargon. Chaque action est expliquée en une phrase que tout le monde comprend.","app.f6.t":"Économies suivies","app.f6.p":"Vos gains chiffrés, mois après mois — la preuve, pas la promesse.","usages.eyebrow":"Usages","usages.title":"Choisi selon votre usage réel, pas selon un catalogue.","u.clim.t":"Climatiser l'été","u.clim.p":"Une solution à brancher alimente une clim réversible aux heures de soleil, quand vous en avez le plus besoin.","u.foyer.t":"Alléger la facture du foyer","u.foyer.p":"La production couvre votre consommation de journée ; une batterie étend l'usage au soir.","u.admin.t":"Équiper une administration","u.admin.p":"Écoles, mairies, commerces : une installation posée couvre éclairage, bureautique et climatisation.","u.pompage.t":"Pomper sans diesel","u.pompage.p":"Une installation solaire dédiée alimente le pompage et l'irrigation, sans carburant ni groupe.","u.irrig.t":"Irriguer au fil du soleil","u.irrig.p":"Remplir bassins et réservoirs en journée pour irriguer la nuit, avec moins d'évaporation.","u.betail.t":"Abreuver le bétail","u.betail.p":"Une installation de forte puissance alimente le gros pompage et l'abreuvement, même sur un site isolé.","markets.eyebrow":"Marchés","markets.title":"La Méditerranée, là où le solaire bat déjà le fossile.","m.fr.t":"France","m.fr.p":"L'électricité monte et la climatisation s'impose l'été. La pompe à chaleur réversible, en plein essor, est le grand consommateur que le solaire résidentiel sait alimenter.","m.tn.t":"Tunisie","m.tn.p":"Diesel de plus en plus cher, soleil abondant, soutien jusqu'à 40 % : le solaire pompe et irrigue sans carburant. Notre marché d'entrée, avec une présence terrain établie.","m.med.t":"Méditerranée","m.med.p":"Espagne, Italie, Portugal, Grèce : ensoleillement record et cadres stabilisés. Notre horizon, le modèle prouvé d'abord en France et en Tunisie.","world.eyebrow":"Le solaire aujourd'hui","world.title":"Le panneau est devenu une commodité. La valeur est ailleurs.","world.lead":"Le marché mondial a basculé. Le matériel est abondant et bon marché — la différence se joue désormais sur la sélection, l'organisation et le pilotage.","w.s1.n":"≈ 2 800 GW","w.s1.t":"de solaire installés fin 2025 — la première capacité électrique au monde, toutes énergies confondues.","w.s2.n":"+605 GW","w.s2.t":"ajoutés en 2025 : la plus forte hausse de production jamais observée pour une source d'énergie.","w.s3.n":"×2","w.s3.t":"les renouvelables doublent d'ici 2030 (+4 600 GW), le solaire en représente près de 80 %.","w.s4.n":"0,07 €/W","w.s4.t":"le module au plancher historique : le panneau est une commodité, plus un produit rare.","faq.eyebrow":"Questions fréquentes","faq.title":"Ce qu'on nous demande le plus.","faq.q1":"Faut-il un installateur ?","faq.a1":"Ça dépend du produit. Les solutions plug-and-play se branchent vous-même, sans installateur. Pour les installations avec stockage ou en toiture, un professionnel qualifié est nécessaire (certifié RGE en France, agréé en Tunisie) : SolarMei le trouve et coordonne la pose pour vous. SolarMei reste votre interlocuteur unique.","faq.q2":"Le solaire peut-il faire tourner ma climatisation ?","faq.a2":"Une solution à brancher de 800 W alimente une clim réversible aux heures de soleil ; pour une climatisation soutenue ou plusieurs pièces, une installation plus puissante avec batterie est recommandée. On dimensionne selon votre usage réel.","faq.q3":"Comment fonctionne l'app ?","faq.a3":"Elle se connecte à l'onduleur et affiche votre production en temps réel. Elle optimise l'usage de vos appareils, anticipe la météo, repère une baisse avant la panne, et explique chaque action en langage clair.","faq.q4":"Quelle garantie ?","faq.a4":"Conformité européenne par défaut, garantie légale et garantie constructeur sur les panneaux (souvent 25 ans). En cas de problème, SolarMei est votre interlocuteur unique.","faq.q5":"Les prix affichés sont-ils définitifs ?","faq.a5":"Ce sont des prix indicatifs HT, point de départ. Le prix final dépend de votre site, de votre consommation et de la configuration ; il est confirmé après une étude rapide et gratuite.","cta.title":"Parlons de votre projet.","cta.p":"Dites-nous votre usage principal — climatisation, foyer, administration, pompage ou irrigation — et nous revenons avec une solution chiffrée. L’étude de besoin gratuite est réservée aux projets sur-mesure.","cta.btn":"Demander un devis","cta.contact":"contact@solarmei.com","ft.tag":"Revendeur solaire spécialisé. On sélectionne, on organise, l'app pilote. Méditerranée & international.","ft.h1":"Nos solutions","ft.h2":"Société","ft.h3":"Contact","ft.legal":"© 2026 SolarMei · Méditerranée & international","ft.mentions":"Mentions légales","ft.privacy":"Confidentialité","ft.note":"Prix et gains indicatifs, à valider selon votre site, votre ensoleillement et le prix local de l'énergie.","sim.eyebrow":"Simulations","sim.title":"Ce que ça donne, par profil.","sim.lead":"Ordres de grandeur pour trois situations types — affinés après une étude rapide de votre site.","sim.menage.t":"Ménage","sim.menage.kwh":"≈ 3 500 kWh/an","sim.menage.sol":"Solution tout-en-un à brancher","sim.menage.eco":"jusqu’à ≈ 500 €/an économisés","sim.menage.note":"−40 % sur la facture de journée.","sim.commerce.t":"Commerce · administration","sim.commerce.kwh":"≈ 9 000 kWh/an","sim.commerce.sol":"Installation posée avec stockage","sim.commerce.eco":"jusqu’à ≈ 1 500 €/an économisés","sim.commerce.note":"Clim, éclairage et bureautique couverts le jour.","sim.ferme.t":"Ferme · ≈ 1 ha","sim.ferme.kwh":"≈ 12 000 kWh/an","sim.ferme.sol":"Installation solaire de pompage & irrigation","sim.ferme.eco":"jusqu’à ≈ 2 500 €/an économisés","sim.ferme.note":"Le diesel du groupe de pompage remplacé.","nav.sim":"Simulations","nav.cat":"Catalogue"},"en":{"hero.photocap":"SolarMei solar roof · production tracked by the app","nav.app":"Monitoring","nav.usages":"Use cases","nav.markets":"Markets","nav.world":"Solar today","nav.faq":"FAQ","nav.cta":"Contact us","hero.eyebrow":"Solar energy · Mediterranean & international","hero.title":"Plug into the sun.","hero.lead":"The right solar solution, chosen for your site and budget — from plug-and-play micro-solar to storage-backed systems fitted by a qualified professional. The goal: lastingly cut your electricity bill, with reliable hardware and simple monitoring.","hero.cta1":"See the catalogue","hero.cta2":"See monitoring","hero.tagline":"Simple to plug in. Efficient every day. Mastered over time.","roi.eyebrow":"Key figures · our solutions","roi.title":"What it delivers — in watts and euros.","roi.lead":"Power, price, savings on your bill and payback — the SolarMei range at a glance. Indicative figures, refined after a quick site study.","roi.s1.n":"300 – 9,000 W","roi.s1.u":"0.3 to 9 kWp of power","roi.s1.t":"From plug-in micro-solar to a professionally installed system.","roi.s2.n":"€500 – €8,000","roi.s2.u":"price of the solution","roi.s2.t":"From the €500 all-in-one to installed storage-backed systems. Clear, upfront pricing.","roi.s3.n":"€400 – €2,500","roi.s3.u":"saved per year","roi.s3.t":"Up to −50% on your electricity bill, depending on use and sunlight.","roi.s4.n":"4 – 6 years","roi.s4.u":"return on investment","roi.s4.t":"Then ≈20 years of near-free production: warranted hardware, tracked by the app.","app.eyebrow":"Production monitoring","app.title":"Simple monitoring, via the manufacturer's app.","app.lead":"Each solution ships with its manufacturer's app — linked to the inverter or the connected plug. It tracks your production and self-consumption from your phone. Nothing built by us: you simply keep an eye on your savings.","app.f1.t":"Real-time output","app.f1.p":"You see what you produce, moment by moment, on your smartphone.","app.f2.t":"Predictive maintenance","app.f2.p":"The app spots a drop in performance before failure, and warns you.","app.f3.t":"Weather forecast","app.f3.p":"It anticipates the coming days' output based on local weather.","app.f4.t":"Automatic optimisation","app.f4.p":"Store, consume or inject — the app triggers your appliances at the right time.","app.f5.t":"Clear alerts","app.f5.p":"No jargon. Every action is explained in one sentence anyone understands.","app.f6.t":"Tracked savings","app.f6.p":"Your gains, quantified month after month — proof, not promise.","usages.eyebrow":"Use cases","usages.title":"Chosen by your real use, not by a catalogue.","u.clim.t":"Cool in summer","u.clim.p":"A plug-in solution feeds a reversible AC during sunlight hours, when you need it most.","u.foyer.t":"Lighten the home bill","u.foyer.p":"Production covers your daytime use; a battery extends it into the evening.","u.admin.t":"Equip an administration","u.admin.p":"Schools, town halls, shops: an installed system covers lighting, office equipment and cooling.","u.pompage.t":"Pump without diesel","u.pompage.p":"A dedicated solar system powers pumping and irrigation, with no fuel or generator.","u.irrig.t":"Irrigate with the sun","u.irrig.p":"Fill basins and reservoirs by day to irrigate at night, with less evaporation.","u.betail.t":"Water livestock","u.betail.p":"A high-power system runs heavy pumping and watering, even on an isolated site.","markets.eyebrow":"Markets","markets.title":"The Mediterranean, where solar already beats fossil fuels.","m.fr.t":"France","m.fr.p":"Electricity climbs and cooling becomes a summer norm. The booming reversible heat pump is the heavy consumer residential solar can feed.","m.tn.t":"Tunisia","m.tn.p":"Ever more expensive diesel, abundant sun, up to 40% support: solar pumps and irrigates without fuel. Our entry market, with an established field presence.","m.med.t":"Mediterranean","m.med.p":"Spain, Italy, Portugal, Greece: record sunshine and stable frameworks. Our horizon — the model proven first in France and Tunisia.","world.eyebrow":"Solar today","world.title":"The panel became a commodity. Value lies elsewhere.","world.lead":"The global market has shifted. Hardware is abundant and cheap — the difference is now selection, organisation and piloting.","w.s1.n":"≈ 2,800 GW","w.s1.t":"of solar installed by end-2025 — the world's largest electricity capacity, of any technology.","w.s2.n":"+605 GW","w.s2.t":"added in 2025: the largest single-year generation increase ever observed for any energy source.","w.s3.n":"×2","w.s3.t":"renewables double by 2030 (+4,600 GW); solar accounts for nearly 80% of it.","w.s4.n":"€0.07/W","w.s4.t":"modules at a historic floor: the panel is a commodity, no longer a rare product.","faq.eyebrow":"Frequently asked","faq.title":"What we're asked most.","faq.q1":"Do I need an installer?","faq.a1":"It depends on the product. Plug-and-play solutions you connect yourself, no installer. For storage-backed or rooftop systems, a qualified professional is required (RGE-certified in France, approved in Tunisia): SolarMei finds them and coordinates the install for you. SolarMei stays your single point of contact.","faq.q2":"Can solar run my air conditioning?","faq.a2":"An 800 W plug-in solution feeds a reversible AC during sunlight hours; for sustained cooling or several rooms, a larger system with a battery is recommended. We size to your real use.","faq.q3":"How does the app work?","faq.a3":"It connects to the inverter and shows your output in real time. It optimises appliance use, anticipates weather, spots a drop before failure, and explains each action in clear language.","faq.q4":"What warranty?","faq.a4":"European compliance by default, legal warranty and manufacturer warranty on panels (often 25 years). If a problem arises, SolarMei is your single point of contact.","faq.q5":"Are the displayed prices final?","faq.a5":"They are indicative prices excl. tax, a starting point. The final price depends on your site, your use and the configuration; it is confirmed after a quick, free study.","cta.title":"Let's talk about your project.","cta.p":"Tell us your main use — cooling, home, administration, pumping or irrigation — and we come back with a costed solution. The free needs assessment is reserved for custom projects.","cta.btn":"Request a quote","cta.contact":"contact@solarmei.com","ft.tag":"Specialised solar reseller. We select, we organise, the app pilots. Mediterranean & international.","ft.h1":"Our solutions","ft.h2":"Company","ft.h3":"Contact","ft.legal":"© 2026 SolarMei · Mediterranean & international","ft.mentions":"Legal notice","ft.privacy":"Privacy","ft.note":"Indicative prices and gains, to be validated by your site, your sunlight and the local energy price.","sim.eyebrow":"Simulations","sim.title":"What it delivers, by profile.","sim.lead":"Orders of magnitude for three typical situations — refined after a quick site study.","sim.menage.t":"Household","sim.menage.kwh":"≈ 3,500 kWh/yr","sim.menage.sol":"All-in-one plug-in solution","sim.menage.eco":"up to ≈ €500/yr saved","sim.menage.note":"−40% on the daytime bill.","sim.commerce.t":"Shop · administration","sim.commerce.kwh":"≈ 9,000 kWh/yr","sim.commerce.sol":"Installed storage-backed system","sim.commerce.eco":"up to ≈ €1,500/yr saved","sim.commerce.note":"AC, lighting and office work covered by day.","sim.ferme.t":"Farm · ≈ 1 ha","sim.ferme.kwh":"≈ 12,000 kWh/yr","sim.ferme.sol":"Solar pumping & irrigation system","sim.ferme.eco":"up to ≈ €2,500/yr saved","sim.ferme.note":"Replaces the pumping generator's diesel.","nav.sim":"Simulations","nav.cat":"Catalogue"},"ar":{"hero.photocap":"سطح شمسي SolarMei · الإنتاج متابَع من الأبليكاسيون","nav.app":"المتابعة","nav.usages":"الاستعمالات","nav.markets":"الأسواق","nav.world":"الشمسي اليوم","nav.faq":"أسئلة","nav.cta":"كلّمنا","nav.sim":"محاكاة","hero.eyebrow":"الطاقة الشمسية · المتوسط والعالم","hero.title":"Plug into the sun.","hero.lead":"الحل الشمسي الصحيح، مختار على قيس بلاصتك وبودجيك — من الشمسي الصغير اللي تبرنشيه بيديك حتى التجهيزات بالبطارية اللي يركبها تقني مؤهل. الهدف: تنقص فاتورة الضو بصفة دايمة، بمعدّات مضمونة ومتابعة ساهلة.","hero.cta1":"شوف الڨام","hero.cta2":"شوف المتابعة","hero.tagline":"ساهل تبرنشيه. فعّال كل نهار. مضبوط على المدى الطويل.","roi.eyebrow":"أرقام مفاتيح · الڨام الكل","roi.title":"شنوة يعطي، بالواط وبالدينار.","roi.lead":"القدرة، السوم، الربح في الفاتورة والمردود — أرقام تقريبية على ڨام SolarMei. تتأكد بعد دراسة سريعة لبلاصتك.","roi.s1.n":"300 – 9 000 واط","roi.s1.u":"من 0,3 حتى 9 كيلوواط قدرة","roi.s1.t":"من الشمسي الصغير اللي تبرنشيه بيديك حتى التركيب اللي يعملو مهني.","roi.s2.n":"1 700 – 27 200 DT","roi.s2.u":"سوم الحل","roi.s2.t":"من الكل في واحد بـ1 700 DT حتى التجهيزات المركّبة بالبطارية. بلا مفاجآت، السوم معلن.","roi.s3.n":"1 360 – 8 500 DT","roi.s3.u":"توفير في العام","roi.s3.t":"حتى −50 % من فاتورة الضو، على حساب الاستعمال والشمس.","roi.s4.n":"4 – 6 سنين","roi.s4.u":"مردود الاستثمار","roi.s4.t":"ومن بعد ≈20 عام إنتاج تقريبا بالباطل: معدّات مضمونة ومتابعة بالأبليكاسيون.","app.eyebrow":"متابعة الإنتاج","app.title":"متابعة ساهلة، من أبليكاسيون الصانع.","app.lead":"كل حل يجي معاه أبليكاسيون الصانع متاعو — موصول بالأندولور ولا بالبريز المتصلة. يتابع الإنتاج والاستهلاك الذاتي متاعك من التليفون. حتى شي ما نطوّروه من جهتنا: أنت غير تشوف أرباحك.","app.f1.t":"الإنتاج في الوقت الحقيقي","app.f1.p":"تشوف شنوة تنتج، لحظة بلحظة، من التليفون.","app.f2.t":"صيانة استباقية","app.f2.p":"الأبليكاسيون يلقى نقصان في المردود قبل ما تصير الپان، ويعلمك.","app.f3.t":"توقّع الطقس","app.f3.p":"يتوقّع إنتاج الأيام الجايّة على حساب الطقس في بلاصتك.","app.f4.t":"تحسين أوتوماتيكي","app.f4.p":"تخزّن، تستهلك ولا تبيع — الأبليكاسيون يشغّل أجهزتك في الوقت الصحيح.","app.f5.t":"تنبيهات واضحة","app.f5.p":"بلا كلام صعيب. كل حركة مفسّرة في جملة يفهمها الكل.","app.f6.t":"توفير متابَع","app.f6.p":"أرباحك بالأرقام، شهر بشهر — دليل، ماهوش وعد.","usages.eyebrow":"الاستعمالات","usages.title":"يتاخذ على حساب استعمالك الحقيقي، ماهوش على حساب كاتالوغ.","u.clim.t":"تكيّف في الصيف","u.clim.p":"حل تبرنشيه يشغّل مكيف في سوايع الشمس، وقت اللي تلزمك أكثر.","u.foyer.t":"تخفّف فاتورة الدار","u.foyer.p":"الإنتاج يغطّي استهلاك النهار؛ والبطارية تمدّد الاستعمال للليل.","u.admin.t":"تجهّز إدارة","u.admin.p":"مدارس، بلديات، محلات: تجهيز مركّب يغطّي الضو، المكتبية والتكييف.","u.pompage.t":"تضخّ بلا مازوط","u.pompage.p":"تجهيز شمسي مخصّص يشغّل الضخ والسقي، بلا كربورون وبلا موتور.","u.irrig.t":"تسقي مع الشمس","u.irrig.p":"تعمّر الأحواض والخزانات في النهار وتسقي في الليل، بتبخّر أقل.","u.betail.t":"تسقّي المواشي","u.betail.p":"تجهيز بقدرة عالية يشغّل الضخ الكبير والتسقاية، حتى في بلاصة معزولة.","markets.eyebrow":"الأسواق","markets.title":"المتوسط، فمّا الشمسي غلب الفوسيل من توّة.","m.fr.t":"فرنسا","m.fr.p":"الضو غالي أكثر والتكييف ولّى ضروري في الصيف. المضخة الحرارية العكسية، اللي في نمو كبير، هي المستهلك الكبير اللي الشمسي السكني يعرف يشغّلو.","m.tn.t":"تونس","m.tn.p":"المازوط غالي أكثر من عام لعام، شمس بالكثرة، ودعم يوصل 40 %: الشمسي يضخّ ويسقي بلا كربورون. سوقنا الأولى، وعندنا فيها حضور ميداني.","m.med.t":"المتوسط","m.med.p":"إسبانيا، إيطاليا، البرتغال، اليونان: شمس قياسية وقوانين مستقرّة. هذا أفقنا، بعد ما يتأكد الموديل في فرنسا وتونس.","world.eyebrow":"الشمسي اليوم","world.title":"اللوح ولّى سلعة عادية. القيمة ولّت في بلاصة أخرى.","world.lead":"السوق العالمية تبدّلت. المعدّات موجودة بالكثرة وبسوم رخيص — الفرق ولّى في الاختيار، في التنظيم وفي التحكّم.","w.s1.n":"≈ 2 800 GW","w.s1.t":"شمسي مركّب في آخر 2025 — أكبر قدرة كهربائية في الدنيا، على كل الطاقات.","w.s2.n":"+605 GW","w.s2.t":"تزادوا في 2025: أقوى زيادة في الإنتاج تشافت في التاريخ على مصدر طاقة.","w.s3.n":"×2","w.s3.t":"الطاقات المتجددة تتضاعف قبل 2030 (+4 600 GW)، والشمسي فيها تقريبا 80 %.","w.s4.n":"0,24 DT/واط","w.s4.t":"سوم المودول في أرخص مستوى في التاريخ: اللوح سلعة عادية، ماهوش منتج نادر.","faq.eyebrow":"أسئلة متكررة","faq.title":"أكثر حاجة يسألونا عليها.","faq.q1":"يلزم تقني يركّب؟","faq.a1":"على حساب المنتج. الحلول اللي تبرنشيها تركّبها بيديك، بلا تقني. أما التجهيزات بالبطارية ولا في السقف يلزمها مهني مؤهل (RGE في فرنسا، مرخّص في تونس): SolarMei يلقاه وينظّم التركيب عليك. وSolarMei يبقى المخاطب الوحيد متاعك.","faq.q2":"الشمسي ينجّم يشغّل المكيف متاعي؟","faq.a2":"حل تبرنشيه بـ800 واط يشغّل مكيف عكسي في سوايع الشمس؛ أما كان التكييف متواصل ولا في برشة بيوت، نوصّيوك بتجهيز أقوى مع بطارية. نحسبو القياس على حساب استعمالك الحقيقي.","faq.q3":"كيفاش يخدم الأبليكاسيون؟","faq.a3":"يتوصّل بالأندولور ويوريك الإنتاج في الوقت الحقيقي. يحسّن استعمال أجهزتك، يتوقّع الطقس، يلقى النقصان قبل الپان، ويفسّر كل حركة بكلام واضح.","faq.q4":"شنوة الضمان؟","faq.a4":"مطابقة أوروبية بالأساس، ضمان قانوني وضمان الصانع على الألواح (بالأغلب 25 عام). وكان صارت مشكلة، SolarMei هو المخاطب الوحيد متاعك.","faq.q5":"الأسوام المعروضة نهائية؟","faq.a5":"هذي أسوام تقريبية بلا ضريبة، نقطة انطلاق. السوم النهائي على حساب بلاصتك، استهلاكك والتركيبة؛ ويتأكد بعد دراسة سريعة.","cta.title":"نحكيو على المشروع متاعك.","cta.p":"قلنا شنوة الاستعمال الرئيسي متاعك — تكييف، دار، إدارة، ضخ ولا سقي — ونرجعولك بحل بالأرقام. دراسة الحاجيات بالباطل تخص المشاريع على القياس.","cta.btn":"أطلب دوفي","cta.contact":"contact@solarmei.com","ft.tag":"موزّع شمسي متخصّص. نختارو، ننظّمو، والأبليكاسيون يتحكّم. المتوسط والعالم.","ft.h1":"حلولنا","ft.h2":"الشركة","ft.h3":"الاتصال","ft.legal":"© 2026 SolarMei · المتوسط والعالم","ft.mentions":"المعطيات القانونية","ft.privacy":"الخصوصية","ft.note":"الأسوام والأرباح تقريبية، تتأكد على حساب بلاصتك، الشمس عندك وسوم الطاقة المحلي.","sim.eyebrow":"محاكاة","sim.title":"شنوة يعطي، على حساب كل حالة.","sim.lead":"أرقام تقريبية على ثلاث حالات نموذجية — تتأكد بعد دراسة سريعة لبلاصتك.","sim.menage.t":"دار","sim.menage.kwh":"≈ 3 500 كيلوواط/عام","sim.menage.sol":"حل الكل في واحد تبرنشيه","sim.menage.eco":"حتى ≈ 1 700 DT توفير في العام","sim.menage.note":"−40 % من فاتورة النهار.","sim.commerce.t":"محل · إدارة","sim.commerce.kwh":"≈ 9 000 كيلوواط/عام","sim.commerce.sol":"تجهيز مركّب بالبطارية","sim.commerce.eco":"حتى ≈ 5 100 DT توفير في العام","sim.commerce.note":"المكيف، الضو والمكتبية مغطّيين في النهار.","sim.ferme.t":"فلاحة · ≈ 1 هكتار","sim.ferme.kwh":"≈ 12 000 كيلوواط/عام","sim.ferme.sol":"تجهيز شمسي للضخ والسقي","sim.ferme.eco":"حتى ≈ 8 500 DT توفير في العام","sim.ferme.note":"مازوط موتور الضخ تبدّل.","nav.cat":"الكاتالوغ"}}
+/* SolarMei — interactions du site : traductions FR/EN/AR, navigation, formulaires */
+
+/* ===== Envoi des formulaires =====
+ * Clé Web3Forms (créée sur web3forms.com avec contact@solarmei.com).
+ * Tant qu'elle est vide, les formulaires ouvrent la messagerie du visiteur (solution de secours).
+ * Cette clé est publique par nature : elle peut figurer dans le code. */
+const WEB3FORMS_KEY = '';
+const SM_EMAIL = 'contact@solarmei.com';
+
+const I18N = {
+fr:{
+ "nav.gamme":"La gamme","nav.how":"Comment ça marche","nav.app":"Suivi","nav.pro":"Installateurs","nav.faq":"FAQ","nav.cta":"Demander mon devis",
+ "hero.alt":"Panneaux solaires sous un ciel dégagé",
+ "hero.eyebrow":"Batteries solaires · Tunisie",
+ "hero.title":"Quand le courant coupe, l'essentiel continue.",
+ "hero.lead":"Une batterie et un onduleur choisis pour votre maison, posés par un installateur agréé. SolarMei dépose le dossier STEG pour vous. Prix écrit, pays d'usine et garantie indiqués sur le devis.",
+ "hero.cta1":"Demander mon devis","hero.cta2":"Voir la gamme",
+ "eng.eyebrow":"Nos engagements","eng.title":"Trois engagements.",
+ "eng.1.t":"Les coupures du soir","eng.1.p":"Les coupures arrivent souvent le soir : la batterie garde vos circuits secourus (frigo, éclairage, box, ventilateur, TV).",
+ "eng.2.t":"Le dossier STEG, c'est nous","eng.2.p":"SolarMei prépare et dépose le dossier STEG.",
+ "eng.3.t":"Rien de caché","eng.3.p":"Même prix pour tous, pays de fabrication et garantie écrits sur le devis.",
+ "resa.p":"Réservez dès maintenant votre étude pour une pose avant l'été 2027.","resa.btn":"Réserver mon étude",
+ "show.eyebrow":"En situation","show.title":"Le soleil le jour, la batterie le soir.",
+ "show.c1":"Panneaux solaires · production de jour","show.c2":"Toiture résidentielle et commerce",
+ "how.eyebrow":"Comment ça marche","how.title":"Quatre étapes, un seul interlocuteur.",
+ "how.1.t":"Devis gratuit","how.1.p":"On calcule avec votre facture STEG et les appareils à secourir.",
+ "how.2.t":"Dossier STEG déposé par SolarMei","how.2.p":"Nous préparons le dossier et le déposons pour vous.",
+ "how.3.t":"Pose par un installateur agréé partenaire","how.3.p":"Panneaux homologués ANME, onduleur et batterie posés chez vous.",
+ "how.4.t":"Suivi sur téléphone","how.4.p":"Avec l'application du fabricant.",
+ "app.eyebrow":"Suivi","app.title":"Votre installation, sur votre téléphone.",
+ "app.lead":"Suivez votre production et votre batterie sur votre téléphone, avec l'application du fabricant.",
+ "app.f1.t":"Production solaire","app.f1.p":"Ce que vos panneaux produisent pendant la journée.",
+ "app.f2.t":"Niveau de batterie","app.f2.p":"Ce qui reste en réserve pour la coupure du soir.",
+ "markets.eyebrow":"Où","markets.title":"La Tunisie d'abord.",
+ "m.tn.t":"Grand Tunis","m.tn.p":"Nous commençons par le Grand Tunis, avec des installateurs agréés partenaires.",
+ "m.med.t":"Demain","m.med.p":"Le Maghreb et la Méditerranée.",
+ "pro.eyebrow":"Installateurs","pro.title":"Vous posez du solaire dans le Grand Tunis ?",
+ "pro.p":"Devenez installateur partenaire : matériel documenté, dossier STEG préparé, formation et appui technique.",
+ "pro.btn":"Devenir partenaire",
+ "faq.eyebrow":"Questions fréquentes","faq.title":"Ce qu'on nous demande le plus.",
+ "faq.q1":"La maison entière reste-t-elle alimentée ?","faq.a1":"Non : les circuits secourus choisis avec vous (frigo, lumières, box…). On les définit au devis.",
+ "faq.q2":"Puis-je faire tourner la clim toute la nuit ?","faq.a2":"Pas avec 5 kWh. Avec 16 kWh, une clim inverter plusieurs heures selon son modèle : on le calcule avec vous.",
+ "faq.q3":"Et la garantie ?","faq.a3":"Celle du fabricant, écrite sur le devis pour chaque référence ; SolarMei est votre interlocuteur.",
+ "faq.q4":"Faut-il l'accord de la STEG ?","faq.a4":"Oui pour un onduleur raccordé au réseau : SolarMei dépose le dossier.",
+ "faq.q5":"Les prix ?","faq.a5":"Sur devis, le même pour tous, écrit avant toute commande.",
+ "cta.title":"Demandez votre devis.",
+ "cta.p":"On calcule avec votre facture STEG : dites-nous vos appareils et vos coupures, nous vous rappelons.",
+ "f.nom":"Nom","f.tel":"Téléphone (+216)","f.email":"E-mail (facultatif)","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…",
+ "f.besoin":"Votre besoin","f.msg":"Message","f.send":"Demander mon devis","f.sending":"Envoi…",
+ "b.soir":"Coupures du soir","b.clim":"La clim aussi le soir","b.prise":"Batterie sur prise","b.pro":"Installateur partenaire","b.commerce":"Commerce ou bureau","b.nsp":"Je ne sais pas",
+ "f.ok":"Merci, votre demande est envoyée.",
+ "f.mailto":"Votre messagerie s'ouvre avec la demande prête : il reste à l'envoyer. Sinon, écrivez à contact@solarmei.com.",
+ "f.err":"L'envoi n'a pas abouti. Écrivez-nous à contact@solarmei.com.",
+ "ft.tag":"Batteries solaires pour la maison, en Tunisie. Plug into the sun.",
+ "ft.h1":"La gamme","ft.h2":"SolarMei","ft.h3":"Contact",
+ "ft.legal":"© 2026 SolarMei · Tunisie","ft.mentions":"Mentions légales","ft.privacy":"Confidentialité",
+ "ft.note":"Prix sur devis, le même pour tous. Autonomie réelle selon vos appareils : on la calcule avec vous."
+},
+en:{
+ "nav.gamme":"The range","nav.how":"How it works","nav.app":"Monitoring","nav.pro":"Installers","nav.faq":"FAQ","nav.cta":"Get my quote",
+ "hero.alt":"Solar panels under a clear sky",
+ "hero.eyebrow":"Solar batteries · Tunisia",
+ "hero.title":"When the power cuts, the essentials keep running.",
+ "hero.lead":"A battery and an inverter chosen for your home, fitted by an approved installer. SolarMei files the STEG application for you. Written price, factory country and warranty stated on the quote.",
+ "hero.cta1":"Get my quote","hero.cta2":"See the range",
+ "eng.eyebrow":"Our commitments","eng.title":"Three commitments.",
+ "eng.1.t":"Evening outages","eng.1.p":"Outages often come in the evening: the battery keeps your backed-up circuits running (fridge, lighting, router, fan, TV).",
+ "eng.2.t":"We handle the STEG file","eng.2.p":"SolarMei prepares and files the STEG application.",
+ "eng.3.t":"Nothing hidden","eng.3.p":"Same price for everyone; country of manufacture and warranty written on the quote.",
+ "resa.p":"Book your assessment now for an installation before summer 2027.","resa.btn":"Book my assessment",
+ "show.eyebrow":"In context","show.title":"The sun by day, the battery by night.",
+ "show.c1":"Solar panels · daytime production","show.c2":"Residential and business rooftops",
+ "how.eyebrow":"How it works","how.title":"Four steps, one point of contact.",
+ "how.1.t":"Free quote","how.1.p":"We work it out from your STEG bill and the appliances to back up.",
+ "how.2.t":"STEG file submitted by SolarMei","how.2.p":"We prepare the application and file it for you.",
+ "how.3.t":"Installed by an approved partner installer","how.3.p":"ANME-approved panels, inverter and battery fitted at your home.",
+ "how.4.t":"Monitoring on your phone","how.4.p":"With the manufacturer's app.",
+ "app.eyebrow":"Monitoring","app.title":"Your system, on your phone.",
+ "app.lead":"Track your production and your battery on your phone, with the manufacturer's app.",
+ "app.f1.t":"Solar production","app.f1.p":"What your panels produce during the day.",
+ "app.f2.t":"Battery level","app.f2.p":"What is left in reserve for the evening outage.",
+ "markets.eyebrow":"Where","markets.title":"Tunisia first.",
+ "m.tn.t":"Greater Tunis","m.tn.p":"We are starting with Greater Tunis, with approved partner installers.",
+ "m.med.t":"Tomorrow","m.med.p":"The Maghreb and the Mediterranean.",
+ "pro.eyebrow":"Installers","pro.title":"Do you install solar in Greater Tunis?",
+ "pro.p":"Become a partner installer: documented equipment, STEG file prepared, training and technical support.",
+ "pro.btn":"Become a partner",
+ "faq.eyebrow":"Frequently asked","faq.title":"What we're asked most.",
+ "faq.q1":"Does the whole house stay powered?","faq.a1":"No: the backed-up circuits chosen with you (fridge, lights, router…). We define them in the quote.",
+ "faq.q2":"Can I run the air conditioning all night?","faq.a2":"Not with 5 kWh. With 16 kWh, an inverter air conditioner for several hours depending on its model: we work it out with you.",
+ "faq.q3":"What about the warranty?","faq.a3":"The manufacturer's, written on the quote for each item; SolarMei is your point of contact.",
+ "faq.q4":"Do I need STEG approval?","faq.a4":"Yes, for a grid-connected inverter: SolarMei files the application.",
+ "faq.q5":"What about prices?","faq.a5":"On quotation, the same for everyone, written down before any order.",
+ "cta.title":"Request your quote.",
+ "cta.p":"We work it out from your STEG bill: tell us your appliances and your outages, and we will call you back.",
+ "f.nom":"Name","f.tel":"Phone (+216)","f.email":"Email (optional)","f.gouv":"Governorate","f.gouvPh":"Choose…",
+ "f.besoin":"What you need","f.msg":"Message","f.send":"Get my quote","f.sending":"Sending…",
+ "b.soir":"Evening outages","b.clim":"Air conditioning in the evening too","b.prise":"Plug-in battery","b.pro":"Partner installer","b.commerce":"Shop or office","b.nsp":"Not sure yet",
+ "f.ok":"Thank you, your request has been sent.",
+ "f.mailto":"Your email app is opening with the request ready: you just need to send it. Otherwise, write to contact@solarmei.com.",
+ "f.err":"Sending failed. Please write to contact@solarmei.com.",
+ "ft.tag":"Solar batteries for the home, in Tunisia. Plug into the sun.",
+ "ft.h1":"The range","ft.h2":"SolarMei","ft.h3":"Contact",
+ "ft.legal":"© 2026 SolarMei · Tunisia","ft.mentions":"Legal notice","ft.privacy":"Privacy",
+ "ft.note":"Prices on quotation, the same for everyone. Actual backup time depends on your appliances: we work it out with you."
+},
+ar:{
+ "nav.gamme":"المنتوجات","nav.how":"كيفاش تمشي","nav.app":"المتابعة","nav.pro":"المركّبين","nav.faq":"أسئلة","nav.cta":"أطلب الدوفي متاعي",
+ "hero.alt":"ألواح شمسية تحت سماء صافية",
+ "hero.eyebrow":"باتريات شمسية · تونس",
+ "hero.title":"كي يقصّ الضو، الضروري يكمّل يخدم.",
+ "hero.lead":"باتري وأوندولور مختارين على قياس دارك، يركّبهم تقني مرخّص. SolarMei تحضّر ملف الستاغ وتحطّو في بلاصتك. السوم مكتوب، وبلاد المصنع والضمان مكتوبين في الدوفي.",
+ "hero.cta1":"أطلب الدوفي متاعي","hero.cta2":"شوف المنتوجات",
+ "eng.eyebrow":"التزاماتنا","eng.title":"ثلاثة التزامات.",
+ "eng.1.t":"القصّان متاع الليل","eng.1.p":"الضو ياسر مرات يقصّ في الليل: الباتري تخلّي الدوائر المؤمّنة متاعك تخدم (الفريجيدار، الضو، البوكس، الفنتيلاتور، التلفزة).",
+ "eng.2.t":"ملف الستاغ علينا","eng.2.p":"SolarMei تحضّر ملف الستاغ وتحطّو.",
+ "eng.3.t":"حتى شي مخبّي","eng.3.p":"نفس السوم للناس الكل، وبلاد التصنيع والضمان مكتوبين في الدوفي.",
+ "resa.p":"احجز الدراسة متاعك من توّا باش تركّب قبل صيف 2027.","resa.btn":"احجز الدراسة متاعي",
+ "show.eyebrow":"على الطبيعة","show.title":"الشمس في النهار، والباتري في الليل.",
+ "show.c1":"ألواح شمسية · إنتاج النهار","show.c2":"سطوح ديار ومحلات",
+ "how.eyebrow":"كيفاش تمشي","how.title":"أربع مراحل، ومخاطب واحد.",
+ "how.1.t":"دوفي بلاش","how.1.p":"نحسبو بفاتورة الستاغ متاعك والأجهزة اللي تحب تؤمّنها.",
+ "how.2.t":"ملف الستاغ تحطّو SolarMei","how.2.p":"نحضّرو الملف ونحطّوه في بلاصتك.",
+ "how.3.t":"التركيب عند تقني مرخّص شريك","how.3.p":"ألواح مصادق عليها من ANME، والأوندولور والباتري يتركّبو عندك.",
+ "how.4.t":"المتابعة من التليفون","how.4.p":"بالأبليكاسيون متاع الصانع.",
+ "app.eyebrow":"المتابعة","app.title":"التركيبة متاعك، في التليفون متاعك.",
+ "app.lead":"تابع الإنتاج والباتري متاعك من التليفون، بالأبليكاسيون متاع الصانع.",
+ "app.f1.t":"الإنتاج الشمسي","app.f1.p":"قدّاش تنتج الألواح متاعك في النهار.",
+ "app.f2.t":"شحن الباتري","app.f2.p":"قدّاش باقي في الباتري للقصّة متاع الليل.",
+ "markets.eyebrow":"وين","markets.title":"تونس قبل كل شي.",
+ "m.tn.t":"تونس الكبرى","m.tn.p":"نبداو بتونس الكبرى، مع تقنيين مرخّصين شركاء.",
+ "m.med.t":"غدوة","m.med.p":"المغرب العربي والمتوسط.",
+ "pro.eyebrow":"المركّبين","pro.title":"تركّب في الشمسي في تونس الكبرى؟",
+ "pro.p":"ولّي مركّب شريك: معدّات موثّقة، ملف الستاغ حاضر، تكوين ومساندة تقنية.",
+ "pro.btn":"ولّي شريك",
+ "faq.eyebrow":"أسئلة متكررة","faq.title":"أكثر حاجة يسألونا عليها.",
+ "faq.q1":"الدار الكل تبقى فيها الضو؟","faq.a1":"لا: كان الدوائر المؤمّنة اللي نختاروها معاك (الفريجيدار، الضو، البوكس…). نحدّدوها في الدوفي.",
+ "faq.q2":"نجّم نخدّم المكيف الليل الكل؟","faq.a2":"موش بـ5 كيلوواط ساعة. بـ16 كيلوواط ساعة، مكيف إنفرتر برشة سوايع على حساب الموديل متاعو: نحسبوها معاك.",
+ "faq.q3":"والضمان؟","faq.a3":"ضمان الصانع، مكتوب في الدوفي على كل مرجع؛ وSolarMei هي المخاطب متاعك.",
+ "faq.q4":"يلزم موافقة الستاغ؟","faq.a4":"إيه، للأوندولور المربوط بالشبكة: SolarMei تحطّ الملف.",
+ "faq.q5":"والأسوام؟","faq.a5":"بالدوفي، نفس السوم للناس الكل، مكتوب قبل أي كوموند.",
+ "cta.title":"أطلب الدوفي متاعك.",
+ "cta.p":"نحسبو بفاتورة الستاغ متاعك: قلّنا شنوّة الأجهزة متاعك وقدّاش يقصّ عليك الضو، ونعاودو نكلموك.",
+ "f.nom":"الاسم","f.tel":"التليفون (216+)","f.email":"الإيميل (اختياري)","f.gouv":"الولاية","f.gouvPh":"اختار…",
+ "f.besoin":"شنوّة تحتاج","f.msg":"رسالة","f.send":"أطلب الدوفي متاعي","f.sending":"قاعد يتبعث…",
+ "b.soir":"القصّان متاع الليل","b.clim":"حتى المكيف في الليل","b.prise":"باتري على البريز","b.pro":"مركّب شريك","b.commerce":"محل ولا مكتب","b.nsp":"ما نعرفش",
+ "f.ok":"يعيشك، الطلب متاعك تبعث.",
+ "f.mailto":"الميساجري متاعك تتحلّ والطلب حاضر: باقي كان تبعثو. وإلا اكتبلنا على contact@solarmei.com.",
+ "f.err":"الطلب ما تبعثش. اكتبلنا على contact@solarmei.com.",
+ "ft.tag":"باتريات شمسية للديار، في تونس. Plug into the sun.",
+ "ft.h1":"المنتوجات","ft.h2":"SolarMei","ft.h3":"اتصل بينا",
+ "ft.legal":"© 2026 SolarMei · تونس","ft.mentions":"المعطيات القانونية","ft.privacy":"الخصوصية",
+ "ft.note":"الأسوام بالدوفي، نفس السوم للناس الكل. قدّاش تشدّ الباتري يتبع الأجهزة متاعك: نحسبوها معاك."
+}};
+
+/* Gouvernorats : valeur envoyée en français, libellé affiché selon la langue */
+const GOUVS = [['Ariana','أريانة'],['Béja','باجة'],['Ben Arous','بن عروس'],['Bizerte','بنزرت'],['Gabès','قابس'],['Gafsa','قفصة'],['Jendouba','جندوبة'],['Kairouan','القيروان'],['Kasserine','القصرين'],['Kébili','قبلي'],['Le Kef','الكاف'],['Mahdia','المهدية'],['La Manouba','منوبة'],['Médenine','مدنين'],['Monastir','المنستير'],['Nabeul','نابل'],['Sfax','صفاقس'],['Sidi Bouzid','سيدي بوزيد'],['Siliana','سليانة'],['Sousse','سوسة'],['Tataouine','تطاوين'],['Tozeur','توزر'],['Tunis','تونس'],['Zaghouan','زغوان']];
+
 let lang = 'fr';
-function applyLang(l){
-  lang=l; document.documentElement.lang=l;
-  const d=I18N[l];
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const k=el.getAttribute('data-i18n');
-    const v=(d[k]!==undefined)?d[k]:I18N.fr[k];
-    if(v!==undefined) el.textContent=v;
+function T(k){ const d = I18N[lang]; return (d[k] !== undefined) ? d[k] : I18N.fr[k]; }
+
+function smFillGouvs(){
+  document.querySelectorAll('select.sel-gouv').forEach(sel => {
+    const cur = sel.value;
+    sel.innerHTML = '';
+    const ph = new Option(T('f.gouvPh'), ''); ph.disabled = true; sel.add(ph);
+    GOUVS.forEach(([fr, ar]) => sel.add(new Option(lang === 'ar' ? ar : fr, fr)));
+    sel.value = cur || '';
   });
-  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on', b.dataset.lang===l));
-  document.documentElement.lang = l==='ar' ? 'ar-TN' : l;
-  document.documentElement.dir = l==='ar' ? 'rtl' : 'ltr';
-  document.dispatchEvent(new CustomEvent('smlang',{detail:l}));
 }
-document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
-document.getElementById('burger').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
-document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
-const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-function smDevis(e){e.preventDefault();var f=e.target;var b=encodeURIComponent('Nom: '+f.nom.value+'\nTel: '+f.tel.value+'\nEmail: '+f.email.value+'\nBesoin: '+f.besoin.value+'\nMessage: '+f.msg.value);document.getElementById('devisOk').style.display='block';window.location.href='mailto:contact@solarmei.com?subject='+encodeURIComponent('Demande de devis — '+f.nom.value)+'&body='+b;return false;}
-const ESKIMG={balcon:"assets/img3.jpg",universal:"assets/img4.jpg",popup:"assets/img5.jpg"};
+
+function applyLang(l){
+  lang = I18N[l] ? l : 'fr';
+  document.querySelectorAll('[data-i18n]').forEach(el => { const v = T(el.getAttribute('data-i18n')); if(v !== undefined) el.textContent = v; });
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => { const v = T(el.getAttribute('data-i18n-alt')); if(v !== undefined) el.alt = v; });
+  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+  document.documentElement.lang = lang === 'ar' ? 'ar-TN' : lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  smFillGouvs();
+  document.querySelectorAll('.form-ok').forEach(el => { el.textContent = ''; el.className = el.className.replace(/\s?is-(ok|err|info)/g, ''); });
+  document.dispatchEvent(new CustomEvent('smlang', {detail: lang}));
+}
+
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+document.getElementById('burger').addEventListener('click', () => document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* Préselectionne « Votre besoin » dans le formulaire de devis (ex. Installateur partenaire, Batterie sur prise) */
+function smPreselect(v){ const s = document.getElementById('d-besoin'); if(s) s.value = v; }
+
+function smStatus(form, kind, text){
+  const box = form.querySelector('.form-ok');
+  box.className = box.className.replace(/\s?is-(ok|err|info)/g, '') + ' is-' + kind;
+  box.textContent = text;
+}
+
+/* Envoie une demande : Web3Forms si la clé est renseignée, sinon messagerie du visiteur (mailto). */
+async function smEnvoyer(form, sujet, champs){
+  if(form.botcheck && form.botcheck.checked) return;
+  const corps = Object.entries(champs).map(([k, v]) => k + ' : ' + (v || '-')).join('\n');
+  if(!WEB3FORMS_KEY){
+    smStatus(form, 'info', T('f.mailto'));
+    window.location.href = 'mailto:' + SM_EMAIL + '?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
+    return;
+  }
+  const btn = form.querySelector('button[type="submit"]');
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = T('f.sending');
+  try{
+    const data = Object.assign({access_key: WEB3FORMS_KEY, subject: sujet, from_name: 'Site SolarMei', botcheck: false}, champs);
+    if(form.email && form.email.value) data.email = form.email.value;
+    const r = await fetch('https://api.web3forms.com/submit', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify(data)});
+    const j = await r.json().catch(() => ({}));
+    if(!r.ok || j.success === false) throw new Error(j.message || r.status);
+    smStatus(form, 'ok', T('f.ok'));
+    form.reset(); smFillGouvs();
+    if(form.id === 'cartForm' && typeof smViderPanier === 'function') smViderPanier();
+  }catch(err){
+    smStatus(form, 'err', T('f.err'));
+  }finally{
+    btn.disabled = false; btn.textContent = label;
+  }
+}
+
+function smDevis(e){
+  e.preventDefault();
+  const f = e.target;
+  const besoin = f.besoin.options[f.besoin.selectedIndex];
+  smEnvoyer(f, 'Demande de devis — ' + f.nom.value, {
+    'Nom': f.nom.value, 'Téléphone': f.tel.value, 'E-mail': f.email.value,
+    'Gouvernorat': f.gouv.value, 'Besoin': I18N.fr['b.' + besoin.value] || besoin.value,
+    'Message': f.msg.value, 'Langue du site': lang.toUpperCase()
+  });
+}
+
 applyLang('fr');
