@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SolarMei · Batteries solaires en Tunisie — Plug into the sun</title>
-<meta name="description" content="Batterie et onduleur hybride posés par un installateur agréé, dossier STEG déposé par SolarMei. Prix sur devis, le même pour tous.">
+<title>SolarMei · Le solaire qui tient pendant la coupure — Plug into the sun</title>
+<meta name="description" content="Batterie et onduleur hybride posés par un installateur agréé, dossier STEG déposé par SolarMei. Comprendre le solaire en dix schémas. Prix sur devis, le même pour tous.">
+<meta name="theme-color" content="#0E6461">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,13 +15,14 @@
 <header>
  <div class="wrap nav">
    <a class="brand" href="#top"><img src="images/img1.png" alt="SolarMei"></a>
-   <button type="button" class="cartbtn" onclick="smOpenPanier()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg><span id="cartLabel"></span><span class="cartn" id="cartCount">0</span></button><button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+   <button type="button" class="cartbtn" onclick="smOpenPanier()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg><span id="cartLabel"></span><span class="cartn" id="cartCount">0</span></button><button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
+     <a href="#comprendre" data-i18n="nav.how"></a>
      <a href="#catalogue" data-i18n="nav.gamme"></a>
-     <a href="#comment" data-i18n="nav.how"></a>
-     <a href="#app" data-i18n="nav.app"></a>
-     <a href="#installateurs" data-i18n="nav.pro"></a>
+     <a href="#achat" data-i18n="nav.achat"></a>
      <a href="#faq" data-i18n="nav.faq"></a>
+     <a href="#installateurs" data-i18n="nav.pro"></a>
+     <a href="#mission" data-i18n="nav.about"></a>
      <div class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button><button data-lang="ar" lang="ar">العربية</button></div>
      <a href="#cta" class="btn btn--primary btn--sm" data-i18n="nav.cta"></a>
    </nav>
@@ -28,37 +30,112 @@
 </header>
 
 <main id="top">
-<section class="hero hero--cover">
- <img class="hero-bg" src="https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="" data-i18n-alt="hero.alt">
- <div class="hero-ov"></div>
- <div class="wrap">
-   <div class="hero-copy">
+
+<!-- 1. Bandeau -->
+<section class="hero">
+ <div class="wrap hero-grid">
+   <div>
      <div class="eyebrow" data-i18n="hero.eyebrow"></div>
      <h1 data-i18n="hero.title"></h1>
+     <p class="sub" data-i18n="hero.sub"></p>
      <p class="lead" data-i18n="hero.lead"></p>
      <div class="hero-cta">
        <a href="#cta" class="btn btn--primary" data-i18n="hero.cta1"></a>
-       <a href="#catalogue" class="btn btn--ghost btn--onphoto" data-i18n="hero.cta2"></a>
+       <a href="#comprendre" class="btn btn--ghost" data-i18n="hero.cta2"></a>
      </div>
      <p class="hero-tag" dir="ltr" lang="en">Plug into the sun.</p>
    </div>
+   <figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt"></figure>
  </div>
 </section>
 
-<section class="roi" id="engagements">
+<!-- 2. Ce qui change chez vous -->
+<section id="change">
  <div class="wrap">
    <div class="head">
-     <div class="eyebrow" data-i18n="eng.eyebrow"></div>
-     <h2 data-i18n="eng.title"></h2>
+     <div class="eyebrow" data-i18n="chg.eyebrow"></div>
+     <h2 data-i18n="chg.title"></h2>
+     <p class="lead" data-i18n="chg.lead"></p>
    </div>
-   <div class="grid-eng">
-     <div class="roi-c reveal"><div class="eng-n">1</div><h3 class="eng-t" data-i18n="eng.1.t"></h3><p class="roi-t" data-i18n="eng.1.p"></p></div>
-     <div class="roi-c g reveal"><div class="eng-n">2</div><h3 class="eng-t" data-i18n="eng.2.t"></h3><p class="roi-t" data-i18n="eng.2.p"></p></div>
-     <div class="roi-c reveal"><div class="eng-n">3</div><h3 class="eng-t" data-i18n="eng.3.t"></h3><p class="roi-t" data-i18n="eng.3.p"></p></div>
+   <div class="change-grid">
+     <div class="tbl-wrap reveal">
+       <table class="tbl">
+         <thead><tr><th data-i18n="chg.th1"></th><th data-i18n="chg.th2"></th><th class="num">5 kWh</th><th class="num">16 kWh</th></tr></thead>
+         <tbody>
+           <tr><td><b data-i18n="chg.r1"></b></td><td><small data-i18n="chg.r1d"></small></td><td class="h num" data-i18n="chg.r1a"></td><td class="h num" data-i18n="chg.r1b"></td></tr>
+           <tr><td><b data-i18n="chg.r2"></b></td><td><small data-i18n="chg.r2d"></small></td><td class="h num" data-i18n="chg.r2a"></td><td class="h num" data-i18n="chg.r2b"></td></tr>
+           <tr><td><b data-i18n="chg.r3"></b></td><td><small data-i18n="chg.r3d"></small></td><td class="h num" data-i18n="chg.r3a"></td><td class="h num" data-i18n="chg.r3b"></td></tr>
+           <tr><td><b data-i18n="chg.r4"></b></td><td><small data-i18n="chg.r4d"></small></td><td class="h num" data-i18n="chg.r4a"></td><td class="h num" data-i18n="chg.r4b"></td></tr>
+           <tr><td><b data-i18n="chg.r5"></b></td><td><small data-i18n="chg.r5d"></small></td><td class="h num" data-i18n="chg.r5a"></td><td class="h num" data-i18n="chg.r5b"></td></tr>
+         </tbody>
+       </table>
+       <p class="tbl-note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="chg.note"></span></p>
+     </div>
+     <div class="change-side">
+       <div class="card card--copper reveal"><h4 data-i18n="chg.c1.t"></h4><p data-i18n="chg.c1.p"></p></div>
+       <div class="card card--teal reveal"><h4 data-i18n="chg.c2.t"></h4><p data-i18n="chg.c2.p"></p></div>
+     </div>
    </div>
  </div>
 </section>
 
+<!-- 3. Comment ça marche -->
+<section class="alt" id="comprendre">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="how.eyebrow"></div>
+     <h2 data-i18n="how.title"></h2>
+     <p class="lead" data-i18n="how.lead"></p>
+   </div>
+   <div class="moments">
+     <div class="moment reveal"><h4 data-i18n="how.m1.t"></h4><p data-i18n="how.m1.p"></p></div>
+     <div class="moment reveal"><h4 data-i18n="how.m2.t"></h4><p data-i18n="how.m2.p"></p></div>
+     <div class="moment reveal"><h4 data-i18n="how.m3.t"></h4><p data-i18n="how.m3.p"></p></div>
+   </div>
+   <div class="sch-list">
+     <article class="sch"><figure class="schema" data-schema="images/schemas/01_personnages.svg"><img src="images/schemas/01_personnages.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">1</span><h3 data-i18n="s01.t"></h3><p class="k" data-i18n="s01.k"></p><p data-i18n="s01.p"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/02_soleil_electrons.svg"><img src="images/schemas/02_soleil_electrons.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">2</span><h3 data-i18n="s02.t"></h3><p class="k" data-i18n="s02.k"></p><p data-i18n="s02.p"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/03_courant_riviere.svg"><img src="images/schemas/03_courant_riviere.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">3</span><h3 data-i18n="s03.t"></h3><p class="k" data-i18n="s03.k"></p><p data-i18n="s03.p"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">4</span><h3 data-i18n="s04.t"></h3><p class="k" data-i18n="s04.k"></p><p data-i18n="s04.p1"></p><p data-i18n="s04.p2"></p><p data-i18n="s04.p3"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s05.t"></h3><p class="k" data-i18n="s05.k"></p><p data-i18n="s05.p"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s06.t"></h3><p class="k" data-i18n="s06.k"></p><p data-i18n="s06.p1"></p><p data-i18n="s06.p2"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">8</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
+     <article class="sch"><figure class="schema" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
+       <div class="txt"><span class="sch-n">9</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
+   </div>
+ </div>
+</section>
+
+<!-- 4. Pourquoi une batterie, et pourquoi avec nous -->
+<section id="pourquoi">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="why.eyebrow"></div>
+     <h2 data-i18n="why.title"></h2>
+     <p class="lead" data-i18n="why.lead"></p>
+   </div>
+   <div class="grid-3">
+     <div class="card card--teal reveal"><h4 data-i18n="why.1.t"></h4><p data-i18n="why.1.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.2.t"></h4><p data-i18n="why.2.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+     <div class="card card--copper reveal"><h4 data-i18n="why.3.t"></h4><p data-i18n="why.3.p"></p><span class="tag tag--est" data-i18n="tag.est"></span></div>
+     <div class="card card--copper reveal"><h4 data-i18n="why.4.t"></h4><p data-i18n="why.4.p"></p></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.5.t"></h4><p data-i18n="why.5.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.6.t"></h4><p data-i18n="why.6.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+   </div>
+   <p class="sources" data-i18n="why.src"></p>
+ </div>
+</section>
+
+<!-- 5. La gamme -->
 <section class="cat" id="catalogue">
  <div class="wrap">
    <div class="head">
@@ -98,7 +175,8 @@
    <div id="cartItems"></div>
    <form class="cart-form" id="cartForm" onsubmit="smCartSubmit(event)">
      <label><span data-i18n="f.nom"></span><input type="text" name="nom" required autocomplete="name"></label>
-     <label><span data-i18n="f.tel"></span><input type="tel" name="tel" required placeholder="+216 " pattern="[+0-9 ]{8,}" autocomplete="tel" dir="ltr"></label>
+     <label><span data-i18n="f.tel"></span>
+       <span class="tel"><span class="tel-cc"><span class="flag"></span><span class="dial"></span><span class="chev" aria-hidden="true">▾</span><select name="cc" class="sel-cc" data-i18n-aria="f.cc"></select></span><input type="tel" name="tel" required inputmode="tel" pattern="[+0-9 ()\-]{6,20}" autocomplete="tel-national"></span></label>
      <label><span data-i18n="f.email"></span><input type="email" name="email" autocomplete="email" dir="ltr"></label>
      <label><span data-i18n="f.gouv"></span><select name="gouv" required class="sel-gouv"></select></label>
      <label><span data-i18n="f.msg"></span><textarea name="msg"></textarea></label>
@@ -109,117 +187,209 @@
  </div>
 </div>
 
-<section class="showcase" id="showcase">
+<!-- 6. Ce que je reçois -->
+<section class="alt" id="recois">
  <div class="wrap">
    <div class="head">
-     <div class="eyebrow" data-i18n="show.eyebrow"></div>
-     <h2 data-i18n="show.title"></h2>
+     <div class="eyebrow" data-i18n="rec.eyebrow"></div>
+     <h2 data-i18n="rec.title"></h2>
+     <p class="lead" data-i18n="rec.lead"></p>
    </div>
-   <div class="show-grid">
-     <div>
-       <img class="show-img" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1100&q=72" alt="" data-i18n-alt="show.c1" loading="lazy">
-       <p class="show-cap"><span class="dotc"></span><span data-i18n="show.c1"></span></p>
-     </div>
-     <div>
-       <img class="show-img" src="https://images.unsplash.com/photo-1611365892117-00ac5ef43c90?w=1100&q=72" alt="" data-i18n-alt="show.c2" loading="lazy">
-       <p class="show-cap"><span class="dotc"></span><span data-i18n="show.c2"></span></p>
-     </div>
+   <div class="tbl-wrap reveal">
+     <table class="tbl tbl--2">
+       <thead><tr><th colspan="2" data-i18n="rec.th"></th></tr></thead>
+       <tbody>
+         <tr><td data-i18n="rec.1.k"></td><td data-i18n="rec.1.v"></td></tr>
+         <tr><td data-i18n="rec.2.k"></td><td data-i18n="rec.2.v"></td></tr>
+         <tr><td data-i18n="rec.3.k"></td><td data-i18n="rec.3.v"></td></tr>
+         <tr><td data-i18n="rec.4.k"></td><td data-i18n="rec.4.v"></td></tr>
+         <tr><td data-i18n="rec.5.k"></td><td data-i18n="rec.5.v"></td></tr>
+         <tr><td data-i18n="rec.6.k"></td><td data-i18n="rec.6.v"></td></tr>
+         <tr><td data-i18n="rec.7.k"></td><td data-i18n="rec.7.v"></td></tr>
+         <tr><td data-i18n="rec.8.k"></td><td data-i18n="rec.8.v"></td></tr>
+       </tbody>
+     </table>
    </div>
  </div>
 </section>
 
-<section class="how" id="comment">
+<!-- 7. Comment se passe l'achat -->
+<section id="achat">
  <div class="wrap">
    <div class="head">
-     <div class="eyebrow" data-i18n="how.eyebrow"></div>
-     <h2 data-i18n="how.title"></h2>
+     <div class="eyebrow" data-i18n="buy.eyebrow"></div>
+     <h2 data-i18n="buy.title"></h2>
    </div>
-   <ol class="grid-steps">
-     <li class="step reveal"><span class="step-n">1</span><h4 data-i18n="how.1.t"></h4><p data-i18n="how.1.p"></p></li>
-     <li class="step reveal"><span class="step-n">2</span><h4 data-i18n="how.2.t"></h4><p data-i18n="how.2.p"></p></li>
-     <li class="step reveal"><span class="step-n">3</span><h4 data-i18n="how.3.t"></h4><p data-i18n="how.3.p"></p></li>
-     <li class="step reveal"><span class="step-n">4</span><h4 data-i18n="how.4.t"></h4><p data-i18n="how.4.p"></p></li>
+   <ol class="steps">
+     <li class="step reveal"><span class="step-n">1</span><h4 data-i18n="buy.1.t"></h4><p data-i18n="buy.1.p"></p></li>
+     <li class="step reveal"><span class="step-n">2</span><h4 data-i18n="buy.2.t"></h4><p data-i18n="buy.2.p"></p></li>
+     <li class="step reveal"><span class="step-n">3</span><h4 data-i18n="buy.3.t"></h4><p data-i18n="buy.3.p"></p></li>
+     <li class="step reveal"><span class="step-n">4</span><h4 data-i18n="buy.4.t"></h4><p data-i18n="buy.4.p"></p></li>
+     <li class="step reveal"><span class="step-n">5</span><h4 data-i18n="buy.5.t"></h4><p data-i18n="buy.5.p"></p></li>
    </ol>
+   <div class="pay reveal"><h4 data-i18n="buy.pay.t"></h4><p data-i18n="buy.pay.p"></p></div>
  </div>
 </section>
 
-<section class="app" id="app">
+<!-- 8. Ce que nous promettons -->
+<section class="alt" id="promesses">
  <div class="wrap">
    <div class="head">
-     <div class="eyebrow" data-i18n="app.eyebrow"></div>
-     <h2 data-i18n="app.title"></h2>
-     <p class="lead" data-i18n="app.lead"></p>
+     <div class="eyebrow" data-i18n="pr.eyebrow"></div>
+     <h2 data-i18n="pr.title"></h2>
    </div>
-   <div class="grid-feat grid-feat--2">
-     <div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span><h4 data-i18n="app.f1.t"></h4><p data-i18n="app.f1.p"></p></div>
-     <div class="feat reveal"><span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 10v4M10 10v4"/></svg></span><h4 data-i18n="app.f2.t"></h4><p data-i18n="app.f2.p"></p></div>
+   <div class="grid-3">
+     <div class="card card--teal reveal"><h4 data-i18n="pr.1.t"></h4><p data-i18n="pr.1.p"></p></div>
+     <div class="card card--teal reveal"><h4 data-i18n="pr.2.t"></h4><p data-i18n="pr.2.p"></p></div>
+     <div class="card card--teal reveal"><h4 data-i18n="pr.3.t"></h4><p data-i18n="pr.3.p"></p></div>
+     <div class="card card--copper reveal"><h4 data-i18n="pr.4.t"></h4><p data-i18n="pr.4.p"></p></div>
+     <div class="card card--copper reveal"><h4 data-i18n="pr.5.t"></h4><p data-i18n="pr.5.p"></p></div>
+     <div class="card card--copper reveal"><h4 data-i18n="pr.6.t"></h4><p data-i18n="pr.6.p"></p></div>
    </div>
- </div>
-</section>
-
-<section id="markets">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="markets.eyebrow"></div>
-     <h2 data-i18n="markets.title"></h2>
-   </div>
-   <div class="grid-mk grid-mk--2">
-     <div class="mk reveal"><span class="mk-flag">🇹🇳</span><h4 data-i18n="m.tn.t"></h4><p data-i18n="m.tn.p"></p></div>
-     <div class="mk reveal"><span class="mk-flag">🌊</span><h4 data-i18n="m.med.t"></h4><p data-i18n="m.med.p"></p></div>
+   <div class="pledges reveal">
+     <h3 data-i18n="pr.pub.t"></h3>
+     <ul>
+       <li data-i18n="pr.pub.1"></li><li data-i18n="pr.pub.2"></li><li data-i18n="pr.pub.3"></li><li data-i18n="pr.pub.4"></li><li data-i18n="pr.pub.5"></li>
+     </ul>
    </div>
  </div>
 </section>
 
-<section class="pro" id="installateurs">
- <div class="wrap">
-   <div class="pro-box reveal">
-     <div>
-       <div class="eyebrow" data-i18n="pro.eyebrow"></div>
-       <h2 data-i18n="pro.title"></h2>
-       <p data-i18n="pro.p"></p>
-     </div>
-     <a href="#cta" class="btn btn--teal" data-i18n="pro.btn" onclick="smPreselect('pro')"></a>
-   </div>
- </div>
-</section>
-
+<!-- 9. Vos questions -->
 <section id="faq">
  <div class="wrap">
    <div class="head">
      <div class="eyebrow" data-i18n="faq.eyebrow"></div>
      <h2 data-i18n="faq.title"></h2>
    </div>
-   <div class="faqs"><details class="faq reveal"><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
-<details class="faq reveal"><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
-<details class="faq reveal"><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
-<details class="faq reveal"><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
-<details class="faq reveal"><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details></div>
+   <div class="faqs">
+     <details class="faq"><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+     <details class="faq"><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+     <details class="faq"><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+     <details class="faq"><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+     <details class="faq"><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
+     <details class="faq"><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
+     <details class="faq"><summary data-i18n="faq.q7"></summary><p data-i18n="faq.a7"></p></details>
+     <details class="faq"><summary data-i18n="faq.q8"></summary><p data-i18n="faq.a8"></p></details>
+     <details class="faq"><summary data-i18n="faq.q9"></summary><p data-i18n="faq.a9"></p></details>
+     <details class="faq"><summary data-i18n="faq.q10"></summary><p data-i18n="faq.a10"></p></details>
+     <details class="faq"><summary data-i18n="faq.q11"></summary><p data-i18n="faq.a11"></p></details>
+     <details class="faq"><summary data-i18n="faq.q12"></summary><p data-i18n="faq.a12"></p></details>
+     <details class="faq"><summary data-i18n="faq.q13"></summary><p data-i18n="faq.a13"></p></details>
+   </div>
  </div>
 </section>
 
-<section class="csec" id="cta">
+<!-- 10. Les règles d'or -->
+<section class="alt" id="regles">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="ru.eyebrow"></div>
+     <h2 data-i18n="ru.title"></h2>
+   </div>
+   <figure class="schema rules-top" data-schema="images/schemas/10_regles_or.svg"><img src="images/schemas/10_regles_or.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure>
+   <div class="rules">
+     <div class="rule reveal"><h4 data-i18n="ru.1.t"></h4><p data-i18n="ru.1.p"></p></div>
+     <div class="rule reveal"><h4 data-i18n="ru.2.t"></h4><p data-i18n="ru.2.p"></p></div>
+     <div class="rule reveal"><h4 data-i18n="ru.3.t"></h4><p data-i18n="ru.3.p"></p></div>
+     <div class="rule reveal"><h4 data-i18n="ru.4.t"></h4><p data-i18n="ru.4.p"></p></div>
+     <div class="rule reveal"><h4 data-i18n="ru.5.t"></h4><p data-i18n="ru.5.p"></p></div>
+     <div class="rule reveal"><h4 data-i18n="ru.6.t"></h4><p data-i18n="ru.6.p"></p></div>
+   </div>
+ </div>
+</section>
+
+<!-- 11. Installateurs partenaires -->
+<section id="installateurs">
+ <div class="wrap">
+   <div class="pro-head">
+     <div>
+       <div class="eyebrow" data-i18n="pro.eyebrow"></div>
+       <h2 data-i18n="pro.title"></h2>
+     </div>
+     <p class="lead" data-i18n="pro.lead"></p>
+   </div>
+   <div class="grid-3">
+     <div class="card reveal"><h4 data-i18n="pro.1.t"></h4><p data-i18n="pro.1.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="pro.2.t"></h4><p data-i18n="pro.2.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="pro.3.t"></h4><p data-i18n="pro.3.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="pro.4.t"></h4><p data-i18n="pro.4.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="pro.5.t"></h4><p data-i18n="pro.5.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="pro.6.t"></h4><p data-i18n="pro.6.p"></p></div>
+   </div>
+   <div class="rulebox">
+     <div class="yes reveal"><h4 data-i18n="pro.do.t"></h4><ul><li data-i18n="pro.do.1"></li><li data-i18n="pro.do.2"></li><li data-i18n="pro.do.3"></li><li data-i18n="pro.do.4"></li></ul></div>
+     <div class="no reveal"><h4 data-i18n="pro.dont.t"></h4><ul><li data-i18n="pro.dont.1"></li><li data-i18n="pro.dont.2"></li><li data-i18n="pro.dont.3"></li></ul></div>
+   </div>
+   <div class="join reveal">
+     <p><strong data-i18n="pro.join.t"></strong> <span data-i18n="pro.join.p"></span></p>
+     <a href="#cta" class="btn btn--primary" data-i18n="pro.btn" onclick="smPreselect('pro')"></a>
+   </div>
+ </div>
+</section>
+
+<!-- 12. Notre mission, qui nous sommes -->
+<section class="alt" id="mission">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="ab.eyebrow"></div>
+     <h2 data-i18n="ab.title"></h2>
+   </div>
+   <div class="vision">
+     <div class="card card--teal reveal"><h4 data-i18n="ab.v1.t"></h4><p data-i18n="ab.v1.p"></p></div>
+     <div class="card card--teal reveal"><h4 data-i18n="ab.v2.t"></h4><p data-i18n="ab.v2.p"></p></div>
+     <div class="card card--teal reveal"><h4 data-i18n="ab.v3.t"></h4><p data-i18n="ab.v3.p"></p></div>
+   </div>
+   <div class="mission-q reveal">
+     <div class="eyebrow" data-i18n="ab.m.eyebrow"></div>
+     <blockquote data-i18n="ab.m.q"></blockquote>
+   </div>
+   <div class="words">
+     <div class="word reveal"><b>01</b><h4 data-i18n="ab.w1.t"></h4><p data-i18n="ab.w1.p"></p></div>
+     <div class="word reveal"><b>02</b><h4 data-i18n="ab.w2.t"></h4><p data-i18n="ab.w2.p"></p></div>
+     <div class="word reveal"><b>03</b><h4 data-i18n="ab.w3.t"></h4><p data-i18n="ab.w3.p"></p></div>
+     <div class="word reveal"><b>04</b><h4 data-i18n="ab.w4.t"></h4><p data-i18n="ab.w4.p"></p></div>
+   </div>
+   <div class="who">
+     <div class="card reveal"><h4 data-i18n="ab.who1.t"></h4><p data-i18n="ab.who1.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="ab.who2.t"></h4><p data-i18n="ab.who2.p"></p></div>
+     <div class="card reveal"><h4 data-i18n="ab.who3.t"></h4><p data-i18n="ab.who3.p"></p></div>
+   </div>
+ </div>
+</section>
+
+<!-- 13. Parlons-en -->
+<section id="cta">
  <div class="wrap"><div class="cta">
-   <h2 data-i18n="cta.title"></h2>
-   <p data-i18n="cta.p"></p>
-   <form class="devis" id="devis" onsubmit="smDevis(event)">
-     <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="name"></div>
-     <div><label for="d-tel" data-i18n="f.tel"></label><input id="d-tel" type="tel" name="tel" required placeholder="+216 " pattern="[+0-9 ]{8,}" autocomplete="tel" dir="ltr"></div>
-     <div><label for="d-email" data-i18n="f.email"></label><input id="d-email" type="email" name="email" autocomplete="email" dir="ltr"></div>
-     <div><label for="d-gouv" data-i18n="f.gouv"></label><select id="d-gouv" name="gouv" required class="sel-gouv"></select></div>
-     <div class="full"><label for="d-besoin" data-i18n="f.besoin"></label><select id="d-besoin" name="besoin" required>
-       <option value="soir" data-i18n="b.soir"></option>
-       <option value="clim" data-i18n="b.clim"></option>
-       <option value="prise" data-i18n="b.prise"></option>
-       <option value="pro" data-i18n="b.pro"></option>
-       <option value="commerce" data-i18n="b.commerce"></option>
-       <option value="nsp" data-i18n="b.nsp"></option>
-     </select></div>
-     <div class="full"><label for="d-msg" data-i18n="f.msg"></label><textarea id="d-msg" name="msg"></textarea></div>
-     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-     <div class="full"><button type="submit" class="btn btn--primary" data-i18n="f.send"></button></div>
-     <div class="full form-ok" role="status"></div>
-   </form>
-   <a class="mail" href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
+   <div class="cta-grid">
+     <div class="cta-intro">
+       <div class="eyebrow" data-i18n="cta.eyebrow"></div>
+       <h2 data-i18n="cta.title"></h2>
+       <p data-i18n="cta.p1"></p>
+       <p data-i18n="cta.p2"></p>
+       <a class="mail" href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
+       <p class="who-sells" data-i18n="cta.who"></p>
+     </div>
+     <form class="devis" id="devis" onsubmit="smDevis(event)">
+       <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="name"></div>
+       <div><label for="d-tel" data-i18n="f.tel"></label>
+         <div class="tel"><span class="tel-cc"><span class="flag"></span><span class="dial"></span><span class="chev" aria-hidden="true">▾</span><select name="cc" class="sel-cc" data-i18n-aria="f.cc"></select></span><input id="d-tel" type="tel" name="tel" required inputmode="tel" pattern="[+0-9 ()\-]{6,20}" autocomplete="tel-national"></div></div>
+       <div><label for="d-email" data-i18n="f.email"></label><input id="d-email" type="email" name="email" autocomplete="email" dir="ltr"></div>
+       <div><label for="d-gouv" data-i18n="f.gouv"></label><select id="d-gouv" name="gouv" required class="sel-gouv"></select></div>
+       <div class="full"><label for="d-besoin" data-i18n="f.besoin"></label><select id="d-besoin" name="besoin" required>
+         <option value="soir" data-i18n="b.soir"></option>
+         <option value="clim" data-i18n="b.clim"></option>
+         <option value="prise" data-i18n="b.prise"></option>
+         <option value="pro" data-i18n="b.pro"></option>
+         <option value="commerce" data-i18n="b.commerce"></option>
+         <option value="nsp" data-i18n="b.nsp"></option>
+       </select></div>
+       <div class="full"><label for="d-msg" data-i18n="f.msg"></label><textarea id="d-msg" name="msg"></textarea></div>
+       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+       <div class="full"><button type="submit" class="btn btn--primary" data-i18n="f.send"></button></div>
+       <div class="full form-ok" role="status"></div>
+     </form>
+   </div>
  </div></div>
 </section>
 
@@ -233,10 +403,10 @@
        <p class="ft-tag" data-i18n="ft.tag"></p>
      </div>
      <div><h5 data-i18n="ft.h1"></h5>
-       <a href="#catalogue" data-i18n="nav.gamme"></a><a href="#comment" data-i18n="nav.how"></a><a href="#app" data-i18n="nav.app"></a>
+       <a href="#comprendre" data-i18n="nav.how"></a><a href="#catalogue" data-i18n="nav.gamme"></a><a href="#regles" data-i18n="ru.eyebrow"></a>
      </div>
      <div><h5 data-i18n="ft.h2"></h5>
-       <a href="#installateurs" data-i18n="nav.pro"></a><a href="#markets" data-i18n="markets.eyebrow"></a><a href="#faq" data-i18n="nav.faq"></a>
+       <a href="#mission" data-i18n="nav.about"></a><a href="#installateurs" data-i18n="nav.pro"></a><a href="#faq" data-i18n="nav.faq"></a>
      </div>
      <div><h5 data-i18n="ft.h3"></h5>
        <a href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>

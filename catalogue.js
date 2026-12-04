@@ -61,9 +61,9 @@ const PRODUITS = [
   compo:{fr:['Batterie lithium-fer-phosphate (LFP) 5 kWh','Onduleur hybride 6 kW','Marque, modèle et pays d’usine écrits sur le devis'],
          en:['5 kWh lithium iron phosphate (LFP) battery','6 kW hybrid inverter','Brand, model and factory country written on the quote'],
          ar:['باتري ليثيوم-حديد-فوسفات (LFP) 5 كيلوواط ساعة','أوندولور هيبريد 6 كيلوواط','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي']},
-  example:{fr:'Estimation : frigo + éclairage LED + box + TV + 2 ventilateurs ≈ 300 W → environ 12 h avec une batterie pleine.',
-           en:'Estimate: fridge + LED lighting + router + TV + 2 fans ≈ 300 W → about 12 h on a full battery.',
-           ar:'تقدير: فريجيدار + ضو LED + بوكس + تلفزة + زوز فنتيلاتورات ≈ 300 واط، يعني قريب 12 ساعة بباتري مشحونة.'}},
+  example:{fr:'Estimation : frigo, dix lampes, box, télé et ventilateur ≈ 0,48 kW → environ 8 h 15 avec une batterie pleine, sans soleil.',
+           en:'Estimate: fridge, ten lamps, router, TV and fan ≈ 0.48 kW → about 8 h 15 on a full battery, without sun.',
+           ar:'تقدير: فريجيدار، عشرة لمبات، بوكس، تلفزة وفنتيلاتور ≈ 0,48 kW، يعني قريب 8 سوايع و ربع بباتري مشحونة وبلاش شمس.'}},
 
  {id:'sm16', name:'SolarMei 16', key:{fr:'16 kWh',en:'16 kWh',ar:'16 kWh'}, vente:true,
   sub:{fr:'Batterie · onduleur hybride', en:'Battery · hybrid inverter', ar:'باتري · أوندولور هيبريد'},
@@ -93,9 +93,9 @@ let PANIER = [];
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 function smVisuel(p){
-  const c = p.vente ? '#0E7490' : '#94A3B8';
-  return '<svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="96" cy="20" r="10" fill="#FE8A44"/>' +
-    '<g stroke="#FE8A44" stroke-width="2.4" stroke-linecap="round"><path d="M96 3v3M96 34v3M79 20h3M110 20h3M84 8l2 2M106 30l2 2M108 8l-2 2M86 30l-2 2"/></g>' +
+  const c = p.vente ? '#0E6461' : '#5B6563';
+  return '<svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="96" cy="20" r="10" fill="#D97706"/>' +
+    '<g stroke="#D97706" stroke-width="2.4" stroke-linecap="round"><path d="M96 3v3M96 34v3M79 20h3M110 20h3M84 8l2 2M106 30l2 2M108 8l-2 2M86 30l-2 2"/></g>' +
     '<rect x="14" y="26" width="62" height="40" rx="7" fill="#fff" stroke="' + c + '" stroke-width="3"/>' +
     '<rect x="76" y="38" width="6" height="16" rx="2" fill="' + c + '"/>' +
     '<rect x="20" y="32" width="' + (p.id === 'sm16' ? 50 : p.id === 'sm5' ? 28 : 16) + '" height="28" rx="4" fill="' + c + '" opacity=".85"/></svg>';
@@ -185,7 +185,7 @@ function smCartSubmit(e){
   const f = e.target;
   const sel = PANIER.map(id => PRODUITS.find(x => x.id === id).name).join(', ') || '-';
   smEnvoyer(f, 'Demande de devis (sélection) — ' + f.nom.value, {
-    'Nom': f.nom.value, 'Téléphone': f.tel.value, 'E-mail': f.email.value,
+    'Nom': f.nom.value, 'Téléphone': (typeof smTel === 'function' ? smTel(f) : f.tel.value), 'E-mail': f.email.value,
     'Gouvernorat': f.gouv.value, 'Sélection': sel, 'Message': f.msg.value,
     'Langue du site': CATLANG.toUpperCase()
   });
