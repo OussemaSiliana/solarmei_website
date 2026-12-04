@@ -5,6 +5,16 @@
 
 const CAT_L = {
  fr:{
+  aioT:'Tout-en-un, vraiment simple',
+  aioA:'Batterie + onduleur',
+  aioAs:'livrés ensemble, déjà assortis',
+  aioB:'+ vos panneaux',
+  aioBs:'seuls à raccorder, posés par l’installateur',
+  aioC:'= maison secourue',
+  aioCs:'le kit prend le relais tout seul à la coupure',
+  aioP:'Batterie sur prise : tout-en-un, même sans panneaux. Branchez-la, c’est prêt.',
+  aioTag:'Tout-en-un · batterie + onduleur',
+  aioTagP:'Tout-en-un · sans panneaux, sur prise',
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques reconnues, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'de secours, selon ce qui est branché', clim:'Une clim inverter', price:'Prix estimé, TTC posé, hors panneaux',
@@ -19,6 +29,16 @@ const CAT_L = {
   panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire.'
  },
  en:{
+  aioT:'All-in-one, truly simple',
+  aioA:'Battery + inverter',
+  aioAs:'delivered together, already matched',
+  aioB:'+ your solar panels',
+  aioBs:'the only thing to connect, fitted by the installer',
+  aioC:'= home backed up',
+  aioCs:'the kit takes over on its own when the power cuts',
+  aioP:'Plug-in battery: all-in-one, no panels needed. Plug it in and you are set.',
+  aioTag:'All-in-one · battery + inverter',
+  aioTagP:'All-in-one · no panels, plugs in',
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from recognised brands, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'of backup, depending on what is plugged in', clim:'One inverter A/C', price:'Estimated price, incl. tax, installed, panels excluded',
@@ -33,6 +53,16 @@ const CAT_L = {
   panelsTxt:'ANME-approved, supplied and fitted by the partner installer.'
  },
  ar:{
+  aioT:'الكلّ في واحد، ساهل برشا',
+  aioA:'باتري + أوندولور',
+  aioAs:'يجيو مع بعضهم، متناسقين من قبل',
+  aioB:'+ الألواح متاعك',
+  aioBs:'هوما برك اللي يتربطو، يركّبهم التقني',
+  aioC:'= دارك ما تطفاش',
+  aioCs:'الكيت يخدم وحدو كي يقصّ الضو',
+  aioP:'باتري على البريزة: الكلّ في واحد، حتى بلاش ألواح. ركّبها في البريزة وهاي حاضرة.',
+  aioTag:'الكلّ في واحد · باتري + أوندولور',
+  aioTagP:'الكلّ في واحد · بلاش ألواح، على البريزة',
   eyebrow:'منتوجات Accès', title:'اختار قدّاش من ساعة إسعاف تحبّ.',
   lead:'أوندولور هيبريد وباتري ليثيوم-حديد-فوسفات (LFP) من ماركات معروفة، يركّبهم تقني مرخّص. السوايع محسوبة بباتري مشحونة وبلاش شمس.',
   hoursLbl:'إسعاف، على حساب اللي مبريّز', clim:'مكيّف إنفرتر', price:'سوم تقديري، بالأداءات ومركّب، من غير الألواح',
@@ -47,6 +77,16 @@ const CAT_L = {
   panelsTxt:'مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.'
  },
  zh:{
+  aioT:'一体化，真正简单',
+  aioA:'电池 + 逆变器',
+  aioAs:'一起交付，预先匹配',
+  aioB:'+ 您的光伏板',
+  aioBs:'只需连接光伏板，由安装商安装',
+  aioC:'= 停电家里照常',
+  aioCs:'停电时套装自动接管',
+  aioP:'插座式电池：一体化，无需光伏板。插上即可使用。',
+  aioTag:'一体化 · 电池 + 逆变器',
+  aioTagP:'一体化 · 无需光伏板，即插即用',
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'知名品牌的混合逆变器和磷酸铁锂（LFP）电池，由持证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'一台变频空调', price:'估算价，含税含安装，不含光伏板',
@@ -138,6 +178,14 @@ function smVisuel(p){
   return '<svg viewBox="0 0 120 84" aria-hidden="true"><circle cx="100" cy="16" r="8" fill="#FBBF24"/><ellipse cx="60" cy="76" rx="40" ry="5" fill="#0A4744" opacity=".12"/>' + g + '</svg>';
 }
 
+/* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
+const SM_IC = {
+  kit:'<svg viewBox="0 0 32 32"><rect x="4" y="6" width="11" height="20" rx="2.5" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 15h4M7.5 19h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="17" y="9" width="11" height="17" rx="2.5" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8"/><path d="M23.6 12.5l-2.4 4.2h3l-2.4 4.3" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  pan:'<svg viewBox="0 0 32 32"><path d="M5 22l4-12h18l-4 12z" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.7 10l-2.7 12M18.3 10l-2.7 12M7 16h18" stroke="currentColor" stroke-width="1.4"/><path d="M14 22v4M10 26h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="26" cy="5.5" r="2.4" fill="#FBBF24"/></svg>',
+  home:'<svg viewBox="0 0 32 32"><path d="M5 15L16 6l11 9v11H5z" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="13" y="17" width="6" height="9" rx="1" fill="#FBBF24" stroke="currentColor" stroke-width="1.6"/></svg>',
+  plug:'<svg viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="4" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="5.5" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="16" r="1.1" fill="currentColor"/><circle cx="18" cy="16" r="1.1" fill="currentColor"/></svg>'
+};
+
 function smRenderCatalogue(){
   const t = CAT_L[CATLANG], L = CATLANG;
   const q = id => document.getElementById(id);
@@ -149,6 +197,12 @@ function smRenderCatalogue(){
   const s = q('catStatus'); if(s) s.textContent = t.status;
   const m = q('catMoney'); if(m) m.textContent = t.money;
   const r = q('catRef'); if(r) r.textContent = t.ref;
+  const a = q('catAio'); if(a) a.innerHTML =
+    '<p class="aio-t">' + esc(t.aioT) + '</p><ol class="aio-eq">' +
+    '<li class="aio-i aio-i--kit"><span class="aio-ic" aria-hidden="true">' + SM_IC.kit + '</span><b>' + esc(t.aioA) + '</b><small>' + esc(t.aioAs) + '</small></li>' +
+    '<li class="aio-i"><span class="aio-ic" aria-hidden="true">' + SM_IC.pan + '</span><b>' + esc(t.aioB) + '</b><small>' + esc(t.aioBs) + '</small></li>' +
+    '<li class="aio-i aio-i--ok"><span class="aio-ic" aria-hidden="true">' + SM_IC.home + '</span><b>' + esc(t.aioC) + '</b><small>' + esc(t.aioCs) + '</small></li>' +
+    '</ol><p class="aio-p"><span class="aio-ic aio-ic--s" aria-hidden="true">' + SM_IC.plug + '</span>' + esc(t.aioP) + '</p>';
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
@@ -158,6 +212,7 @@ function smRenderCatalogue(){
       : '<p class="pcard-use">' + esc(p.usage[L]) + '</p>';
     const head = '<div class="pcard-vis">' + smVisuel(p) + '</div>' +
       '<span class="pcard-badge" dir="ltr">' + esc(p.brand) + '</span>' +
+      '<span class="pcard-aio">' + (p.vente ? SM_IC.kit : SM_IC.plug) + esc(p.vente ? t.aioTag : t.aioTagP) + '</span>' +
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span class="num">' + esc(p.hours[L]) + '</span></div>' +
       '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></div>' +
