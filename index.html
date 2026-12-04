@@ -18,6 +18,7 @@
    <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
+     <a href="#calcul" data-i18n="nav.calc"></a>
      <a href="#catalogue" data-i18n="nav.gamme"></a>
      <a href="#achat" data-i18n="nav.achat"></a>
      <a href="#faq" data-i18n="nav.faq"></a>
@@ -138,6 +139,24 @@
      <div class="card card--teal reveal"><h4 data-i18n="why.6.t"></h4><p data-i18n="why.6.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
    </div>
    <p class="sources" data-i18n="why.src"></p>
+ </div>
+</section>
+
+<!-- 4 bis. Calculateur -->
+<section id="calcul">
+ <div class="wrap calc-grid">
+   <div class="head">
+     <div class="eyebrow" data-i18n="calc.eyebrow"></div>
+     <h2 data-i18n="calc.title"></h2>
+     <p class="lead" data-i18n="calc.lead"></p>
+     <div class="calc-apps" id="calcApps"></div>
+     <p class="calc-total"><span data-i18n="calc.total"></span> <b class="num" id="calcW"></b></p>
+   </div>
+   <div class="calc-card">
+     <div class="calc-out" id="calcOut" aria-live="polite"></div>
+     <p class="calc-note" data-i18n="calc.note"></p>
+     <button type="button" class="btn btn--primary" onclick="smCalcToForm()" data-i18n="calc.cta"></button>
+   </div>
  </div>
 </section>
 
@@ -428,6 +447,7 @@
    </div>
    <div class="foot-bottom">
      <span data-i18n="ft.legal"></span>
+     <span class="ft-stats" data-i18n="ft.stats"></span>
      <span><a href="terms.html" data-i18n="ft.mentions"></a> · <a href="privacy.html" data-i18n="ft.privacy"></a></span>
    </div>
    <p class="foot-note" data-i18n="ft.note"></p>
@@ -438,5 +458,7 @@
 
 <script src="script.js"></script>
 <script src="catalogue.js"></script>
+<script src="calc.js"></script>
+<script src="analytics.js"></script>
 </body>
 </html>

@@ -152,6 +152,7 @@ function smRenderCatalogue(){
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
+    const share = '<a class="share-kit" data-kit="' + p.id + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://wa.me/?text=' + encodeURIComponent(T('share.msg') + ' ' + p.name[L] + ' (' + p.brand + ') · ' + p.hours[L] + ' — https://solarmei.com/#catalogue') + '" aria-label="' + esc(T('share') + ' · ' + p.name[L]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="18" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="19" r="2.6" fill="currentColor"/></svg>' + esc(T('share')) + '</a>';
     const body = p.steps
       ? '<p class="pcard-use"><b>' + esc(p.title[L]) + '</b></p><ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p class="pcard-ex">' + esc(p.note[L]) + '</p><p class="pcard-status">' + esc(p.status[L]) + '</p>'
       : '<p class="pcard-use">' + esc(p.usage[L]) + '</p>';
@@ -162,7 +163,7 @@ function smRenderCatalogue(){
       '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></div>' +
       '<p class="pcard-clim">' + esc(t.clim) + ' : <b class="num">' + esc(p.climH[L]) + '</b></p>';
     const foot = '<div class="pcard-foot">' +
-        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + action +
+        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
       '</div>';
     const open = '<article class="pcard' + (p.vente ? '' : ' pcard--trial pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
     return p.steps
@@ -216,4 +217,4 @@ function smCatLang(l){
 }
 document.addEventListener('smlang', e => smCatLang(e.detail));
 document.addEventListener('keydown', e => { if(e.key === 'Escape'){ smCloseProd(); } });
-smCatLang('fr');
+smCatLang(typeof lang !== 'undefined' ? lang : 'fr');
