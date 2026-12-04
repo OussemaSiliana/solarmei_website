@@ -1,6 +1,6 @@
 /* SolarMei — « Le matériel » : fiches appareil par appareil (FR / EN / AR / ZH).
  * Chiffres repris des fiches techniques des fabricants (dossier fournisseurs, décembre 2026).
- * Marstek et Zendure : pas de fiche reçue, chiffres annoncés par le fabricant (signalés).
+ * Marstek : pas de fiche reçue, chiffres annoncés par le fabricant (signalés).
  * Photos : photos fabricant, affichées comme telles ; autorisation écrite à obtenir de chaque fournisseur. */
 const MAT_L = {
  fr:{eyebrow:'Le matériel', title:'Les appareils, fiche par fiche.', lead:'Chiffres tirés des fiches techniques des fabricants. Photos fabricant, à titre d’illustration.',
@@ -58,9 +58,7 @@ const MAT = [
  {g:2, id:'liv-blf', brand:'Livoltek', model:'BLF-SR05', type:'bat', img:['livoltek-blf-sr05'],
   s:[['cap',['5,12 kWh','5.12 kWh']],['pow',['5,8 kW','5.8 kW']],['cyc','6000'],['ext',['35,8 kWh','35.8 kWh']]]},
  {g:2, id:'liv-hc', brand:'Livoltek', model:'HomCellar 16 kWh', type:'bat', img:['livoltek-homcellar-16kwh-e2'],
-  s:[['cap','16 kWh'],['cyc','8000']]},
- {g:2, id:'zendure', brand:'Zendure', model:'SolarFlow 2400 AC', type:'prise', img:[], ns:true,
-  s:[['pow',['2,4 kW','2.4 kW']],['cap',['2,88 kWh','2.88 kWh']],['sw','15 ms'],['ext',['17,28 kWh','17.28 kWh']]]}
+  s:[['cap','16 kWh'],['cyc','8000']]}
 ];
 let MATLANG = 'fr';
 const matEsc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
