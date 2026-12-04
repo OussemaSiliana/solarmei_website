@@ -657,3 +657,5 @@ footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;ba
 .pcard--trial .pcard-vis{background:radial-gradient(120% 90% at 50% 0%,#fff 0%,#EEF1F0 85%)}
 .pcard-vis::before{content:none}
 .pcard--wide .pcard-vis{aspect-ratio:auto;height:220px}
+.schema--tel{display:none;background:transparent;box-shadow:none}
+@media (max-width:700px){.schema--large{display:none}.schema--tel{display:block;overflow:visible}.schema--tel svg,.schema--tel img{min-width:0;max-width:420px;margin:0 auto}}

@@ -110,7 +110,7 @@ const PRODUITS = [
  {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 9 500 DT',en:'≈ 9,500 TND',ar:'≈ 9 500 DT',zh:'约 9 500 第纳尔'},
   name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'منزل \u20665 kWh\u2069', zh:'住宅 5 kWh'},
   hours:{fr:'1 h 30 → 8 h', en:'1 h 30 → 8 h', ar:'1h30 → 8h', zh:'1.5 → 8 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW إلى 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
   usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h.', en:'Fridge, lights, router, TV and fan: about 8 h.', ar:'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时。'},
   compo:{fr:[INV.fr,'Batterie LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
@@ -121,7 +121,7 @@ const PRODUITS = [
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 13 300 DT',en:'≈ 13,300 TND',ar:'≈ 13 300 DT',zh:'约 13 300 第纳尔'},
   name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'منزل \u206610 kWh\u2069', zh:'住宅 10 kWh'},
   hours:{fr:'3 h → 16 h', en:'3 h → 16 h', ar:'3h → 16h', zh:'3 → 16 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW إلى 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
   usage:{fr:'Deux batteries de 5 kWh : toute la soirée, et la clim plusieurs heures.', en:'Two 5 kWh batteries: the whole evening, and the A/C for several hours.', ar:'بطاريتان من 5 kWh: السهرة كلها، والمكيّف لعدة ساعات.', zh:'两块 5 kWh 电池：整个晚上，外加空调运行数小时。'},
   compo:{fr:[INV.fr,'2 batteries LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
@@ -132,7 +132,7 @@ const PRODUITS = [
  {id:'sm16', kwh:16, vente:true, brand:'SAJ', price:{fr:'≈ 17 000 DT',en:'≈ 17,000 TND',ar:'≈ 17 000 DT',zh:'约 17 000 第纳尔'},
   name:{fr:'Villa 16 kWh', en:'Villa 16 kWh', ar:'فيلا \u206616 kWh\u2069', zh:'别墅 16 kWh'},
   hours:{fr:'4 h 45 → 27 h', en:'4 h 45 → 27 h', ar:'4h45 → 27h', zh:'4.75 → 27 小时'},
-  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW إلى 480 W', zh:'负载 2.6 kW 至 480 W'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30', ar:'≈ 9h30', zh:'约 9.5 小时'},
   usage:{fr:'La maison secourue toute la nuit, la clim comprise.', en:'The backed-up home through the night, A/C included.', ar:'المنزل مزوَّد احتياطيًا طوال الليل، بما في ذلك المكيّف.', zh:'备用回路整夜供电，包括空调。'},
   compo:{fr:['Onduleur hybride SAJ H2 6 kW','Batterie SAJ B3 LFP 16 kWh, un seul bloc','Bloc de plus de 15 kWh : posé dans un local adapté'],
@@ -143,7 +143,7 @@ const PRODUITS = [
  {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
   name:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'بطارية على المقبس \u20665 kWh\u2069', zh:'插座式电池 5 kWh'},
   hours:{fr:'1 h 30 → 24 h', en:'1 h 30 → 24 h', ar:'1h30 → 24h', zh:'1.5 → 24 小时'},
-  range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من 2,5 kW إلى 150 W', zh:'负载 2.5 kW 至 150 W'},
+  range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من ⁦2,5 kW⁩ إلى ⁦150 W⁩', zh:'负载 2.5 kW 至 150 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
   title:{fr:'Restez connecté pendant les coupures.', en:'Stay connected through power cuts.', ar:'ابقَ متصلاً أثناء انقطاع الكهرباء.', zh:'停电时保持在线。'},
   steps:{fr:['Branchez-la sur une prise murale avec terre : elle se charge en 2 à 4 h.','Branchez sur elle la box internet, le frigo, la télé ou une clim inverter jusqu’à 12 000 BTU, et laissez-les branchés.','Coupure : elle prend le relais toute seule, en ≈ 15 ms.'],
@@ -206,7 +206,7 @@ function smRenderCatalogue(){
       '<span class="pcard-aio">' + (p.vente ? SM_IC.kit : SM_IC.plug) + esc(p.vente ? t.aioTag : t.aioTagP) + '</span>' +
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span class="num">' + esc(p.hours[L]) + '</span></div>' +
-      '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></div>' +
+      '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></div>' +
       '<p class="pcard-clim">' + esc(t.clim) + ' : <b class="num">' + esc(p.climH[L]) + '</b></p>';
     const foot = '<div class="pcard-foot">' +
         (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
@@ -224,7 +224,7 @@ function smOpenProd(id){
   document.getElementById('pmName').textContent = p.name[L];
   const blk = (h, inner) => '<div class="pm-block"><h4>' + esc(h) + '</h4>' + inner + '</div>';
   document.getElementById('pmBody').innerHTML =
-    '<div class="pm-power"><b><span class="num">' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></em></div>' +
+    '<div class="pm-power"><b><span class="num">' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + ', <span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></em></div>' +
     (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
     (p.steps ? blk(t.how, '<ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p>' + esc(p.note[L]) + '</p>')
              : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
