@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>#smSplash{position:fixed;inset:0;z-index:999;background:#FFFDF8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#F3E6DA;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#FF883F;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
 <header>
@@ -33,6 +34,8 @@
  </div>
 </header>
 
+<div id="smSplash" aria-hidden="true"><img src="images/logo.svg" alt="" width="300" height="139"><span class="sp-bar"><i></i></span></div>
+<script>(function(){var s=document.getElementById('smSplash');try{if(sessionStorage.getItem('smSplash')||matchMedia('(prefers-reduced-motion: reduce)').matches){s.remove();return}sessionStorage.setItem('smSplash','1')}catch(e){}var d=false;function off(){if(d)return;d=true;s.classList.add('out');setTimeout(function(){s.remove()},400)}addEventListener('DOMContentLoaded',function(){setTimeout(off,450)});setTimeout(off,800)})();</script>
 <main id="top">
 
 <!-- 1. Bandeau -->
@@ -42,20 +45,38 @@
      <div class="eyebrow" data-i18n="hero.eyebrow"></div>
      <h1 data-i18n="hero.title"></h1>
      <p class="sub" data-i18n="hero.sub"></p>
-     <p class="lead" data-i18n="hero.lead"></p>
      <div class="hero-cta">
        <a href="#cta" class="btn btn--primary" data-i18n="hero.cta1"></a>
        <a href="#catGrid" class="btn btn--ghost" data-i18n="hero.cta2"></a>
      </div>
-     <p class="hero-aio"><span class="aio-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="11" height="20" rx="2.5" fill="#DFF2FA" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 15h4M7.5 19h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="17" y="9" width="11" height="17" rx="2.5" fill="#FFF3E6" stroke="currentColor" stroke-width="1.8"/><path d="M23.6 12.5l-2.4 4.2h3l-2.4 4.3" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><a href="#catalogue" data-i18n="hero.aio"></a></p>
+     <p class="hero-date" data-i18n="hero.date"></p>
+   </div>
+   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
+ </div>
+</section>
+
+<!-- 1 bis. Besoins et solutions, dès l'arrivée -->
+<section class="choix" id="choix">
+ <div class="wrap">
+   <h2 class="choix-h" data-i18n="qk.need"></h2>
+   <div class="needs">
+     <a class="need" href="#catGrid" onclick="smOpenProd('prise');return false"><b data-i18n="qk.n1"></b><span data-i18n="qk.n1s"></span></a>
+     <a class="need" href="#catGrid" onclick="smOpenProd('sm5');return false"><b data-i18n="qk.n2"></b><span data-i18n="qk.n2s"></span></a>
+     <a class="need" href="#catGrid" onclick="smOpenProd('sm16');return false"><b data-i18n="qk.n3"></b><span data-i18n="qk.n3s"></span></a>
+     <a class="need" href="#change"><b data-i18n="qk.n4"></b><span data-i18n="qk.n4s"></span></a>
+     <a class="need" href="#installateurs"><b data-i18n="qk.n5"></b><span data-i18n="qk.n5s"></span></a>
+     <a class="need" href="#comprendre"><b data-i18n="qk.n6"></b><span data-i18n="qk.n6s"></span></a>
+   </div>
+   <div class="choix-sol-h"><h2 class="choix-h" data-i18n="qk.sol"></h2><a href="#catGrid" data-i18n="qk.more"></a></div>
+   <div class="sols" id="qkSols"></div>
+   <div class="choix-more">
+     <p class="lead" data-i18n="hero.lead"></p>
      <ul class="hero-proof">
        <li><b class="num" data-i18n="hero.p1v"></b><span data-i18n="hero.p1l"></span></li>
        <li><b class="num" data-i18n="hero.p2v"></b><span data-i18n="hero.p2l"></span></li>
        <li><b dir="ltr" data-i18n="hero.p3v"></b><span data-i18n="hero.p3l"></span></li>
      </ul>
-     <p class="hero-date" data-i18n="hero.date"></p>
    </div>
-   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
  </div>
 </section>
 

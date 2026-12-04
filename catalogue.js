@@ -278,9 +278,30 @@ function smRenderKit(){
 }
 function smClearKit(){ KIT = ''; smRenderKit(); }
 
+/* Accueil : les solutions d'un coup d'œil (dessin, marque, puissance de secours, heures). Aucun prix. */
+const QK_KW = {prise:2.5, sm5:2.6, sm10:4, sm16:4};
+const QK_REF = '<svg viewBox="0 0 72 72" width="88" height="88" fill="none" aria-hidden="true"><rect x="10" y="12" width="26" height="40" rx="4" fill="#fff" stroke="#226C69" stroke-width="2.5"/><circle cx="23" cy="24" r="5" stroke="#226C69" stroke-width="2"/><path d="M16 38h14M16 44h14" stroke="#226C69" stroke-width="2" stroke-linecap="round"/><path d="M36 32h6" stroke="#226C69" stroke-width="2.5"/><rect x="42" y="20" width="20" height="40" rx="3" fill="#fff" stroke="#226C69" stroke-width="2.5"/><path d="M42 33h20M42 46h20" stroke="#226C69" stroke-width="2"/><rect x="47" y="25" width="10" height="4" rx="1" fill="#FF883F"/></svg>';
+function smRenderQuick(){
+  const box = document.getElementById('qkSols'); if(!box) return;
+  const L = CATLANG, n = v => (L === 'en' || L === 'zh' ? String(v) : String(v).replace('.', ',')) + '\u00a0kW';
+  const iso = v => L === 'ar' ? '\u2066' + v + '\u2069' : v;
+  const ids = ['prise', 'sm5', 'sm10', 'sm16'];
+  const nb = x => String(x).replace(/(\d) (k?Wh?)/g, '$1\u00a0$2');
+  const card = (vis, brand, tag, name, kw, h, go) =>
+    '<a class="sol" href="#catGrid" onclick="' + go + ';return false"><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
+    '<span class="sol-tags"><span class="sol-brand" dir="ltr">' + esc(brand) + '</span>' + (tag ? '<span class="sol-tag">' + esc(tag) + '</span>' : '') + '</span>' +
+    '<b class="sol-name">' + esc(nb(name)) + '</b><span class="sol-kw">' + esc(nb(kw)) + '</span><span class="sol-h">' + esc(nb(h)) + '</span></span></a>';
+  box.innerHTML = ids.map(id => {
+    const p = PRODUITS.find(x => x.id === id); if(!p) return '';
+    const brand = id === 'prise' ? 'Marstek' : p.brand;
+    return card(smVisuel(p), brand, p.vente ? '' : T('qk.trial'), p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
+      id === 'prise' ? T('qk.priseH') : T('qk.h').replace('{x}', p.hours[L]), "smOpenProd('" + id + "')");
+  }).join('') + card(QK_REF, 'Kostal · BYD', T('qk.order'), T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+}
+
 function smCatLang(l){
   CATLANG = CAT_L[l] ? l : 'fr';
-  smRenderCatalogue(); smRenderKit();
+  smRenderCatalogue(); smRenderKit(); smRenderQuick();
 }
 document.addEventListener('smlang', e => smCatLang(e.detail));
 document.addEventListener('keydown', e => { if(e.key === 'Escape'){ smCloseProd(); } });
