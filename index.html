@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SolarMei · Le solaire qui tient pendant la coupure — Plug into the sun</title>
-<meta name="description" content="Batterie et onduleur hybride posés par un installateur agréé ; SolarMei dépose le dossier STEG du matériel. Comprendre le solaire en dix schémas. Prix du matériel le même pour tous.">
+<title>SolarMei · Le secours solaire — Restez serein pendant les coupures</title>
+<meta name="description" content="Le secours solaire en Tunisie : batterie et onduleur SAJ, Solinteg ou Marstek, de 1 h 30 à 27 h de secours, posés par un installateur agréé. SolarMei dépose le dossier STEG du matériel.">
 <meta name="theme-color" content="#0E6461">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,11 +42,16 @@
      <p class="lead" data-i18n="hero.lead"></p>
      <div class="hero-cta">
        <a href="#cta" class="btn btn--primary" data-i18n="hero.cta1"></a>
-       <a href="#comprendre" class="btn btn--ghost" data-i18n="hero.cta2"></a>
+       <a href="#catalogue" class="btn btn--ghost" data-i18n="hero.cta2"></a>
      </div>
-     <p class="hero-tag" dir="ltr" lang="en">Plug into the sun.</p>
+     <ul class="hero-proof">
+       <li><b class="num" data-i18n="hero.p1v"></b><span data-i18n="hero.p1l"></span></li>
+       <li><b class="num" data-i18n="hero.p2v"></b><span data-i18n="hero.p2l"></span></li>
+       <li><b dir="ltr" data-i18n="hero.p3v"></b><span data-i18n="hero.p3l"></span></li>
+     </ul>
+     <p class="hero-date" data-i18n="hero.date"></p>
    </div>
-   <figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt"></figure>
+   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
  </div>
 </section>
 
@@ -146,6 +151,9 @@
    </div>
    <div class="grid-prod" id="catGrid"></div>
    <div class="cat-notes">
+     <p class="cat-status" id="catStatus"></p>
+     <p id="catMoney"></p>
+     <p id="catRef"></p>
      <p id="catPanneaux"></p>
      <p id="catNote"></p>
    </div>
@@ -385,6 +393,7 @@
          <option value="pro" data-i18n="l.pro"></option>
        </select></div>
        <fieldset class="full opts"><legend data-i18n="f.app"></legend><label class="opt"><input type="checkbox" name="app" value="frigo"><span data-i18n="a.frigo"></span></label><label class="opt"><input type="checkbox" name="app" value="lum"><span data-i18n="a.lum"></span></label><label class="opt"><input type="checkbox" name="app" value="tele"><span data-i18n="a.tele"></span></label><label class="opt"><input type="checkbox" name="app" value="ventil"><span data-i18n="a.ventil"></span></label><label class="opt"><input type="checkbox" name="app" value="clim"><span data-i18n="a.clim"></span></label><label class="opt"><input type="checkbox" name="app" value="pompe"><span data-i18n="a.pompe"></span></label></fieldset>
+       <label class="opt full voisins"><input type="checkbox" name="voisins" value="oui"><span data-i18n="f.voisins"></span></label>
        <fieldset class="full opts"><legend data-i18n="f.pv"></legend><label class="opt"><input type="radio" name="pv" value="oui" required><span data-i18n="pv.oui"></span></label><label class="opt"><input type="radio" name="pv" value="non"><span data-i18n="pv.non"></span></label><label class="opt"><input type="radio" name="pv" value="nsp"><span data-i18n="pv.nsp"></span></label></fieldset>
        <fieldset class="full opts"><legend data-i18n="f.rappel"></legend><label class="opt"><input type="radio" name="rappel" value="fr"><span data-i18n="r.fr"></span></label><label class="opt"><input type="radio" name="rappel" value="darija"><span data-i18n="r.darija"></span></label><label class="opt"><input type="radio" name="rappel" value="en"><span data-i18n="r.en"></span></label></fieldset>
        <label class="full consent"><input type="checkbox" name="consent" required><span data-i18n="f.consent"></span></label>

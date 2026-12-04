@@ -1,157 +1,191 @@
-/* SolarMei — La gamme (SolarMei 5, SolarMei 16, SolarMei Prise) · FR / EN / AR-tunisien
- * Pas de nom de marque tant que le fournisseur n'est pas signé ; prix : sur devis (aucun prix affiché).
- * Chaque kit mène à une demande de rappel, sans paiement en ligne. */
+/* SolarMei — La gamme Accès (Maison 5 / 10 kWh, Villa 16 kWh, Batterie sur prise) · FR / EN / AR-tunisien / ZH
+ * Marques retenues affichées avec leur statut (contrat fournisseur en cours, dossier STEG).
+ * Heures de secours : capacité × 0,81 ÷ puissance, arrondi vers le bas (batterie pleine, sans soleil).
+ * Prix : estimations TTC posé, hors panneaux ; prix ferme sur devis. Aucun paiement en ligne. */
 
 const CAT_L = {
  fr:{
-  eyebrow:'La gamme', title:'La gamme SolarMei',
-  lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marque reconnue ; marque, modèle et pays d’usine écrits sur le devis.',
+  eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
+  lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques reconnues, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
+  hoursLbl:'de secours, selon ce qui est branché', clim:'Une clim inverter', price:'Prix estimé, TTC posé, hors panneaux',
+  details:'Détails', notify:'Être prévenu', callKit:'Être rappelé avec ce kit',
+  compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
+  status:'Marques retenues · contrat fournisseur en cours · vous recevez la marque acceptée par la STEG, écrite sur votre devis. Dossiers STEG : onduleur Solinteg déposé en octobre 2026, SAJ en préparation.',
+  money:'Prix : estimation de décembre 2026 ; prix ferme sur devis, le même pour tous. Acompte remboursé si la STEG refuse le matériel. Paiement en plusieurs fois : banque, microfinance ou finance islamique ; nous vous orientons.',
+  ref:'Gamme Référence, sur commande : onduleurs Fronius ou Kostal, batteries Pylontech ou Alpha ESS. Prix et délai sur devis.',
   panneaux:'Panneaux : homologués ANME, fournis et posés par l’installateur partenaire.',
-  note:'Autonomie réelle selon vos appareils : on la calcule avec vous.',
-  price:'Prix', surDevis:'Publié avant les premières poses', details:'Détails', notify:'Être prévenu',
-  compo:'Composition', usage:'Usage', example:'Exemple', autonomy:'Autonomie', warranty:'Garantie', panels:'Panneaux',
-  autonomyTxt:'Autonomie réelle selon vos appareils : on la calcule avec vous.',
-  warrantyTxt:'Garantie du fabricant pour la Tunisie, en années et en cycles, écrite sur le devis ; aucun modèle vendu sans elle.',
-  panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire.',
-  priceTxt:'Prix du matériel publié avant les premières poses, le même pour tous ; pose chiffrée par l’installateur.',
-  callKit:'Être rappelé avec ce kit'
+  heat:'Par forte chaleur, avec la clim, comptez environ 20 % de moins.',
+  warrantyTxt:'5 ans minimum, onduleur et batterie ; jusqu’à 10 ans sur la batterie selon le modèle. Durée exacte, en années et en cycles, écrite sur votre devis.',
+  panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire.'
  },
  en:{
-  eyebrow:'The range', title:'The SolarMei range',
-  lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from a recognised brand; brand, model and factory country written on the quote.',
+  eyebrow:'The Accès range', title:'Choose your hours of backup.',
+  lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from recognised brands, fitted by an approved installer. Hours estimated on a full battery, without sun.',
+  hoursLbl:'of backup, depending on what is plugged in', clim:'One inverter A/C', price:'Estimated price, incl. tax, installed, panels excluded',
+  details:'Details', notify:'Notify me', callKit:'Get a call about this kit',
+  compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
+  status:'Selected brands · supplier contract in progress · you receive the STEG-accepted brand, written on your quote. STEG applications: Solinteg inverter filed in October 2026, SAJ in preparation.',
+  money:'Prices: December 2026 estimate; firm price on the quote, the same for everyone. Deposit refunded if STEG rejects the equipment. Payment in instalments: bank, microfinance or Islamic finance; we point you in the right direction.',
+  ref:'Référence range, to order: Fronius or Kostal inverters, Pylontech or Alpha ESS batteries. Price and lead time on the quote.',
   panneaux:'Panels: ANME-approved, supplied and fitted by the partner installer.',
-  note:'Actual backup time depends on your appliances: we work it out with you.',
-  price:'Price', surDevis:'Published before the first installations', details:'Details', notify:'Notify me',
-  compo:'What’s included', usage:'Use', example:'Example', autonomy:'Backup time', warranty:'Warranty', panels:'Panels',
-  autonomyTxt:'Actual backup time depends on your appliances: we work it out with you.',
-  warrantyTxt:'Manufacturer’s warranty for Tunisia, in years and in cycles, written on the quote; no model sold without it.',
-  panelsTxt:'ANME-approved, supplied and fitted by the partner installer.',
-  priceTxt:'Equipment price published before the first installations, the same for everyone; installation priced by the installer.',
-  callKit:'Get a call about this kit'
+  heat:'In strong heat, with the A/C on, allow about 20% less.',
+  warrantyTxt:'At least 5 years, inverter and battery; up to 10 years on the battery depending on the model. Exact term, in years and in cycles, written on your quote.',
+  panelsTxt:'ANME-approved, supplied and fitted by the partner installer.'
  },
  ar:{
-  eyebrow:'المنتوجات', title:'منتوجات SolarMei',
-  lead:'أوندولور هيبريد وباتري ليثيوم-حديد-فوسفات (LFP) من ماركة معروفة؛ الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي.',
+  eyebrow:'منتوجات Accès', title:'اختار قدّاش من ساعة إسعاف تحبّ.',
+  lead:'أوندولور هيبريد وباتري ليثيوم-حديد-فوسفات (LFP) من ماركات معروفة، يركّبهم تقني مرخّص. السوايع محسوبة بباتري مشحونة وبلاش شمس.',
+  hoursLbl:'إسعاف، على حساب اللي مبريّز', clim:'مكيّف إنفرتر', price:'سوم تقديري، بالأداءات ومركّب، من غير الألواح',
+  details:'التفاصيل', notify:'علّمني كي تخرج', callKit:'كلّموني على هالكيت',
+  compo:'شنوّة فيها', usage:'شنوّة تشغّل', autonomy:'سوايع الإسعاف', warranty:'الضمان', panels:'الألواح', how:'كيفاش تخدم',
+  status:'ماركات مختارة · العقد مع المزوّد في الطريق · تاخو الماركة اللي قبلتها الستاغ، مكتوبة في الدوفي متاعك. ملفات الستاغ: أوندولور Solinteg تحطّ في أكتوبر 2026، وSAJ قاعد يتحضّر.',
+  money:'الأسوام: تقدير ديسمبر 2026؛ السوم النهائي في الدوفي، نفسو للناس الكل. العربون يرجعلك كان الستاغ ترفض المعدّات. تنجم تخلّص على مراحل: بنك، تمويل صغير ولا تمويل إسلامي؛ نوجّهوك.',
+  ref:'منتوجات Référence، بالكوموند: أوندولور Fronius ولا Kostal، باتري Pylontech ولا Alpha ESS. السوم والمدّة في الدوفي.',
   panneaux:'الألواح: مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.',
-  note:'قدّاش تشدّ الباتري يتبع الأجهزة متاعك: نحسبوها معاك.',
-  price:'السوم', surDevis:'يتنشر قبل أوّل تركيبات', details:'التفاصيل', notify:'علّمني كي تخرج',
-  compo:'شنوّة فيها', usage:'الاستعمال', example:'مثال', autonomy:'قدّاش تشدّ', warranty:'الضمان', panels:'الألواح',
-  autonomyTxt:'قدّاش تشدّ الباتري يتبع الأجهزة متاعك: نحسبوها معاك.',
-  warrantyTxt:'ضمان الصانع لتونس، بالسنين وبالدورات، مكتوب في الدوفي؛ حتى موديل ما يتباع من غيرو.',
-  panelsTxt:'مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.',
-  priceTxt:'سوم المعدّات يتنشر قبل أوّل تركيبات، نفس السوم للناس الكل؛ والتركيب يحسبو التقني.',
-  callKit:'كلّموني على هالكيت'
+  heat:'في السخانة الكبيرة، بالمكيّف، احسب قريب 20 % أقل.',
+  warrantyTxt:'5 سنين على الأقل، الأوندولور والباتري؛ حتى لـ 10 سنين على الباتري على حساب الموديل. المدّة بالضبط، بالسنين وبالدورات، مكتوبة في الدوفي متاعك.',
+  panelsTxt:'مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.'
  },
  zh:{
-  eyebrow:'产品', title:'SolarMei 产品系列',
-  lead:'知名品牌的混合逆变器和磷酸铁锂（LFP）电池；品牌、型号和生产国写在报价单上。',
+  eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
+  lead:'知名品牌的混合逆变器和磷酸铁锂（LFP）电池，由持证安装商安装。时长按电池充满、无日照估算。',
+  hoursLbl:'备用时长，视所接电器而定', clim:'一台变频空调', price:'估算价，含税含安装，不含光伏板',
+  details:'详情', notify:'上市时通知我', callKit:'就此套装请回电给我',
+  compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'使用方法',
+  status:'选定品牌 · 供应商合同洽谈中 · 您将获得经 STEG 认可的品牌，写在报价单上。STEG 申请：Solinteg 逆变器已于 2026 年 10 月提交，SAJ 准备中。',
+  money:'价格：2026 年 12 月估算；最终价格以报价单为准，人人相同。若 STEG 拒绝该设备，定金全额退还。可分期付款：银行贷款、小额信贷或伊斯兰金融；我们为您指引。',
+  ref:'Référence 系列，按订单供货：Fronius 或 Kostal 逆变器，Pylontech 或 Alpha ESS 电池。价格和交期见报价单。',
   panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
-  note:'实际供电时长取决于您的电器：我们和您一起计算。',
-  price:'价格', surDevis:'首批安装前公布', details:'详情', notify:'上市时通知我',
-  compo:'包含内容', usage:'用途', example:'示例', autonomy:'供电时长', warranty:'质保', panels:'光伏板',
-  autonomyTxt:'实际供电时长取决于您的电器：我们和您一起计算。',
-  warrantyTxt:'制造商针对突尼斯的质保，以年数和循环次数计，写在报价单上；没有质保的型号一律不卖。',
-  panelsTxt:'经 ANME 认证，由合作安装商供货并安装。',
-  priceTxt:'设备价格将在首批安装前公布，人人相同；安装费由安装商报价。',
-  callKit:'就此套装请回电给我'
+  heat:'高温天气下开空调，时长约减少 20%。',
+  warrantyTxt:'逆变器和电池至少 5 年；电池视型号最长 10 年。具体年限和循环次数写在您的报价单上。',
+  panelsTxt:'经 ANME 认证，由合作安装商供货并安装。'
  }
 };
 
+const INV = {
+ fr:'Onduleur hybride SAJ H2 6 kW ou Solinteg M2HS 5 kW', en:'SAJ H2 6 kW or Solinteg M2HS 5 kW hybrid inverter',
+ ar:'أوندولور هيبريد SAJ H2 6 kW ولا Solinteg M2HS 5 kW', zh:'SAJ H2 6 kW 或 Solinteg M2HS 5 kW 混合逆变器'};
+
 const PRODUITS = [
- {id:'sm5', name:'SolarMei 5', key:{fr:'5 kWh',en:'5 kWh',ar:'5 kWh',zh:'5 kWh'}, vente:true,
-  sub:{fr:'Batterie · onduleur hybride 6 kW', en:'Battery · 6 kW hybrid inverter', ar:'باتري · أوندولور هيبريد 6 كيلوواط', zh:'电池 · 6 kW 混合逆变器'},
-  badge:{fr:'Coupures du soir', en:'Evening outages', ar:'القصّان متاع الليل', zh:'应对晚间停电'},
-  usage:{fr:'L’essentiel pendant la coupure du soir.', en:'The essentials during the evening outage.', ar:'الضروري وقت القصّة متاع الليل.', zh:'晚间停电时保障基本用电。'},
-  compo:{fr:['Batterie lithium-fer-phosphate (LFP) 5 kWh','Onduleur hybride 6 kW','Marque, modèle et pays d’usine écrits sur le devis'],
-         en:['5 kWh lithium iron phosphate (LFP) battery','6 kW hybrid inverter','Brand, model and factory country written on the quote'],
-         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 5 كيلوواط ساعة','أوندولور هيبريد 6 كيلوواط','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي'],
-         zh:['5 kWh 磷酸铁锂（LFP）电池','6 kW 混合逆变器','品牌、型号和生产国写在报价单上']},
-  example:{fr:'Estimation : frigo, dix lampes, box, télé et ventilateur ≈ 0,48 kW → environ 8 h 15 avec une batterie pleine, sans soleil.',
-           en:'Estimate: fridge, ten lamps, router, TV and fan ≈ 0.48 kW → about 8 h 15 on a full battery, without sun.',
-           ar:'تقدير: فريجيدار، عشرة لمبات، بوكس، تلفزة وفنتيلاتور ≈ 0,48 kW، يعني قريب 8 سوايع و ربع بباتري مشحونة وبلاش شمس.',
-           zh:'估算：冰箱、十盏灯、路由器、电视和风扇 ≈ 0.48 kW → 电池充满、无日照时约 8 小时 15 分。'}},
+ {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 9 500 DT',en:'≈ 9,500 TND',ar:'≈ 9 500 DT',zh:'约 9 500 第纳尔'},
+  name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'دار \u20665 kWh\u2069', zh:'住宅 5 kWh'},
+  hours:{fr:'1 h 30 → 8 h', en:'1 h 30 → 8 h', ar:'1h30 → 8h', zh:'1.5 → 8 小时'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
+  usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h.', en:'Fridge, lights, router, TV and fan: about 8 h.', ar:'الفريجيدار، الضو، البوكس، التلفزة والفنتيلاتور: قريب 8 سوايع.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时。'},
+  compo:{fr:[INV.fr,'Batterie LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
+         en:[INV.en,'5 kWh LFP battery from the same brand','STEG-accepted brand written on your quote'],
+         ar:[INV.ar,'باتري LFP 5 kWh من نفس الماركة','الماركة اللي قبلتها الستاغ مكتوبة في الدوفي متاعك'],
+         zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
- {id:'sm16', name:'SolarMei 16', key:{fr:'16 kWh',en:'16 kWh',ar:'16 kWh',zh:'16 kWh'}, vente:true,
-  sub:{fr:'Batterie · onduleur hybride', en:'Battery · hybrid inverter', ar:'باتري · أوندولور هيبريد', zh:'电池 · 混合逆变器'},
-  badge:{fr:'L’essentiel + la clim', en:'Essentials + A/C', ar:'الضروري + المكيف', zh:'基本用电 + 空调'},
-  usage:{fr:'L’essentiel, plus une climatisation inverter plusieurs heures le soir (selon le modèle et la température).',
-         en:'The essentials, plus an inverter air conditioner for several hours in the evening (depending on the model and the temperature).',
-         ar:'الضروري، وزيد عليه مكيف إنفرتر برشة سوايع في الليل (على حساب الموديل والسخانة).',
-         zh:'基本用电，外加一台变频空调在晚间运行数小时（视型号和气温而定）。'},
-  compo:{fr:['Batterie lithium-fer-phosphate (LFP) 16 kWh','Onduleur hybride, puissance écrite sur le devis','Marque, modèle et pays d’usine écrits sur le devis'],
-         en:['16 kWh lithium iron phosphate (LFP) battery','Hybrid inverter, power rating written on the quote','Brand, model and factory country written on the quote'],
-         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 16 كيلوواط ساعة','أوندولور هيبريد، القوّة متاعو مكتوبة في الدوفي','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي'],
-         zh:['16 kWh 磷酸铁锂（LFP）电池','混合逆变器，功率写在报价单上','品牌、型号和生产国写在报价单上']}},
+ {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg', price:{fr:'≈ 13 300 DT',en:'≈ 13,300 TND',ar:'≈ 13 300 DT',zh:'约 13 300 第纳尔'},
+  name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'دار \u206610 kWh\u2069', zh:'住宅 10 kWh'},
+  hours:{fr:'3 h → 16 h', en:'3 h → 16 h', ar:'3h → 16h', zh:'3 → 16 小时'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
+  usage:{fr:'Deux batteries de 5 kWh : toute la soirée, et la clim plusieurs heures.', en:'Two 5 kWh batteries: the whole evening, and the A/C for several hours.', ar:'زوز باتريات 5 kWh: السهرية الكل، والمكيّف برشة سوايع.', zh:'两块 5 kWh 电池：整个晚上，外加空调运行数小时。'},
+  compo:{fr:[INV.fr,'2 batteries LFP 5 kWh de la même marque','Marque acceptée par la STEG écrite sur votre devis'],
+         en:[INV.en,'2 × 5 kWh LFP batteries from the same brand','STEG-accepted brand written on your quote'],
+         ar:[INV.ar,'زوز باتريات LFP 5 kWh من نفس الماركة','الماركة اللي قبلتها الستاغ مكتوبة في الدوفي متاعك'],
+         zh:[INV.zh,'2 块同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
- {id:'prise', name:'SolarMei Prise', key:{fr:'Bientôt',en:'Coming soon',ar:'قريب',zh:'即将推出'}, vente:false,
-  sub:{fr:'Batterie compacte', en:'Compact battery', ar:'باتري صغيرة', zh:'紧凑型电池'},
-  badge:{fr:'En essai', en:'In trial', ar:'في التجربة', zh:'试用中'},
-  status:{fr:'En essai, pas encore en vente. Fiche technique publiée après les essais.', en:'In trial, not on sale yet. Data sheet published after the trials.', ar:'في التجربة، مازالت ما تتباعش. الفيش التقنية تتنشر بعد التجارب.', zh:'试用中，尚未上市。规格书将在试用结束后公布。'},
-  usage:{fr:'Une batterie compacte pour garder le frigo et la box allumés pendant la coupure.',
-         en:'A compact battery to keep the fridge and the router on during the outage.',
-         ar:'باتري صغيرة تخلّي الفريجيدار والبوكس يخدمو وقت القصّة.',
-         zh:'一款紧凑型电池，停电时保持冰箱和路由器运行。'},
-  compo:{fr:['Puissance et capacité publiées après les essais'],
-         en:['Power and capacity published after the trials'],
-         ar:['القوّة والسعة يتنشرو بعد التجارب'],
-         zh:['功率和容量将在试用结束后公布']}}
+ {id:'sm16', kwh:16, vente:true, brand:'SAJ', price:{fr:'≈ 17 000 DT',en:'≈ 17,000 TND',ar:'≈ 17 000 DT',zh:'约 17 000 第纳尔'},
+  name:{fr:'Villa 16 kWh', en:'Villa 16 kWh', ar:'فيلا \u206616 kWh\u2069', zh:'别墅 16 kWh'},
+  hours:{fr:'4 h 45 → 27 h', en:'4 h 45 → 27 h', ar:'4h45 → 27h', zh:'4.75 → 27 小时'},
+  range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من 2,6 kW لـ 480 W', zh:'负载 2.6 kW 至 480 W'},
+  climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30', ar:'≈ 9h30', zh:'约 9.5 小时'},
+  usage:{fr:'La maison secourue toute la nuit, la clim comprise.', en:'The backed-up home through the night, A/C included.', ar:'الدار المحمية الليل الكل، والمكيّف معاها.', zh:'备用回路整夜供电，包括空调。'},
+  compo:{fr:['Onduleur hybride SAJ H2 6 kW','Batterie SAJ B3 LFP 16 kWh, un seul bloc','Bloc de plus de 15 kWh : posé dans un local adapté'],
+         en:['SAJ H2 6 kW hybrid inverter','SAJ B3 16 kWh LFP battery, single block','Block above 15 kWh: installed in a suitable room'],
+         ar:['أوندولور هيبريد SAJ H2 6 kW','باتري SAJ B3 LFP 16 kWh، بلوك واحد','بلوك فوق 15 kWh: يتركّب في بلاصة مناسبة'],
+         zh:['SAJ H2 6 kW 混合逆变器','SAJ B3 16 kWh 磷酸铁锂电池，单体','超过 15 kWh 的电池需安装在合适的房间']}},
+
+ {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
+  name:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'باتري على البريزة \u20665 kWh\u2069', zh:'插座式电池 5 kWh'},
+  hours:{fr:'1 h 30 → 24 h', en:'1 h 30 → 24 h', ar:'1h30 → 24h', zh:'1.5 → 24 小时'},
+  range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من 2,5 kW لـ 150 W', zh:'负载 2.5 kW 至 150 W'},
+  climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
+  title:{fr:'Restez connecté pendant les coupures.', en:'Stay connected through power cuts.', ar:'ابقى مكونكتي وقت القصّان.', zh:'停电时保持在线。'},
+  steps:{fr:['Branchez-la sur une prise murale avec terre : elle se charge en 2 à 4 h.','Branchez sur elle la box internet, le frigo, la télé ou une clim inverter jusqu’à 12 000 BTU, et laissez-les branchés.','Coupure : elle prend le relais toute seule, en ≈ 15 ms.'],
+         en:['Plug it into an earthed wall socket: it charges in 2 to 4 h.','Plug the internet router, fridge, TV or an inverter A/C up to 12,000 BTU into it, and leave them plugged in.','Power cut: it takes over on its own, in ≈ 15 ms.'],
+         ar:['بريّزها في بريزة حيط فيها تيرّ: تتشحن في 2 لـ 4 سوايع.','بريّز فيها البوكس، الفريجيدار، التلفزة ولا مكيّف إنفرتر حتى لـ 12 000 BTU، وخلّيهم مبريّزين.','كي يقصّ الضو: تخدم وحدها، في ≈ 15 ms.'],
+         zh:['插入带接地的墙壁插座：2 至 4 小时充满。','把路由器、冰箱、电视或 12 000 BTU 以内的变频空调插在它上面，并保持插着。','停电时：约 15 毫秒内自动接管供电。']},
+  note:{fr:'Branchement direct au mur, sans rallonge.', en:'Plug straight into the wall, without an extension lead.', ar:'بريّزها طول في الحيط، من غير رالونج.', zh:'直接插墙，不用延长线。'},
+  status:{fr:'En test chez SolarMei · vente après nos essais et le cadre STEG.', en:'Being tested by SolarMei · on sale after our tests and the STEG framework.', ar:'في التجربة عند SolarMei · تتباع بعد التجارب متاعنا وإطار الستاغ.', zh:'SolarMei 测试中 · 测试完成且 STEG 框架明确后上市。'},
+  compo:{fr:['Batterie LFP 5,12 kWh et onduleur intégré 2,5 kW','Prise secours : vos appareils se branchent dessus','Usage en secours uniquement'],
+         en:['5.12 kWh LFP battery with built-in 2.5 kW inverter','Backup socket: your appliances plug into it','Backup use only'],
+         ar:['باتري LFP 5,12 kWh وأوندولور مدمج 2,5 kW','بريزة إسعاف: الأجهزة متاعك تتبريّز فيها','للإسعاف برك'],
+         zh:['5.12 kWh 磷酸铁锂电池，内置 2.5 kW 逆变器','备用插座：电器直接插在上面','仅作备用电源']}}
 ];
 
 let CATLANG = 'fr';
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
+/* Batterie en perspective : un bloc par 5 kWh (16 kWh : un grand bloc), jauge ciel. */
 function smVisuel(p){
-  const c = p.vente ? '#0E6461' : '#5B6563';
-  return '<svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="96" cy="20" r="10" fill="#D97706"/>' +
-    '<g stroke="#D97706" stroke-width="2.4" stroke-linecap="round"><path d="M96 3v3M96 34v3M79 20h3M110 20h3M84 8l2 2M106 30l2 2M108 8l-2 2M86 30l-2 2"/></g>' +
-    '<rect x="14" y="26" width="62" height="40" rx="7" fill="#fff" stroke="' + c + '" stroke-width="3"/>' +
-    '<rect x="76" y="38" width="6" height="16" rx="2" fill="' + c + '"/>' +
-    '<rect x="20" y="32" width="' + (p.id === 'sm16' ? 50 : p.id === 'sm5' ? 28 : 16) + '" height="28" rx="4" fill="' + c + '" opacity=".85"/></svg>';
+  const on = p.vente, body = on ? '#0E6461' : '#5B6563', top = on ? '#1F9FC5' : '#8A9593', side = on ? '#0A4744' : '#46504E';
+  const blocs = p.id === 'sm10' ? 2 : 1, tall = p.id === 'sm16' ? 1.35 : 1;
+  let g = '';
+  for(let i = 0; i < blocs; i++){
+    const x = 38 + i * 30 - (blocs - 1) * 15, h = 40 * tall, y = 70 - h;
+    g += '<g><path d="M' + x + ' ' + y + 'l22 -8 l22 8 l-22 8z" fill="' + top + '"/>' +
+      '<path d="M' + x + ' ' + y + 'l22 8 v' + h + ' l-22 -8z" fill="' + body + '"/>' +
+      '<path d="M' + (x + 22) + ' ' + (y + 8) + 'l22 -8 v' + h + ' l-22 8z" fill="' + side + '"/>' +
+      '<path d="M' + (x + 6) + ' ' + (y + 12) + 'l10 3.6 v' + (h - 18) + ' l-10 -3.6z" fill="#8BD3E8" opacity=".9"/></g>';
+  }
+  if(p.id === 'prise') g += '<g transform="translate(84 46)"><rect width="22" height="22" rx="5" fill="#fff" stroke="' + body + '" stroke-width="2"/><circle cx="8" cy="11" r="2" fill="' + body + '"/><circle cx="14" cy="11" r="2" fill="' + body + '"/></g>';
+  return '<svg viewBox="0 0 120 84" aria-hidden="true"><circle cx="100" cy="16" r="8" fill="#FBBF24"/><ellipse cx="60" cy="76" rx="40" ry="5" fill="#0A4744" opacity=".12"/>' + g + '</svg>';
 }
 
 function smRenderCatalogue(){
-  const t = CAT_L[CATLANG];
+  const t = CAT_L[CATLANG], L = CATLANG;
   const q = id => document.getElementById(id);
   q('catEyebrow').textContent = t.eyebrow;
   q('catTitle').textContent = t.title;
   q('catLead').textContent = t.lead;
   q('catPanneaux').textContent = t.panneaux;
-  q('catNote').textContent = t.note;
+  q('catNote').textContent = t.heat;
+  const s = q('catStatus'); if(s) s.textContent = t.status;
+  const m = q('catMoney'); if(m) m.textContent = t.money;
+  const r = q('catRef'); if(r) r.textContent = t.ref;
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
-    return '<article class="pcard' + (p.vente ? '' : ' pcard--trial') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">' +
-      '<div class="pcard-vis">' + smVisuel(p) + '</div>' +
-      '<span class="pcard-badge">' + esc(p.badge[CATLANG]) + '</span>' +
-      '<h3 class="pcard-name">' + esc(p.name) + '</h3>' +
-      '<div class="pcard-pow"><span class="num">' + esc(p.key[CATLANG]) + '</span></div>' +
-      '<div class="pcard-sub">' + esc(p.sub[CATLANG]) + '</div>' +
-      '<p class="pcard-use">' + esc(p.usage[CATLANG]) + '</p>' +
-      (p.example ? '<p class="pcard-ex">' + esc(p.example[CATLANG]) + '</p>' : '') +
-      (p.status ? '<p class="pcard-status">' + esc(p.status[CATLANG]) + '</p>' : '') +
-      '<div class="pcard-foot">' +
-        (p.vente ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b>' + esc(t.surDevis) + '</b></div>' : '<span></span>') + action +
-      '</div>' +
-    '</article>';
+    const body = p.steps
+      ? '<p class="pcard-use"><b>' + esc(p.title[L]) + '</b></p><ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p class="pcard-ex">' + esc(p.note[L]) + '</p><p class="pcard-status">' + esc(p.status[L]) + '</p>'
+      : '<p class="pcard-use">' + esc(p.usage[L]) + '</p>';
+    const head = '<div class="pcard-vis">' + smVisuel(p) + '</div>' +
+      '<span class="pcard-badge" dir="ltr">' + esc(p.brand) + '</span>' +
+      '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
+      '<div class="pcard-pow"><span class="num">' + esc(p.hours[L]) + '</span></div>' +
+      '<div class="pcard-sub">' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></div>' +
+      '<p class="pcard-clim">' + esc(t.clim) + ' : <b class="num">' + esc(p.climH[L]) + '</b></p>';
+    const foot = '<div class="pcard-foot">' +
+        (p.price ? '<div class="pcard-price"><small>' + esc(t.price) + '</small><b class="num">' + esc(p.price[L]) + '</b></div>' : '<span></span>') + action +
+      '</div>';
+    const open = '<article class="pcard' + (p.vente ? '' : ' pcard--trial pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
+    return p.steps
+      ? open + '<div class="pw-a">' + head + '</div><div class="pw-b">' + body + foot + '</div></article>'
+      : open + head + body + foot + '</article>';
   }).join('');
 }
 
 function smOpenProd(id){
-  const p = PRODUITS.find(x => x.id === id), t = CAT_L[CATLANG];
-  document.getElementById('pmBadge').textContent = p.badge[CATLANG];
-  document.getElementById('pmName').textContent = p.name;
+  const p = PRODUITS.find(x => x.id === id), t = CAT_L[CATLANG], L = CATLANG;
+  document.getElementById('pmBadge').textContent = p.brand;
+  document.getElementById('pmName').textContent = p.name[L];
   const blk = (h, inner) => '<div class="pm-block"><h4>' + esc(h) + '</h4>' + inner + '</div>';
   document.getElementById('pmBody').innerHTML =
-    '<div class="pm-power"><b><span class="num">' + esc(p.key[CATLANG]) + '</span></b><em>' + esc(p.sub[CATLANG]) + '</em></div>' +
-    (p.status ? '<p class="pcard-status">' + esc(p.status[CATLANG]) + '</p>' : '') +
-    blk(t.usage, '<p>' + esc(p.usage[CATLANG]) + '</p>') +
-    blk(t.compo, '<ul>' + p.compo[CATLANG].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
-    (p.example ? blk(t.example, '<p>' + esc(p.example[CATLANG]) + '</p>') : '') +
-    blk(t.autonomy, '<p>' + esc(t.autonomyTxt) + '</p>') +
+    '<div class="pm-power"><b><span class="num">' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + ', <span class="num">' + esc(p.range[L]) + '</span></em></div>' +
+    (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
+    (p.steps ? blk(t.how, '<ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p>' + esc(p.note[L]) + '</p>')
+             : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
+    blk(t.autonomy, '<p>' + esc(t.clim) + ' : <b class="num">' + esc(p.climH[L]) + '</b>. ' + esc(t.heat) + '</p>') +
+    blk(t.compo, '<ul>' + p.compo[L].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
     blk(t.warranty, '<p>' + esc(t.warrantyTxt) + '</p>') +
-    blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') +
-    (p.vente ? blk(t.price, '<p class="pm-price">' + esc(t.priceTxt) + '</p>') : '');
+    (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
+    (p.price ? blk(t.price, '<p class="pm-price"><b class="num">' + esc(p.price[L]) + '</b> · ' + esc(t.money) + '</p>') : '');
   const add = document.getElementById('pmAdd');
   add.textContent = p.vente ? t.callKit : t.notify;
   add.onclick = () => smPickKit(p.id);
@@ -170,9 +204,9 @@ function smRenderKit(){
   const box = document.getElementById('kitPick'), inp = document.getElementById('d-kit');
   if(!box) return;
   const p = PRODUITS.find(x => x.id === KIT);
-  inp.value = p ? p.name : '';
+  inp.value = p ? p.name.fr + ' (' + p.brand + ')' : '';
   box.hidden = !p;
-  if(p) box.querySelector('b').textContent = p.name;
+  if(p) box.querySelector('b').textContent = p.name[CATLANG];
 }
 function smClearKit(){ KIT = ''; smRenderKit(); }
 
