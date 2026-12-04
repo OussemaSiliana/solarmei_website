@@ -41,41 +41,60 @@ const CAT_L = {
   panelsTxt:'مصادق عليها من ANME، يجيبها ويركّبها التقني الشريك.',
   priceTxt:'سوم المعدّات يتنشر قبل أوّل تركيبات، نفس السوم للناس الكل؛ والتركيب يحسبو التقني.',
   callKit:'كلّموني على هالكيت'
+ },
+ zh:{
+  eyebrow:'产品', title:'SolarMei 产品系列',
+  lead:'知名品牌的混合逆变器和磷酸铁锂（LFP）电池；品牌、型号和生产国写在报价单上。',
+  panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
+  note:'实际供电时长取决于您的电器：我们和您一起计算。',
+  price:'价格', surDevis:'首批安装前公布', details:'详情', notify:'上市时通知我',
+  compo:'包含内容', usage:'用途', example:'示例', autonomy:'供电时长', warranty:'质保', panels:'光伏板',
+  autonomyTxt:'实际供电时长取决于您的电器：我们和您一起计算。',
+  warrantyTxt:'制造商针对突尼斯的质保，以年数和循环次数计，写在报价单上；没有质保的型号一律不卖。',
+  panelsTxt:'经 ANME 认证，由合作安装商供货并安装。',
+  priceTxt:'设备价格将在首批安装前公布，人人相同；安装费由安装商报价。',
+  callKit:'就此套装请回电给我'
  }
 };
 
 const PRODUITS = [
- {id:'sm5', name:'SolarMei 5', key:{fr:'5 kWh',en:'5 kWh',ar:'5 kWh'}, vente:true,
-  sub:{fr:'Batterie · onduleur hybride 6 kW', en:'Battery · 6 kW hybrid inverter', ar:'باتري · أوندولور هيبريد 6 كيلوواط'},
-  badge:{fr:'Coupures du soir', en:'Evening outages', ar:'القصّان متاع الليل'},
-  usage:{fr:'L’essentiel pendant la coupure du soir.', en:'The essentials during the evening outage.', ar:'الضروري وقت القصّة متاع الليل.'},
+ {id:'sm5', name:'SolarMei 5', key:{fr:'5 kWh',en:'5 kWh',ar:'5 kWh',zh:'5 kWh'}, vente:true,
+  sub:{fr:'Batterie · onduleur hybride 6 kW', en:'Battery · 6 kW hybrid inverter', ar:'باتري · أوندولور هيبريد 6 كيلوواط', zh:'电池 · 6 kW 混合逆变器'},
+  badge:{fr:'Coupures du soir', en:'Evening outages', ar:'القصّان متاع الليل', zh:'应对晚间停电'},
+  usage:{fr:'L’essentiel pendant la coupure du soir.', en:'The essentials during the evening outage.', ar:'الضروري وقت القصّة متاع الليل.', zh:'晚间停电时保障基本用电。'},
   compo:{fr:['Batterie lithium-fer-phosphate (LFP) 5 kWh','Onduleur hybride 6 kW','Marque, modèle et pays d’usine écrits sur le devis'],
          en:['5 kWh lithium iron phosphate (LFP) battery','6 kW hybrid inverter','Brand, model and factory country written on the quote'],
-         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 5 كيلوواط ساعة','أوندولور هيبريد 6 كيلوواط','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي']},
+         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 5 كيلوواط ساعة','أوندولور هيبريد 6 كيلوواط','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي'],
+         zh:['5 kWh 磷酸铁锂（LFP）电池','6 kW 混合逆变器','品牌、型号和生产国写在报价单上']},
   example:{fr:'Estimation : frigo, dix lampes, box, télé et ventilateur ≈ 0,48 kW → environ 8 h 15 avec une batterie pleine, sans soleil.',
            en:'Estimate: fridge, ten lamps, router, TV and fan ≈ 0.48 kW → about 8 h 15 on a full battery, without sun.',
-           ar:'تقدير: فريجيدار، عشرة لمبات، بوكس، تلفزة وفنتيلاتور ≈ 0,48 kW، يعني قريب 8 سوايع و ربع بباتري مشحونة وبلاش شمس.'}},
+           ar:'تقدير: فريجيدار، عشرة لمبات، بوكس، تلفزة وفنتيلاتور ≈ 0,48 kW، يعني قريب 8 سوايع و ربع بباتري مشحونة وبلاش شمس.',
+           zh:'估算：冰箱、十盏灯、路由器、电视和风扇 ≈ 0.48 kW → 电池充满、无日照时约 8 小时 15 分。'}},
 
- {id:'sm16', name:'SolarMei 16', key:{fr:'16 kWh',en:'16 kWh',ar:'16 kWh'}, vente:true,
-  sub:{fr:'Batterie · onduleur hybride', en:'Battery · hybrid inverter', ar:'باتري · أوندولور هيبريد'},
-  badge:{fr:'L’essentiel + la clim', en:'Essentials + A/C', ar:'الضروري + المكيف'},
+ {id:'sm16', name:'SolarMei 16', key:{fr:'16 kWh',en:'16 kWh',ar:'16 kWh',zh:'16 kWh'}, vente:true,
+  sub:{fr:'Batterie · onduleur hybride', en:'Battery · hybrid inverter', ar:'باتري · أوندولور هيبريد', zh:'电池 · 混合逆变器'},
+  badge:{fr:'L’essentiel + la clim', en:'Essentials + A/C', ar:'الضروري + المكيف', zh:'基本用电 + 空调'},
   usage:{fr:'L’essentiel, plus une climatisation inverter plusieurs heures le soir (selon le modèle et la température).',
          en:'The essentials, plus an inverter air conditioner for several hours in the evening (depending on the model and the temperature).',
-         ar:'الضروري، وزيد عليه مكيف إنفرتر برشة سوايع في الليل (على حساب الموديل والسخانة).'},
+         ar:'الضروري، وزيد عليه مكيف إنفرتر برشة سوايع في الليل (على حساب الموديل والسخانة).',
+         zh:'基本用电，外加一台变频空调在晚间运行数小时（视型号和气温而定）。'},
   compo:{fr:['Batterie lithium-fer-phosphate (LFP) 16 kWh','Onduleur hybride, puissance écrite sur le devis','Marque, modèle et pays d’usine écrits sur le devis'],
          en:['16 kWh lithium iron phosphate (LFP) battery','Hybrid inverter, power rating written on the quote','Brand, model and factory country written on the quote'],
-         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 16 كيلوواط ساعة','أوندولور هيبريد، القوّة متاعو مكتوبة في الدوفي','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي']}},
+         ar:['باتري ليثيوم-حديد-فوسفات (LFP) 16 كيلوواط ساعة','أوندولور هيبريد، القوّة متاعو مكتوبة في الدوفي','الماركة، الموديل وبلاد المصنع مكتوبين في الدوفي'],
+         zh:['16 kWh 磷酸铁锂（LFP）电池','混合逆变器，功率写在报价单上','品牌、型号和生产国写在报价单上']}},
 
- {id:'prise', name:'SolarMei Prise', key:{fr:'Bientôt',en:'Coming soon',ar:'قريب'}, vente:false,
-  sub:{fr:'Batterie compacte', en:'Compact battery', ar:'باتري صغيرة'},
-  badge:{fr:'En essai', en:'In trial', ar:'في التجربة'},
-  status:{fr:'En essai, pas encore en vente. Fiche technique publiée après les essais.', en:'In trial, not on sale yet. Data sheet published after the trials.', ar:'في التجربة، مازالت ما تتباعش. الفيش التقنية تتنشر بعد التجارب.'},
+ {id:'prise', name:'SolarMei Prise', key:{fr:'Bientôt',en:'Coming soon',ar:'قريب',zh:'即将推出'}, vente:false,
+  sub:{fr:'Batterie compacte', en:'Compact battery', ar:'باتري صغيرة', zh:'紧凑型电池'},
+  badge:{fr:'En essai', en:'In trial', ar:'في التجربة', zh:'试用中'},
+  status:{fr:'En essai, pas encore en vente. Fiche technique publiée après les essais.', en:'In trial, not on sale yet. Data sheet published after the trials.', ar:'في التجربة، مازالت ما تتباعش. الفيش التقنية تتنشر بعد التجارب.', zh:'试用中，尚未上市。规格书将在试用结束后公布。'},
   usage:{fr:'Une batterie compacte pour garder le frigo et la box allumés pendant la coupure.',
          en:'A compact battery to keep the fridge and the router on during the outage.',
-         ar:'باتري صغيرة تخلّي الفريجيدار والبوكس يخدمو وقت القصّة.'},
+         ar:'باتري صغيرة تخلّي الفريجيدار والبوكس يخدمو وقت القصّة.',
+         zh:'一款紧凑型电池，停电时保持冰箱和路由器运行。'},
   compo:{fr:['Puissance et capacité publiées après les essais'],
          en:['Power and capacity published after the trials'],
-         ar:['القوّة والسعة يتنشرو بعد التجارب']}}
+         ar:['القوّة والسعة يتنشرو بعد التجارب'],
+         zh:['功率和容量将在试用结束后公布']}}
 ];
 
 let CATLANG = 'fr';
