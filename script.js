@@ -1108,3 +1108,10 @@ document.querySelectorAll('#devis input[name="rappel"]').forEach(r => r.addEvent
 applyLang(smLangChoisie() || 'fr');
 smLoadSchemas();
 smDetectCc();
+
+/* Le bouton WhatsApp flottant se retire quand le bloc de contact est à l'écran (il y a déjà son lien). */
+(function(){
+  const f = document.querySelector('.wa-float'), c = document.getElementById('cta');
+  if(!f || !c || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es => es.forEach(e => f.classList.toggle('is-hidden', e.isIntersecting)), {threshold: 0.05}).observe(c);
+})();

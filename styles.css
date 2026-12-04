@@ -386,3 +386,103 @@ html[lang="zh-CN"] .eyebrow{letter-spacing:.08em}
 .pcard--wide .pw-b .pcard-use{margin-top:.2rem;font-size:1.08rem}
 .pcard--wide .pcard-foot{margin-top:.4rem}
 @media (max-width:760px){.pcard--wide{grid-template-columns:1fr}}
+
+/* ===== Direction globale « une seule nuit » (designer, 05/12) ===== */
+/* ===== DA « nuit de Sidi Bou Saïd » (design3, 04/12/2026) =====
+ * À coller à la fin de styles.css. Aucun HTML modifié.
+ * Une seule nuit pour tout le site : celle du dessin du haut de page
+ * (#0B3A52 → #102A2C → encre). Blocs sombres = cette nuit ; le jour reste crème.
+ * Deux motifs seulement : étoile à 8 branches (khatam) et rangée de clous de porte.
+ */
+:root{
+ --night:#0B3A52;          /* ciel de nuit du dessin du haut (lapis profond) */
+ --night-2:#102A2C;        /* milieu du dégradé du même dessin */
+ --dusk:#0C4A63;           /* crépuscule : variante plus claire pour mission / installateurs */
+ --chaux:#FFFDF8;          /* = crème du site, joue le rôle de la chaux */
+ --line-n:rgba(139,211,232,.22);  /* liseré ciel sur la nuit */
+ --glow-x:100%;            /* côté de la « fenêtre allumée » (inversé en arabe) */
+ --khatam:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 .5l3.37 3.37h4.76v4.76L23.5 12l-3.37 3.37v4.76h-4.76L12 23.5l-3.37-3.37H3.87v-4.76L.5 12l3.37-3.37V3.87h4.76z'/%3E%3C/svg%3E");
+ --girih:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath fill='none' stroke='%238BD3E8' stroke-opacity='.06' stroke-width='1' d='M28 12l4.69 4.69h6.62v6.62L44 28l-4.69 4.69v6.62h-6.62L28 44l-4.69-4.69h-6.62v-6.62L12 28l4.69-4.69v-6.62h6.62zM28 0v12M28 56V44M0 28h12M56 28H44M0 0l16.69 16.69M56 0L39.31 16.69M0 56l16.69-16.69M56 56L39.31 39.31'/%3E%3C/svg%3E");
+ --grad-night:radial-gradient(520px 260px at var(--glow-x) 0%,rgba(251,191,36,.06),transparent 70%),linear-gradient(180deg,var(--night) 0%,var(--night-2) 62%,var(--ink) 100%);
+ --grad-dusk:radial-gradient(520px 260px at var(--glow-x) 0%,rgba(139,211,232,.10),transparent 70%),linear-gradient(170deg,var(--dusk) 0%,var(--night) 100%);
+}
+[dir="rtl"]{--glow-x:0%}
+
+/* 1. Blocs sombres : une seule famille, la nuit du dessin du haut */
+.cta,.pledges{background:var(--grad-night)}
+.mission-q,.join{background:var(--grad-dusk)}
+.cta,.mission-q,.join,.pledges{
+ position:relative;isolation:isolate;color:var(--chaux);
+ box-shadow:inset 0 1px 0 rgba(139,211,232,.30),var(--shadow-lg);
+ /* cadre intérieur fin, comme l'encadrement d'une porte */
+ outline:1px solid var(--line-n);outline-offset:-10px;
+}
+.join,.pledges{box-shadow:inset 0 1px 0 rgba(139,211,232,.30),var(--shadow)}
+/* girih : trame d'étoiles à 8 branches, opacité 6 %, qui s'éteint loin de la « fenêtre » */
+.cta::before,.mission-q::before,.join::before,.pledges::before{
+ content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+ background:var(--girih) 0 0/56px 56px repeat;
+ -webkit-mask-image:radial-gradient(130% 110% at var(--glow-x) 0%,#000 0%,transparent 72%);
+ mask-image:radial-gradient(130% 110% at var(--glow-x) 0%,#000 0%,transparent 72%);
+}
+.cta h2,.pledges h3{color:var(--chaux)}
+.cta-intro p{color:#D9E4E6}
+.cta-intro .who-sells{color:#B4C6CB}
+.join p{color:#DCEAEE}
+.join strong{color:var(--chaux)}
+.mission-q blockquote{color:var(--chaux);letter-spacing:-.01em}
+
+/* 2. Motif A : étoile à 8 branches (khatam), uniquement devant le sur-titre des deux grands blocs sombres */
+.cta .eyebrow::before,.mission-q .eyebrow::before{
+ content:'';display:inline-block;width:.85em;height:.85em;margin-inline-end:.6em;vertical-align:-.1em;
+ background:var(--sun);-webkit-mask:var(--khatam) center/contain no-repeat;mask:var(--khatam) center/contain no-repeat;
+}
+
+/* 3. Motif B : rangée de clous de porte (Sidi Bou Saïd) — pied de page et note légale du formulaire */
+footer{position:relative;border-top:1px solid var(--line)}
+footer::before{
+ content:'';position:absolute;inset-block-start:-4px;inset-inline:0;margin-inline:auto;width:142px;height:7px;
+ background:radial-gradient(circle at 3.5px 3.5px,var(--sky-d) 2.6px,transparent 3.2px) center/16px 7px repeat-x;
+ background-color:var(--cream2);
+}
+.cta .who-sells::before{
+ content:'';display:block;width:78px;height:6px;margin-block-end:1rem;
+ background:radial-gradient(circle at 3px 3px,var(--sky-200) 2.2px,transparent 2.8px) 0 0/16px 6px repeat-x;opacity:.55;
+}
+
+/* 4. Formulaire : champs en verre ciel, plus en verre gris */
+.devis input,.devis select,.devis textarea,.devis .tel-cc,.devis .opt{background:rgba(223,242,250,.06);border-color:var(--line-n);color:var(--chaux)}
+.devis input::placeholder,.devis textarea::placeholder{color:#A9BEC4}
+.devis .opt:has(input:checked){background:rgba(223,242,250,.14);border-color:var(--sun)}
+.devis .consent{color:#CFDDE1}
+.kitpick{background:rgba(223,242,250,.08);border-color:var(--line-n)}
+.cta :focus-visible,.mission-q :focus-visible,.join :focus-visible{outline-color:var(--sun)}
+
+/* 5. WhatsApp : la forme reste, le vert fluo part. Carte de visite : pastille chaux + nom + numéro */
+.wa-btn{
+ display:inline-grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:.85rem;row-gap:.05rem;align-items:center;
+ background:rgba(223,242,250,.06);color:var(--chaux);border:1px solid rgba(139,211,232,.42);
+ border-radius:16px;padding:.7rem 1.25rem .7rem .7rem;margin:.6rem 0 .9rem;text-decoration:none;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+.wa-btn svg{grid-row:1/3;width:44px;height:44px;padding:10px;border-radius:50%;background:var(--sky-l);color:var(--night);flex:none}
+.wa-btn span:not(.wa-num){font-size:.875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sky-200);line-height:1.3}
+.wa-btn .wa-num{font-size:1.15rem;font-weight:700;color:var(--chaux);font-variant-numeric:tabular-nums;letter-spacing:.01em;line-height:1.3}
+.wa-btn:hover{background:rgba(223,242,250,.12);border-color:var(--sky-200)}
+.wa-btn:hover svg{background:var(--chaux)}
+[dir="rtl"] .wa-btn{padding:.7rem .7rem .7rem 1.25rem}
+[dir="rtl"] .wa-btn span:not(.wa-num){letter-spacing:0}
+
+.wa-float{
+ background:linear-gradient(180deg,var(--dusk) 0%,var(--night) 100%);color:var(--sky-l);
+ box-shadow:inset 0 0 0 1px rgba(139,211,232,.45),0 0 0 3px rgba(255,253,248,.92),0 10px 24px -6px rgba(11,58,82,.55);
+}
+.wa-float svg{width:27px;height:27px}
+.wa-float:hover{background:var(--sky-d);color:var(--chaux)}
+.foot a.wa{color:var(--teal-d);font-weight:600}
+
+@media (prefers-reduced-motion:no-preference){.wa-btn,.wa-btn svg,.wa-float{transition:background-color .2s,border-color .2s,color .2s}}
+@media (max-width:700px){.wa-btn{width:100%}.wa-float{inset-inline-end:14px;bottom:14px}footer{padding-bottom:5.5rem}}
+.wa-float{transition:opacity .25s,transform .25s}
+.wa-float.is-hidden{opacity:0;transform:scale(.85);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
