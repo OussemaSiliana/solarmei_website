@@ -46,9 +46,9 @@
  <rect width="40" height="64" rx="8" fill="#1F9FC5" stroke="#DFF2FA" stroke-width="2.5"/>
  <g class="h00-lit" fill="#DFF2FA"><rect x="8" y="12" width="24" height="9" rx="2"/><rect x="8" y="26" width="24" height="9" rx="2"/><rect x="8" y="40" width="24" height="9" rx="2"/></g>
 </g>
-<g transform="translate(24 70)">
- <rect width="232" height="58" rx="16" fill="#FFFFFF"/>
- <text x="116" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="ثلاجة · إنارة · مودم" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
- <text x="116" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">L’essentiel reste allumé</text>
+<g transform="translate(284 24)">
+ <rect width="196" height="58" rx="16" fill="#FFFFFF"/>
+ <text x="98" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="ثلاجة · إنارة · مودم" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
+ <text x="98" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">L’essentiel reste allumé</text>
 </g>
 </svg>
