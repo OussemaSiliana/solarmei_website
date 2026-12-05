@@ -1383,9 +1383,24 @@ async function smLoadSchemas(){
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(smSchemasLang);
 }
 
+/* Les unités gardent leur casse dans les titres en capitales (kW, et non KW). */
+function smUnitCase(root){
+  var re = /\b(kWh|kWc|kWp|kW|MWh|MW|GWh|GW|kVA)\b/g;
+  (root || document).querySelectorAll('h1,h2,h3,h4,.eyebrow,.tag,.pcard-badge,.pf-k,.mat-type,.wp-g').forEach(function(el){
+    if(getComputedStyle(el).textTransform !== 'uppercase' || !/kW|MW|GW|kVA/.test(el.textContent)) return;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [], x; while((x = w.nextNode())) if(!x.parentNode.classList.contains('sm-unit')) nodes.push(x);
+    nodes.forEach(function(n){
+      if(!re.test(n.nodeValue)) return; re.lastIndex = 0;
+      var f = document.createDocumentFragment(), t = n.nodeValue, last = 0, m;
+      while((m = re.exec(t))){ f.appendChild(document.createTextNode(t.slice(last, m.index))); var s = document.createElement('span'); s.className = 'sm-unit'; s.textContent = m[1]; f.appendChild(s); last = m.index + m[1].length; }
+      f.appendChild(document.createTextNode(t.slice(last))); n.parentNode.replaceChild(f, n);
+    });
+  });
+}
 function applyLang(l){
   lang = I18N[l] ? l : 'fr';
   document.querySelectorAll('[data-i18n]').forEach(el => { const v = T(el.getAttribute('data-i18n')); if(v !== undefined) el.textContent = v; });
+  smUnitCase();
   document.querySelectorAll('[data-i18n-alt]').forEach(el => { const v = T(el.getAttribute('data-i18n-alt')); if(v !== undefined) el.alt = v; });
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T(el.getAttribute('data-i18n-aria')); if(v !== undefined) el.setAttribute('aria-label', v); });
   const bdl = document.getElementById('bdLink'); if(bdl) bdl.href = 'bd.html?lang=' + lang;

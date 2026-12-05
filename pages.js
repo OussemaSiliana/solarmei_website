@@ -49,8 +49,24 @@
     });
   }
 
+/* Les unités gardent leur casse dans les titres en capitales (kW, et non KW). */
+  function smUnitCase(root){
+  var re = /\b(kWh|kWc|kWp|kW|MWh|MW|GWh|GW|kVA)\b/g;
+  (root || document).querySelectorAll('h1,h2,h3,h4,.eyebrow,.tag,.pcard-badge,.pf-k,.mat-type,.wp-g').forEach(function(el){
+    if(getComputedStyle(el).textTransform !== 'uppercase' || !/kW|MW|GW|kVA/.test(el.textContent)) return;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [], x; while((x = w.nextNode())) if(!x.parentNode.classList.contains('sm-unit')) nodes.push(x);
+    nodes.forEach(function(n){
+      if(!re.test(n.nodeValue)) return; re.lastIndex = 0;
+      var f = document.createDocumentFragment(), t = n.nodeValue, last = 0, m;
+      while((m = re.exec(t))){ f.appendChild(document.createTextNode(t.slice(last, m.index))); var s = document.createElement('span'); s.className = 'sm-unit'; s.textContent = m[1]; f.appendChild(s); last = m.index + m[1].length; }
+      f.appendChild(document.createTextNode(t.slice(last))); n.parentNode.replaceChild(f, n);
+    });
+  });
+}
   /* Un nombre et son unité ne se séparent pas en fin de ligne. */
-  function nb(v){ return String(v).replace(/(\d) (kWh|kWc|kWp|kW|GWh|MWh|MW|GW|W|%|h|DT)(?![A-Za-z])/g, '$1\u00a0$2'); }
+  function nb(v){ v = String(v).replace(/(\d) (kWh|kWc|kWp|kW|GWh|MWh|MW|GW|W|%|h|DT)(?![A-Za-z])/g, '$1\u00a0$2').replace(/(\d)[ \u202f](\d{3})(?!\d)/g, '$1\u00a0$2');
+    if(lang === 'fr') v = v.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+    return v; }
   window.smPage = function(cfg){
     var T = cfg.T;
     function render(){
@@ -69,6 +85,7 @@
       if(nav){ if(t.langs) nav.setAttribute('aria-label', t.langs);
         nav.querySelectorAll('a').forEach(function(a){ a.setAttribute('aria-current', a.dataset.lang === lang ? 'true' : 'false'); }); }
       if(cfg.onRender) cfg.onRender(t, lang);
+      smUnitCase();
       allSvgs().forEach(schemaLang);
     }
     var nav = document.getElementById('lang');

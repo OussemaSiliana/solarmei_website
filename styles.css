@@ -1032,3 +1032,4 @@ footer{border-top:var(--bd);background:#fff}
 /* Informations en cours de vérification auprès de leur source. */
 .tag--tbc{background:#fff;color:var(--copper-d,#7A2A0C);border:2px dashed currentColor}
 .nw-tbc{margin:.2rem 0 1rem}
+.sm-unit{text-transform:none}
