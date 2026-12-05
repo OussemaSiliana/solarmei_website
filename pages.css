@@ -13,7 +13,7 @@ img,svg{max-width:100%}
 header{border-bottom:var(--bd);background:#fff}
 .wrap{max-width:1104px;margin:0 auto;padding-inline:1rem}
 .wrap--text{max-width:780px}
-.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1rem;padding:.8rem 0}
+.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1rem;padding-block:.8rem}
 .nav img{height:40px;width:auto;display:block}
 .nav-r{display:flex;align-items:center;gap:.5rem 1rem;flex-wrap:wrap;justify-content:flex-end}
 .back{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:800;color:var(--ink);text-decoration:none;white-space:nowrap}
@@ -122,3 +122,16 @@ footer a{text-decoration:none;display:inline-flex;align-items:center;min-height:
 .tag--tbc{background:#fff;color:var(--copper);border:2px dashed currentColor}
 .tbc-note{border-inline-start:4px solid var(--copper);padding:.5rem .9rem;margin:0 0 1.6rem;color:var(--ink);max-width:60ch}
 .sm-unit{text-transform:none}
+/* Téléphone : les tableaux passent en fiches empilées, chaque valeur sous le titre de sa colonne. Rien à faire glisser. */
+@media (max-width:600px){
+  .tbl{overflow:visible}
+  .tbl table,.tbl tbody,.tbl tr{display:block}
+  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .tbl tr{border-bottom:1px solid #111;padding:.55rem 0}
+  .tbl tr:last-child{border-bottom:0}
+  .tbl th,.tbl td{display:block;border:0;padding:.2rem .9rem}
+  .tbl tbody th{font-size:1.02rem}
+  .tbl td[data-label]::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--copper)}
+  [lang="ar"] .tbl td[data-label]::before{letter-spacing:0}
+  .tbl .num{white-space:normal}
+}

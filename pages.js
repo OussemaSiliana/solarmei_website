@@ -84,6 +84,9 @@
       var nav = document.getElementById('lang');
       if(nav){ if(t.langs) nav.setAttribute('aria-label', t.langs);
         nav.querySelectorAll('a').forEach(function(a){ a.setAttribute('aria-current', a.dataset.lang === lang ? 'true' : 'false'); }); }
+      /* Tableaux : chaque cellule garde le titre de sa colonne, affiché sur téléphone quand le tableau passe en fiches. */
+      document.querySelectorAll('.tbl table').forEach(function(tb){ var h = [].map.call(tb.querySelectorAll('thead th'), function(x){ return x.textContent; });
+        tb.querySelectorAll('tbody tr').forEach(function(tr){ [].forEach.call(tr.children, function(c, i){ if(h[i] && c.tagName === 'TD') c.setAttribute('data-label', h[i]); }); }); });
       if(cfg.onRender) cfg.onRender(t, lang);
       smUnitCase();
       allSvgs().forEach(schemaLang);

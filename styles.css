@@ -514,7 +514,7 @@ footer::before{
 .calc-row.is-over .calc-h{color:var(--muted);font-weight:600;font-size:.85rem;white-space:normal}
 .calc-note,.calc-none{font-size:.88rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.calc-bar i{transition:none}}
-@media (max-width:900px){.calc-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.calc-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.calc-row{grid-template-columns:1fr auto}.calc-bar{grid-column:1/-1;grid-row:2}}
 /* ===== Partage d'un kit ===== */
 .pcard-acts{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
@@ -1049,3 +1049,16 @@ html[lang="zh-CN"] .pcard-pow,html[lang="zh-CN"] .pcard-pow .num{white-space:nor
 /* Pied de page aligné ; bouton WhatsApp masqué hors d'atteinte du clavier. */
 .foot-bottom{align-items:center}
 .wa-float.is-hidden{visibility:hidden}
+/* Calculateur : la carte et ses lignes rétrécissent avec l'écran. */
+.calc-card,.calc-out{grid-template-columns:minmax(0,1fr)}
+/* Téléphone : « Ce que je reçois » en fiches, le libellé au-dessus de sa valeur. */
+@media (max-width:480px){.tbl--2,.tbl--2 thead,.tbl--2 tbody,.tbl--2 tr,.tbl--2 th,.tbl--2 td{display:block;width:auto!important}.tbl--2 td:first-child{padding-bottom:.1rem;border-bottom:0}.tbl--2 td+td{padding-top:0}}
+/* Téléphone : onglets de public sans capitales pour tenir en entier ; fiche produit, durée sur deux lignes si besoin. */
+@media (max-width:560px){.aud button{text-transform:none;letter-spacing:0;line-height:1.15;white-space:normal}}
+@media (max-width:480px){.pm-power b{white-space:normal;font-size:1.9rem}.pm-power b .num{white-space:normal}}
+.tbl--2 td+td{border-top:0}
+/* Arabe : interligne des grands titres. */
+:lang(ar) h1,:lang(ar) h2,:lang(ar) .h1-big{line-height:1.35}
+/* Menu téléphone : cibles tactiles de 44 px. */
+.nav-links.open>a{display:flex;align-items:center;min-height:44px;width:100%}
+.nav-links.open .lang button{min-height:44px}
