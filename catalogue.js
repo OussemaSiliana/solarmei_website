@@ -335,7 +335,9 @@ function smRenderQuick(){
     html = kit('sm10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + ref +
       card(QK_STUDY, 'SolarMei', '', T('qk.stN'), T('qk.stK'), T('qk.stH'), '', '#cta');
   } else if(SM_AUD === 'inst'){
-    html = [1,2,3].map((i, k) => card(smVisuel(P(['sm5','sm10','sm16'][k])), 'SolarMei', '', T('qk.i' + i + 'N'), T('qk.i' + i + 'K'), T('qk.iGo') + ' →', '', '#installateurs')).join('');
+    /* Installateurs : les mêmes produits, puis une seule carte partenaire. Aucune promesse de service. */
+    html = ['sm5', 'sm10', 'sm16'].map(id => kit(id)).join('') + ref +
+      card(QK_STUDY, 'SolarMei', '', T('qk.iGoN'), T('qk.iGoK'), T('qk.stH'), '', '#installateurs');
   } else {
     html = ['prise', 'sm5', 'sm10', 'sm16'].map(id => kit(id)).join('') + ref;
   }
