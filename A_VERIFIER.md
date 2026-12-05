@@ -232,10 +232,10 @@ Les neuf informations portent toutes l'étiquette « À confirmer ». Une note e
 | V15 | SAJ H2-6K-LS2-S (onduleur hybride) | 6 kW | `materiel.js`, `catalogue.js` |
 | V16 | SAJ B3-5.0 (batterie) | 5,12 kWh ; utilisable 4,6 kWh ; 5 kW ; ≥ 6000 cycles ; IP65 | `materiel.js` |
 | V17 | SAJ B3-16.0 (batterie) | 16 kWh ; utilisable 15,2 kWh ; 10 kW ; ≥ 8000 cycles | `materiel.js` |
-| V18 | Solinteg M2HS-5K-30 (onduleur) | 5 kW ; pointe 8,4 kVA pendant 10 s ; bascule < 10 ms ; IP65 ; −30 à 60 °C | `materiel.js` |
+| V18 | Solinteg M2HS-5K-30 (onduleur) | 5 kW ; pointe 8,4 kVA pendant 10 s ; bascule < 10 ms (retiré du site : promesse « 0,01 s » interdite) ; IP65 ; −30 à 60 °C | `materiel.js` |
 | V19 | Solinteg EBA-B5K1 (batterie) | 5,12 kWh ; utilisable 4,60 kWh ; 6000 cycles | `materiel.js` |
 | V20 | Solinteg E2BA-B10K3 (batterie) | 10,36 kWh ; utilisable 9,32 kWh ; extensible à 20,72 kWh | `materiel.js` |
-| V21 | Marstek Venus E 3.0 (batterie sur prise) | 5,12 kWh ; 2,5 kW ; bascule ≈ 15 ms ; extensible à 15,36 kWh ; prise murale 16 A avec terre ; recharge en 2 à 6 h ; clim inverter jusqu'à 12 000 BTU | `materiel.js`, `catalogue.js` (étapes) |
+| V21 | Marstek Venus E 3.0 (batterie sur prise) | 5,12 kWh ; 2,5 kW ; bascule ≈ 15 ms (retiré du site) ; extensible à 15,36 kWh ; prise murale 16 A avec terre ; recharge en 2 à 6 h ; clim inverter jusqu'à 12 000 BTU | `materiel.js`, `catalogue.js` (étapes) |
 | V22 | KOSTAL PLENTICORE MP G3 (gamme Référence) | 3 à 7 kW ; IP65 ; −20 à 60 °C ; batteries BYD HVS / HVM | `materiel.js` |
 | V23 | APsystems LSH-6 + APB-U-16L | 6 kVA ; 16 kWh ; < 4 ms ; 8000 cycles ; IP65 | `materiel.js` |
 | V24 | APsystems EZHI | 1,2 kVA ; pointe 1,8 kVA ; 5 ms ; IP67 | `materiel.js` |
@@ -254,7 +254,7 @@ Points de cohérence à trancher :
   
   Il faut un seul chiffre par kit, tiré des fiches : les onduleurs font 5 ou 6 kW, la batterie SAJ B3-5.0 annonce 5 kW et la B3-16.0 10 kW.
   
-  Si le plafond du 10 kWh et du 16 kWh est bien 4 kW, les durées à pleine charge du catalogue changent : 3 h devient environ 2 h, et 4 h 45 devient environ 3 h. Ce point n'est pas encore corrigé sur le site.
+  **Aligné le 5 décembre** : le catalogue calcule désormais Maison 10 kWh et Villa 16 kWh à 4 kW, comme l'aide au choix (« de 4 kW à 480 W » : 2 h → 16 h 45 et 3 h → 27 h). Reste à confirmer sur les fiches que 4 kW est bien le plafond de secours de ces deux kits ; sinon, il faudra changer les deux endroits.
 
 ---
 
@@ -273,8 +273,8 @@ J'ai refait tous les calculs le 5 décembre 2026 ; ils sont justes et cohérents
 | 10 kWh avec clim | 10 × 0,81 ÷ 1,35 = 6,0 | environ 6 h |
 | 16 kWh avec clim | 16 × 0,81 ÷ 1,35 = 9,6 | environ 9 h 30 |
 | 5 kWh à pleine charge 2,6 kW | 5 × 0,81 ÷ 2,6 = 1,56 | 1 h 30 |
-| 10 kWh à 2,6 kW | 3,1 | 3 h |
-| 16 kWh à 2,6 kW | 4,98 | 4 h 45 |
+| 10 kWh à 4 kW | 10 × 0,81 ÷ 4 = 2,03 | 2 h |
+| 16 kWh à 4 kW | 16 × 0,81 ÷ 4 = 3,24 | 3 h |
 | Batterie sur prise à 2,5 kW | 5 × 0,81 ÷ 2,5 = 1,62 | 1 h 30 |
 | Batterie sur prise, frigo seul 0,15 kW | 27,0 | 27 h |
 | Tableau : maison et pompe ≈ 1 kW | 4,05 / 12,96 | 4 h / 12 h 45 |
@@ -294,7 +294,7 @@ Estimations à étayer si possible (étiquette « Estimation » ou mention « en
   - Ces fourchettes viennent d'une simulation horaire simple faite le 5 décembre 2026.
   - Elle donnait 42 % et 87 % pour le foyer, 43 % et 86 % pour la villa.
   - Les fourchettes affichées sont volontairement plus prudentes.
-- **V34. Batterie sur prise** : « 8 à 12 h pour l'essentiel » (frigo, lumière, internet) : 0,27 à 0,48 kW donne 8 h 15 à 15 h. L'affichage reste prudent.
+- **V34. Batterie sur prise** : « 8 à 15 h » (frigo, lumière et internet, 0,27 kW : environ 15 h ; avec télé et ventilateur, 0,48 kW : environ 8 h 15). Corrigé le 5 décembre : l'ancien « 8 à 12 h » ne correspondait à aucun calcul.
 - **V35. Pertes** : « par forte chaleur, avec la clim, comptez environ 20 % de moins » (cours) ; « l'onduleur consomme aussi environ 40 W, comptez jusqu'à 10 % de moins à faible charge » (`chg.note`). Ce sont des ordres de grandeur sans source extérieure.
 
 ---

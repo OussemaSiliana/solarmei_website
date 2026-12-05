@@ -245,7 +245,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.9);backdrop
 /* téléphone : drapeau + indicatif */
 .tel{display:flex;gap:.5rem;direction:ltr}
 .tel-cc{position:relative;flex:none;display:flex;align-items:center;gap:.35rem;padding:0 .75rem;border-radius:12px;font-weight:700;white-space:nowrap;min-width:6.4rem;justify-content:center}
-.tel-cc .flag{font-size:1.25rem;line-height:1}
+.tel-cc .flag{font-size:.875rem;font-weight:800;letter-spacing:.04em;line-height:1}
 .tel-cc .chev{font-size:.875rem;opacity:.75}
 .tel-cc select{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;font-size:1rem}
 .tel input{flex:1;min-width:0}

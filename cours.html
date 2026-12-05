@@ -45,7 +45,7 @@
       <div class="gr">
         <div class="card"><span class="u">kW</span><div><h3 data-t="g1t">La puissance · l'onduleur</h3><p data-t="g1p">Le robinet : ce qui peut tourner en même temps. Un onduleur de 5 kW alimente jusqu'à 5 kW d'appareils à la fois.</p></div></div>
         <div class="card"><span class="u">kWh</span><div><h3 data-t="g2t">L'énergie · la batterie</h3><p data-t="g2p">Le réservoir : combien de temps cela dure. Une batterie de 5 kWh donne 1 kW pendant environ 4 heures.</p></div></div>
-        <div class="card"><span class="u" data-t="u3">kWc</span><div><h3 data-t="g3t">La puissance crête · les panneaux</h3><p data-t="g3p">Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an.</p></div></div>
+        <div class="card"><span class="u" data-t="u3">kWc</span><div><h3 data-t="g3t">La puissance crête · les panneaux</h3><p data-t="g3p">Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an (estimation).</p></div></div>
       </div>
       <div>
         <figure class="fig schema--large" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" loading="lazy"></figure>
@@ -79,7 +79,7 @@
     <div class="tbl"><table>
       <thead><tr><th scope="col" data-t="th1">Cas</th><th scope="col" data-t="th2">Équipement</th><th scope="col" data-t="th3">Panneaux seuls</th><th scope="col" data-t="th4">Avec batterie</th></tr></thead>
       <tbody>
-        <tr><th scope="row" data-t="c1a">Batterie sur prise, sans panneaux</th><td class="num" data-t="c1b">5 kWh</td><td>—</td><td data-t="c1d">8 à 12 h de secours ; la facture ne baisse pas</td></tr>
+        <tr><th scope="row" data-t="c1a">Batterie sur prise, sans panneaux</th><td class="num" data-t="c1b">5 kWh</td><td>—</td><td data-t="c1d">8 à 15 h de secours ; la facture ne baisse pas</td></tr>
         <tr><th scope="row" data-t="c2a">Foyer moyen, environ 150 kWh par mois</th><td data-t="c2b">5 kWh + environ 1,5 kWc</td><td class="num" data-t="c2c">35 à 40 %</td><td class="num"><strong data-t="c2d">70 à 80 %</strong></td></tr>
         <tr><th scope="row" data-t="c3a">Villa avec deux clims, environ 6 000 kWh par an</th><td data-t="c3b">16 kWh + environ 5 kWc</td><td class="num" data-t="c3c">40 à 45 %</td><td class="num"><strong data-t="c3d">70 à 80 %</strong></td></tr>
       </tbody>
@@ -96,7 +96,7 @@
   <section id="sources" class="wrap--text">
     <h2><span data-t="s4">Sources</span></h2>
     <ol>
-      <li data-t="so1">Référentiel technique de la STEG sur le stockage en basse tension, 21 juillet 2026.</li>
+      <li data-t="so1">Référentiel technique de la STEG sur le stockage en basse tension, juillet 2026 (date exacte à confirmer).</li>
       <li data-t="so2">Fiches techniques des fabricants, par référence, jointes au devis.</li>
       <li data-t="so3">Loi de finances 2027 : texte adopté début décembre 2026 ; les conditions définitives sont celles du texte publié au Journal officiel.</li>
     </ol>
@@ -127,7 +127,7 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   fo4:"Le calcul part d'une batterie pleine, sans soleil. Par forte chaleur, avec la clim, comptez environ 20 % de moins.",
   p1:"Avec des panneaux seuls, le soleil de midi qui n'est pas consommé repart vers le réseau. Avec une batterie, il sert le soir. Trois ordres de grandeur, en estimation :",
   th1:'Cas', th2:'Équipement', th3:'Panneaux seuls', th4:'Avec batterie',
-  c1a:'Batterie sur prise, sans panneaux', c1b:'5 kWh', c1d:'8 à 12 h de secours ; la facture ne baisse pas',
+  c1a:'Batterie sur prise, sans panneaux', c1b:'5 kWh', c1d:'8 à 15 h de secours ; la facture ne baisse pas',
   c2a:'Foyer moyen, environ 150 kWh par mois', c2b:'5 kWh + environ 1,5 kWc', c2c:'35 à 40 %', c2d:'70 à 80 %',
   c3a:'Villa avec deux clims, environ 6 000 kWh par an', c3b:'16 kWh + environ 5 kWc', c3c:'40 à 45 %', c3d:'70 à 80 %',
   hy:'Hypothèses', hy1:'Environ 1 600 kWh produits par kWc et par an.', hy2:'Une réserve gardée dans la batterie pour les coupures.', hy3:'Les pertes des jours nuageux.', hy4:'Un calcul heure par heure sur une année type ; nous retenons des fourchettes prudentes.',
@@ -148,7 +148,7 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   fo4:'The calculation starts from a full battery, with no sun. In very hot weather, with the A/C, allow about 20% less.',
   p1:'With panels alone, the midday sun that is not used flows back to the grid. With a battery, it is used in the evening. Three rough figures, as estimates:',
   th1:'Case', th2:'Equipment', th3:'Panels alone', th4:'With battery',
-  c1a:'Plug-in battery, without panels', c1b:'5 kWh', c1d:'8 to 12 h of backup; the bill does not go down',
+  c1a:'Plug-in battery, without panels', c1b:'5 kWh', c1d:'8 to 15 h of backup; the bill does not go down',
   c2a:'Average household, about 150 kWh a month', c2b:'5 kWh + about 1.5 kWp', c2c:'35–40%', c2d:'70–80%',
   c3a:'Villa with two A/C units, about 6,000 kWh a year', c3b:'16 kWh + about 5 kWp', c3c:'40–45%', c3d:'70–80%',
   hy:'Assumptions', hy1:'About 1,600 kWh produced per kWp per year.', hy2:'A reserve kept in the battery for outages.', hy3:'The losses of cloudy days.', hy4:'An hour-by-hour calculation over a typical year; we keep cautious ranges.',
@@ -169,7 +169,7 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   fo4:'يُحسب ذلك ببطارية مشحونة بالكامل ودون شمس. في الحرّ الشديد ومع المكيّف، توقّع مدة أقل بنحو ⁦20 %⁩.',
   p1:'بالألواح وحدها، شمس الظهيرة التي لا تُستهلك تعود إلى الشبكة. ومع البطارية، تُستعمل في المساء. ثلاثة أرقام تقريبية:',
   th1:'الحالة', th2:'التجهيز', th3:'الألواح وحدها', th4:'مع البطارية',
-  c1a:'بطارية على المقبس، دون ألواح', c1b:'⁦5 kWh⁩', c1d:'8 إلى 12 ساعة من التشغيل الاحتياطي؛ والفاتورة لا تنخفض',
+  c1a:'بطارية على المقبس، دون ألواح', c1b:'⁦5 kWh⁩', c1d:'8 إلى 15 ساعة من التشغيل الاحتياطي؛ والفاتورة لا تنخفض',
   c2a:'أسرة متوسطة، نحو ⁦150 kWh⁩ في الشهر', c2b:'⁦5 kWh⁩ مع نحو ⁦1,5 kWc⁩', c2c:'35 إلى ⁦40 %⁩', c2d:'70 إلى ⁦80 %⁩',
   c3a:'فيلا بمكيّفين، نحو ⁦6000 kWh⁩ في السنة', c3b:'⁦16 kWh⁩ مع نحو ⁦5 kWc⁩', c3c:'40 إلى ⁦45 %⁩', c3d:'70 إلى ⁦80 %⁩',
   hy:'الفرضيات', hy1:'إنتاج نحو ⁦1600 kWh⁩ لكل ⁦kWc⁩ في السنة.', hy2:'احتياطي يبقى في البطارية للانقطاعات.', hy3:'خسائر الأيام الغائمة.', hy4:'حساب ساعة بساعة على سنة نموذجية؛ ونعتمد تقديرات حذرة.',
@@ -190,7 +190,7 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   fo4:'计算以电池充满、无日照为前提。天气炎热并开空调时，请按减少约 20% 估算。',
   p1:'只装光伏板时，中午没用完的电会流回电网。装了电池，这些电留到晚上用。以下是三种情况的粗略估算：',
   th1:'情况', th2:'设备', th3:'只有光伏板', th4:'有电池',
-  c1a:'插座式电池，不装光伏板', c1b:'5 kWh', c1d:'备用 8 至 12 小时；电费不会降低',
+  c1a:'插座式电池，不装光伏板', c1b:'5 kWh', c1d:'备用 8 至 15 小时；电费不会降低',
   c2a:'普通家庭，每月约 150 kWh', c2b:'5 kWh + 约 1.5 kWp', c2c:'35% 至 40%', c2d:'70% 至 80%',
   c3a:'带两台空调的别墅，每年约 6,000 kWh', c3b:'16 kWh + 约 5 kWp', c3c:'40% 至 45%', c3d:'70% 至 80%',
   hy:'假设', hy1:'每 kWp 每年发电约 1,600 kWh。', hy2:'电池中为停电保留一部分储备。', hy3:'计入阴天的损失。', hy4:'按典型年份逐小时计算；我们采用偏保守的区间。',
