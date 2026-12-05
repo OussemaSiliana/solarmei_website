@@ -265,7 +265,7 @@ fr:{
  "cta.p2":"SolarMei vous rappelle elle-même ; nos ingénieurs font l'étude si besoin, et un installateur agréé ANME de votre région pose le matériel.",
  "cta.who":"SolarMei SARL (Tunis, en création) vend en dinars. Les produits sont sélectionnés, achetés et contrôlés par Anchor Consulting (Paris).",
  "f.nom":"Prénom","f.tel":"Téléphone / WhatsApp","f.telErr":"Indiquez un numéro d'au moins 8 chiffres.","pm.close":"Fermer","f.cc":"Indicatif du pays","f.gouv":"Gouvernorat","f.gouvPh":"Choisir…","f.gouvOut":"Hors Tunisie",
- "f.kit":"Kit choisi :","f.kitX":"Retirer le kit","f.lieu":"Type de lieu","l.maison":"Maison","l.appart":"Appartement","l.commerce":"Commerce ou bureau","l.pro":"Je suis installateur","f.app":"Les appareils à garder allumés pendant la coupure","a.frigo":"Frigo","a.lum":"Lumières et box","a.tele":"Télé","a.ventil":"Ventilateur","a.clim":"Clim","a.pompe":"Pompe à eau","f.pv":"Des panneaux solaires sont-ils déjà posés ?","pv.oui":"Oui","pv.non":"Non","pv.nsp":"Je ne sais pas","f.rappel":"Langue du rappel","r.fr":"Français","r.darija":"Darija","r.en":"Anglais","f.consent":"J'accepte que SolarMei utilise ces informations uniquement pour me rappeler au sujet de ma demande. Elles ne sont jamais vendues ; elles sont transmises à un installateur partenaire seulement avec mon accord. Je peux demander leur suppression à contact@solarmei.com (loi organique n° 2004-63).",
+ "f.kit":"Kit choisi :","f.kitX":"Retirer le kit","f.dem":"Votre demande","f.dBuy":"Devis d'achat","f.dResa":"Réservation sans paiement","f.resaNote":"Sans paiement ni engagement : nous vous confirmons le prix et le délai par devis, avant tout achat.","f.kitWa":"Plus rapide : envoyer cette demande par WhatsApp","f.lieu":"Type de lieu","l.maison":"Maison","l.appart":"Appartement","l.commerce":"Commerce ou bureau","l.pro":"Je suis installateur","f.app":"Les appareils à garder allumés pendant la coupure","a.frigo":"Frigo","a.lum":"Lumières et box","a.tele":"Télé","a.ventil":"Ventilateur","a.clim":"Clim","a.pompe":"Pompe à eau","f.pv":"Des panneaux solaires sont-ils déjà posés ?","pv.oui":"Oui","pv.non":"Non","pv.nsp":"Je ne sais pas","f.rappel":"Langue du rappel","r.fr":"Français","r.darija":"Darija","r.en":"Anglais","f.consent":"J'accepte que SolarMei utilise ces informations uniquement pour me rappeler au sujet de ma demande. Elles ne sont jamais vendues ; elles sont transmises à un installateur partenaire seulement avec mon accord. Je peux demander leur suppression à contact@solarmei.com (loi organique n° 2004-63).",
  "f.send":"Être rappelé","f.sending":"Envoi…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"Bonjour SolarMei, je voudrais être rappelé au sujet de vos solutions.",
 
@@ -536,7 +536,7 @@ en:{
  "cta.p2":"SolarMei calls you itself; our engineers carry out the study if needed, and an ANME-approved installer from your region fits the equipment.",
  "cta.who":"SolarMei SARL (Tunis, being set up) sells in dinars. The products are selected, bought and checked by Anchor Consulting (Paris).",
  "f.nom":"First name","f.tel":"Phone / WhatsApp","f.telErr":"Enter a number with at least 8 digits.","pm.close":"Close","f.cc":"Country code","f.gouv":"Governorate","f.gouvPh":"Choose…","f.gouvOut":"Outside Tunisia",
- "f.kit":"Chosen kit:","f.kitX":"Remove the kit","f.lieu":"Type of place","l.maison":"House","l.appart":"Flat","l.commerce":"Shop or office","l.pro":"I am an installer","f.app":"Appliances to keep on during the outage","a.frigo":"Fridge","a.lum":"Lights and router","a.tele":"TV","a.ventil":"Fan","a.clim":"A/C","a.pompe":"Water pump","f.pv":"Are solar panels already installed?","pv.oui":"Yes","pv.non":"No","pv.nsp":"I don't know","f.rappel":"Language for the call","r.fr":"French","r.darija":"Darija","r.en":"English","f.consent":"I agree that SolarMei may use this information only to call me back about my request. It is never sold; it is passed to a partner installer only with my consent. I can ask for it to be deleted at contact@solarmei.com (Tunisian Organic Law No. 2004-63).",
+ "f.kit":"Chosen kit:","f.kitX":"Remove the kit","f.dem":"Your request","f.dBuy":"Purchase quote","f.dResa":"Reservation, no payment","f.resaNote":"No payment, no commitment: we confirm the price and lead time in a quote, before any purchase.","f.kitWa":"Faster: send this request on WhatsApp","f.lieu":"Type of place","l.maison":"House","l.appart":"Flat","l.commerce":"Shop or office","l.pro":"I am an installer","f.app":"Appliances to keep on during the outage","a.frigo":"Fridge","a.lum":"Lights and router","a.tele":"TV","a.ventil":"Fan","a.clim":"A/C","a.pompe":"Water pump","f.pv":"Are solar panels already installed?","pv.oui":"Yes","pv.non":"No","pv.nsp":"I don't know","f.rappel":"Language for the call","r.fr":"French","r.darija":"Darija","r.en":"English","f.consent":"I agree that SolarMei may use this information only to call me back about my request. It is never sold; it is passed to a partner installer only with my consent. I can ask for it to be deleted at contact@solarmei.com (Tunisian Organic Law No. 2004-63).",
  "f.send":"Get a call back","f.sending":"Sending…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"Hello SolarMei, I would like a call back about your solutions.",
 
@@ -806,7 +806,7 @@ ar:{
  "cta.p2":"تتصل بك SolarMei بنفسها؛ يُجري مهندسونا الدراسة عند الحاجة، ويركّب المعدّات مركّب من منطقتك معتمد من الوكالة الوطنية للتحكم في الطاقة.",
  "cta.who":"SolarMei SARL (تونس العاصمة، قيد التأسيس) تبيع بالدينار. تختار Anchor Consulting (باريس) المنتجات وتشتريها وتفحصها.",
  "f.nom":"الاسم","f.tel":"الهاتف / WhatsApp","f.telErr":"أدخل رقمًا من 8 أرقام على الأقل.","pm.close":"إغلاق","f.cc":"رمز البلد","f.gouv":"الولاية","f.gouvPh":"اختر…","f.gouvOut":"خارج تونس",
- "f.kit":"الطقم المختار:","f.kitX":"إزالة الطقم","f.lieu":"نوع المكان","l.maison":"منزل","l.appart":"شقة","l.commerce":"متجر أو مكتب","l.pro":"أنا مركّب","f.app":"الأجهزة التي تريد إبقاءها مشتغلة أثناء الانقطاع","a.frigo":"الثلاجة","a.lum":"الإنارة والمودم","a.tele":"التلفاز","a.ventil":"المروحة","a.clim":"المكيّف","a.pompe":"مضخة الماء","f.pv":"هل لديك ألواح شمسية مركّبة بالفعل؟","pv.oui":"نعم","pv.non":"لا","pv.nsp":"لا أعرف","f.rappel":"لغة الاتصال","r.fr":"الفرنسية","r.darija":"الدارجة","r.en":"الإنجليزية","f.consent":"أوافق على أن تستعمل SolarMei هذه المعلومات فقط للاتصال بي بخصوص طلبي. لا تُباع أبدًا، ولا تُرسَل إلى مركّب شريك إلا بموافقتي؛ ويمكنني طلب حذفها عبر contact@solarmei.com (القانون الأساسي عدد 63 لسنة 2004).",
+ "f.kit":"الطقم المختار:","f.kitX":"إزالة الطقم","f.dem":"طلبك","f.dBuy":"عرض سعر للشراء","f.dResa":"حجز دون دفع","f.resaNote":"دون دفع ولا التزام: نؤكّد لك السعر والآجال في عرض السعر، قبل أي شراء.","f.kitWa":"أسرع: أرسل هذا الطلب عبر واتساب","f.lieu":"نوع المكان","l.maison":"منزل","l.appart":"شقة","l.commerce":"متجر أو مكتب","l.pro":"أنا مركّب","f.app":"الأجهزة التي تريد إبقاءها مشتغلة أثناء الانقطاع","a.frigo":"الثلاجة","a.lum":"الإنارة والمودم","a.tele":"التلفاز","a.ventil":"المروحة","a.clim":"المكيّف","a.pompe":"مضخة الماء","f.pv":"هل لديك ألواح شمسية مركّبة بالفعل؟","pv.oui":"نعم","pv.non":"لا","pv.nsp":"لا أعرف","f.rappel":"لغة الاتصال","r.fr":"الفرنسية","r.darija":"الدارجة","r.en":"الإنجليزية","f.consent":"أوافق على أن تستعمل SolarMei هذه المعلومات فقط للاتصال بي بخصوص طلبي. لا تُباع أبدًا، ولا تُرسَل إلى مركّب شريك إلا بموافقتي؛ ويمكنني طلب حذفها عبر contact@solarmei.com (القانون الأساسي عدد 63 لسنة 2004).",
  "f.send":"اطلب اتصالاً","f.sending":"جارٍ الإرسال…",
  "wa.btn":"WhatsApp SolarMei","wa.msg":"مرحبًا SolarMei، أودّ أن تتصلوا بي بخصوص حلولكم.",
 
@@ -1193,7 +1193,7 @@ zh:{
  "f.gouvPh":"请选择…",
  "f.gouvOut":"突尼斯以外",
  "f.kit":"已选套装：",
- "f.kitX":"移除套装",
+ "f.kitX":"移除套装","f.dem":"您的需求","f.dBuy":"购买报价","f.dResa":"免付款预订","f.resaNote":"无需付款，不构成承诺：购买前，我们会在报价单中确认价格和交期。","f.kitWa":"更快：通过 WhatsApp 发送此需求",
  "f.lieu":"场所类型",
  "l.maison":"住宅",
  "l.appart":"公寓",
@@ -1533,7 +1533,9 @@ function smDevis(e){
   const fr = k => I18N.fr[k] || k;
   const coches = [...f.querySelectorAll('input[name="app"]:checked')].map(c => fr('a.' + c.value)).join(', ');
   const val = n => { const r = f.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ''; };
-  smEnvoyer(f, 'Demande de rappel — ' + f.nom.value + (f.kit.value ? ' — ' + f.kit.value : ''), {
+  const resa = f.kit.value && val('demande') === 'resa';
+  smEnvoyer(f, (f.kit.value ? (resa ? 'Réservation sans paiement' : 'Demande de devis') : 'Demande de rappel') + ' — ' + f.nom.value + (f.kit.value ? ' — ' + f.kit.value : ''), {
+    'Type de demande': f.kit.value ? (resa ? 'Réservation sans paiement' : "Devis d'achat") : 'Rappel',
     'Prénom': f.nom.value, 'Téléphone / WhatsApp': smTel(f), 'Gouvernorat': f.gouv.value,
     'Lieu': fr('l.' + f.lieu.value), 'Appareils à garder': coches,
     'Panneaux déjà posés': fr('pv.' + val('pv')), 'Langue du rappel': fr('r.' + val('rappel')),

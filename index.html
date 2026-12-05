@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261206b">
+<link rel="stylesheet" href="styles.css?v=20261206c">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -292,6 +292,8 @@
    <div id="pmBody"></div>
    <div class="pm-cta">
      <button type="button" class="btn btn--primary" id="pmAdd"></button>
+     <button type="button" class="btn btn--ghost" id="pmResa"></button>
+     <a class="pm-wa" id="pmWa" href="https://wa.me/33635321561" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span>WhatsApp</span></a>
    </div>
  </div>
 </div>
@@ -514,6 +516,9 @@
      </div>
      <form class="devis ph-no-capture" id="devis" onsubmit="smDevis(event)">
        <div class="full kitpick" id="kitPick" hidden><span data-i18n="f.kit"></span> <b></b><button type="button" class="kit-x" onclick="smClearKit()" data-i18n-aria="f.kitX">&times;</button></div>
+       <fieldset class="full opts kit-int"><legend data-i18n="f.dem"></legend><label class="opt"><input type="radio" name="demande" value="achat" checked><span data-i18n="f.dBuy"></span></label><label class="opt"><input type="radio" name="demande" value="resa"><span data-i18n="f.dResa"></span></label></fieldset>
+       <p class="full kit-note" id="kitNote" data-i18n="f.resaNote" hidden></p>
+       <p class="full kit-wa"><a id="kitWa" href="https://wa.me/33635321561" target="_blank" rel="noopener" data-i18n="f.kitWa"></a></p>
        <input type="hidden" name="kit" id="d-kit">
        <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="given-name"></div>
        <div><label for="d-tel" data-i18n="f.tel"></label>
@@ -525,7 +530,7 @@
          <option value="commerce" data-i18n="l.commerce"></option>
          <option value="pro" data-i18n="l.pro"></option>
        </select></div>
-       <fieldset class="full opts"><legend data-i18n="f.app"></legend><label class="opt"><input type="checkbox" name="app" value="frigo"><span data-i18n="a.frigo"></span></label><label class="opt"><input type="checkbox" name="app" value="lum"><span data-i18n="a.lum"></span></label><label class="opt"><input type="checkbox" name="app" value="tele"><span data-i18n="a.tele"></span></label><label class="opt"><input type="checkbox" name="app" value="ventil"><span data-i18n="a.ventil"></span></label><label class="opt"><input type="checkbox" name="app" value="clim"><span data-i18n="a.clim"></span></label><label class="opt"><input type="checkbox" name="app" value="pompe"><span data-i18n="a.pompe"></span></label></fieldset>
+       <fieldset class="full opts opts-app"><legend data-i18n="f.app"></legend><label class="opt"><input type="checkbox" name="app" value="frigo"><span data-i18n="a.frigo"></span></label><label class="opt"><input type="checkbox" name="app" value="lum"><span data-i18n="a.lum"></span></label><label class="opt"><input type="checkbox" name="app" value="tele"><span data-i18n="a.tele"></span></label><label class="opt"><input type="checkbox" name="app" value="ventil"><span data-i18n="a.ventil"></span></label><label class="opt"><input type="checkbox" name="app" value="clim"><span data-i18n="a.clim"></span></label><label class="opt"><input type="checkbox" name="app" value="pompe"><span data-i18n="a.pompe"></span></label></fieldset>
        <label class="opt full voisins"><input type="checkbox" name="voisins" value="oui"><span data-i18n="f.voisins"></span></label>
        <fieldset class="full opts"><legend data-i18n="f.pv"></legend><label class="opt"><input type="radio" name="pv" value="oui" required><span data-i18n="pv.oui"></span></label><label class="opt"><input type="radio" name="pv" value="non"><span data-i18n="pv.non"></span></label><label class="opt"><input type="radio" name="pv" value="nsp"><span data-i18n="pv.nsp"></span></label></fieldset>
        <fieldset class="full opts"><legend data-i18n="f.rappel"></legend><label class="opt"><input type="radio" name="rappel" value="fr"><span data-i18n="r.fr"></span></label><label class="opt"><input type="radio" name="rappel" value="darija"><span data-i18n="r.darija"></span></label><label class="opt"><input type="radio" name="rappel" value="en"><span data-i18n="r.en"></span></label></fieldset>
@@ -579,10 +584,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261206b"></script>
-<script src="catalogue.js?v=20261206b"></script>
-<script src="calc.js?v=20261206b"></script>
-<script src="analytics.js?v=20261206b"></script>
-<script src="materiel.js?v=20261206b"></script>
+<script src="script.js?v=20261206c"></script>
+<script src="catalogue.js?v=20261206c"></script>
+<script src="calc.js?v=20261206c"></script>
+<script src="analytics.js?v=20261206c"></script>
+<script src="materiel.js?v=20261206c"></script>
 </body>
 </html>

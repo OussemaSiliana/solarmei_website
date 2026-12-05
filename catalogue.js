@@ -18,7 +18,7 @@ const CAT_L = {
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques présentes en Europe, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix sur devis',
-  details:'Détails', notify:'Être prévenu', callKit:'Être rappelé avec ce kit',
+  details:'Détails', notify:'Être prévenu', callKit:'Demander ce kit', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour le kit {k}.', waResa:'Bonjour SolarMei, je voudrais réserver le kit {k}, sans paiement.',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
   status:'Marques retenues · contrat fournisseur en cours · vous recevez la marque acceptée par la STEG, écrite sur votre devis. Dossiers STEG : onduleur Solinteg déposé en octobre 2026, SAJ en préparation.',
   money:'Prix ferme sur devis, pose comprise, le même pour tous, écrit avant toute commande. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
@@ -42,7 +42,7 @@ const CAT_L = {
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from brands sold in Europe, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Price on quotation',
-  details:'Details', notify:'Notify me', callKit:'Get a call about this kit',
+  details:'Details', notify:'Notify me', callKit:'Request this kit', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} kit.', waResa:'Hello SolarMei, I would like to reserve the {k} kit, with no payment.',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
   status:'Selected brands · supplier contract in progress · you receive the STEG-accepted brand, written on your quote. STEG applications: Solinteg inverter filed in October 2026, SAJ in preparation.',
   money:'Firm price on the quote, installation included, the same for everyone, written before any order. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
@@ -66,7 +66,7 @@ const CAT_L = {
   eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات حاضرة في أوروبا، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
   hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'السعر حسب عرض السعر',
-  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب اتصالاً بشأن هذا الطقم',
+  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب هذا الطقم', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لطقم «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز طقم «{k}»، دون دفع.',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
   status:'علامات مختارة · عقد المورّد قيد الإبرام · تحصل على العلامة التي قبلتها الستاغ، مكتوبة في عرض السعر الخاص بك. ملفات الستاغ: قُدّم ملف عاكس Solinteg في أكتوبر 2026، وملف SAJ قيد الإعداد.',
   money:'سعر نهائي في عرض السعر، شامل التركيب، نفسه للجميع، ومكتوب قبل أي طلب شراء. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
@@ -90,7 +90,7 @@ const CAT_L = {
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'欧洲市场在售品牌的混合逆变器和磷酸铁锂（LFP）电池，由认证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'价格以报价单为准',
-  details:'详情', notify:'上市时通知我', callKit:'请就这款套装给我回电',
+  details:'详情', notify:'上市时通知我', callKit:'咨询购买此套装', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 套装的报价。', waResa:'您好 SolarMei，我想预订 {k} 套装（暂不付款）。',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
   status:'选定品牌 · 供应商合同洽谈中 · 您将获得经 STEG 认可的品牌，写在报价单上。STEG 申请：Solinteg 逆变器已于 2026 年 10 月提交，SAJ 准备中。',
   money:'固定价格写在报价单上，含安装，人人相同，下单前写明。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们会建议您咨询您的银行、小额信贷机构或伊斯兰金融机构。',
@@ -241,9 +241,12 @@ function smOpenProd(id){
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
     (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
   if(typeof smUnitCase === 'function') smUnitCase(document.getElementById('pmodal'));
-  const add = document.getElementById('pmAdd');
-  add.textContent = t.callKit;
-  add.onclick = () => smPickKit(p.id);
+  /* Accès direct : demande d'achat, réservation sans paiement, ou WhatsApp prérempli avec le kit. */
+  const add = document.getElementById('pmAdd'), resa = document.getElementById('pmResa'), wa = document.getElementById('pmWa');
+  add.textContent = t.callKit; add.onclick = () => smPickKit(p.id, 'achat');
+  resa.textContent = t.resaKit; resa.onclick = () => smPickKit(p.id, 'resa');
+  wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(t.waBuy.replace('{k}', p.name[L]));
+  wa.onclick = () => { if(window.smTrack) smTrack('kit_request', {kit: p.id, via: 'whatsapp'}); };
   smPmPrev = document.activeElement;
   const pm = document.getElementById('pmodal'); pm.classList.add('open'); pm.scrollTop = 0;
   document.documentElement.classList.add('sm-lock');
@@ -269,8 +272,12 @@ document.addEventListener('keydown', e => {
 
 /* « Être rappelé avec ce kit » : le kit choisi s'affiche au-dessus du formulaire et part avec la demande. */
 let KIT = '';
-function smPickKit(id){
-  KIT = id; smCloseProd(false); smRenderKit();
+function smPickKit(id, intent){
+  KIT = id; smCloseProd(false);
+  const r = document.querySelector('#devis input[name="demande"][value="' + (intent === 'resa' ? 'resa' : 'achat') + '"]');
+  if(r) r.checked = true;
+  smRenderKit();
+  if(window.smTrack) smTrack('kit_request', {kit: id, via: intent === 'resa' ? 'reservation' : 'form'});
   document.getElementById('kitPick').scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function smRenderKit(){
@@ -279,8 +286,17 @@ function smRenderKit(){
   const p = PRODUITS.find(x => x.id === KIT);
   inp.value = p ? p.name.fr + ' (' + p.brand + ')' : '';
   box.hidden = !p;
-  if(p) box.querySelector('b').textContent = p.name[CATLANG];
+  const f = document.getElementById('devis');
+  f.classList.toggle('has-kit', !!p);
+  const resa = !!f.querySelector('input[name="demande"][value="resa"]:checked');
+  document.getElementById('kitNote').hidden = !(p && resa);
+  if(p){
+    box.querySelector('b').textContent = p.name[CATLANG];
+    const t = CAT_L[CATLANG], wa = document.getElementById('kitWa');
+    wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent((resa ? t.waResa : t.waBuy).replace('{k}', p.name[CATLANG]));
+  }
 }
+document.addEventListener('change', e => { if(e.target.name === 'demande') smRenderKit(); });
 function smClearKit(){ KIT = ''; smRenderKit(); }
 
 /* Accueil : les solutions d'un coup d'œil (dessin, marque, puissance de secours, heures). Aucun prix. */
