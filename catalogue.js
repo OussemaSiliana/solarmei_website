@@ -27,7 +27,7 @@ const CAT_L = {
   panneaux:'Panneaux : homologués ANME, fournis et posés par l’installateur partenaire.',
   heat:'Par forte chaleur, avec la clim, comptez environ 20 % de moins.',
   warrantyTxt:'La garantie du fabricant, en années et en cycles, est écrite sur votre devis avant toute commande. Les fiches de nos batteries LFP annoncent jusqu’à 10 ans. SolarMei est votre interlocuteur.',
-  panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire.'
+  panelsTxt:'Homologués ANME, fournis et posés par l’installateur partenaire. Vous avez déjà des panneaux ? L’installateur vérifie qu’ils conviennent à l’onduleur avant de les raccorder ; vous pouvez aussi en ajouter plus tard.'
  },
  en:{
   aioT:'All-in-one, truly simple',
@@ -52,7 +52,7 @@ const CAT_L = {
   panneaux:'Panels: ANME-approved, supplied and fitted by the partner installer.',
   heat:'In strong heat, with the A/C on, allow about 20% less.',
   warrantyTxt:'The manufacturer’s warranty, in years and in cycles, is written on your quote before you order. Our LFP batteries’ datasheets state up to 10 years. SolarMei is your point of contact.',
-  panelsTxt:'ANME-approved, supplied and fitted by the partner installer.'
+  panelsTxt:'ANME-approved, supplied and fitted by the partner installer. Already have panels? The installer checks they suit the inverter before connecting them; you can also add more later.'
  },
  ar:{
   aioT:'الكلّ في واحد، وبسيط حقًا',
@@ -77,7 +77,7 @@ const CAT_L = {
   panneaux:'الألواح: معتمدة من الوكالة الوطنية للتحكم في الطاقة، يوفّرها ويركّبها المركّب الشريك.',
   heat:'في الحرّ الشديد، ومع تشغيل المكيّف، توقّع مدة أقل بنحو 20 %.',
   warrantyTxt:'ضمان الشركة المصنّعة، بالسنوات وبعدد الدورات، مكتوب في عرض السعر قبل أي طلب شراء. وتُعلن البطاقات التقنية لبطارياتنا LFP ضمانًا يصل إلى 10 سنوات. وSolarMei هي مخاطَبك.',
-  panelsTxt:'معتمدة من الوكالة الوطنية للتحكم في الطاقة، يوفّرها ويركّبها المركّب الشريك.'
+  panelsTxt:'معتمدة من الوكالة الوطنية للتحكم في الطاقة، يوفّرها ويركّبها المركّب الشريك. لديكم ألواح من قبل؟ يتحقّق المركّب من ملاءمتها للعاكس قبل ربطها، ويمكنكم أيضًا إضافة ألواح لاحقًا.'
  },
  zh:{
   aioT:'一体化，真正简单',
@@ -102,7 +102,7 @@ const CAT_L = {
   panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
   heat:'高温天气下开空调，时长约减少 20%。',
   warrantyTxt:'制造商质保的年限和循环次数，在下单前写在您的报价单上。我们的磷酸铁锂电池规格书标明最长 10 年质保。SolarMei 是您的对接方。',
-  panelsTxt:'经 ANME 认证，由合作安装商供货并安装。'
+  panelsTxt:'经 ANME 认证，由合作安装商供货并安装。已有光伏板？安装商会先确认其与逆变器匹配，再进行接入；日后也可加装。'
  }
 };
 
@@ -112,7 +112,7 @@ const INV = {
 
 const PRODUITS = [
  {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg',
-  plus:{fr:['Bascule automatique en coupure', 'Panneaux ajoutables plus tard', 'Suivi sur l’application du fabricant'],en:['Automatic switch-over in an outage', 'Panels can be added later', 'Monitoring in the maker’s app'],ar:['تحويل تلقائي عند الانقطاع', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'متابعة عبر تطبيق المصنّع'],zh:['停电时自动切换', '光伏板可现在或日后加装', '通过厂家应用监控']},
+  plus:{fr:['Bascule automatique en coupure', 'Vos panneaux existants : raccordables', 'Suivi sur l’application du fabricant'],en:['Automatic switch-over in an outage', 'Connects to your existing panels', 'Monitoring in the maker’s app'],ar:['تحويل تلقائي عند الانقطاع', 'يُربط بألواحكم الموجودة', 'متابعة عبر تطبيق المصنّع'],zh:['停电时自动切换', '可接入您现有的光伏板', '通过厂家应用监控']},
     name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي \u20665 kWh\u2069', zh:'基础 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 15', en:'1.5 h → 8 h 15 min', ar:'من 1h30 إلى 8h15', zh:'1 小时 30 分 → 8 小时 15 分'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
@@ -124,7 +124,7 @@ const PRODUITS = [
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg',
-  plus:{fr:['Version Solinteg : extensible à 20 kWh', 'Panneaux ajoutables plus tard', 'Suivi sur l’application du fabricant'],en:['Solinteg version: expandable to 20 kWh', 'Panels can be added later', 'Monitoring in the maker’s app'],ar:['نسخة Solinteg: قابلة للتوسعة إلى ⁦20 kWh⁩', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'متابعة عبر تطبيق المصنّع'],zh:['Solinteg 版本：可扩展至 20 kWh', '光伏板可现在或日后加装', '通过厂家应用监控']},
+  plus:{fr:['Version Solinteg : extensible à 20 kWh', 'Vos panneaux existants : raccordables', 'Suivi sur l’application du fabricant'],en:['Solinteg version: expandable to 20 kWh', 'Connects to your existing panels', 'Monitoring in the maker’s app'],ar:['نسخة Solinteg: قابلة للتوسعة إلى ⁦20 kWh⁩', 'يُربط بألواحكم الموجودة', 'متابعة عبر تطبيق المصنّع'],zh:['Solinteg 版本：可扩展至 20 kWh', '可接入您现有的光伏板', '通过厂家应用监控']},
     name:{fr:'Fiabilité 10 kWh', en:'Reliable 10 kWh', ar:'الموثوقية \u206610 kWh\u2069', zh:'可靠 10 kWh'},
   hours:{fr:'2 h → 16 h 45', en:'2 h → 16 h 45 min', ar:'من 2h إلى 16h45', zh:'2 小时 → 16 小时 45 分'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
@@ -136,7 +136,7 @@ const PRODUITS = [
          zh:[INV.zh,'2 台 SAJ B3 5 kWh 电池，或 1 台 Solinteg 10 kWh 电池（磷酸铁锂）','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm16', kwh:16, vente:true, brand:'SAJ',
-  plus:{fr:['Bascule automatique en coupure', 'Panneaux ajoutables plus tard', 'Silencieux : ni bruit ni carburant'],en:['Automatic switch-over in an outage', 'Panels can be added later', 'Silent: no noise, no fuel'],ar:['تحويل تلقائي عند الانقطاع', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'صامت: بلا ضجيج ولا وقود'],zh:['停电时自动切换', '光伏板可现在或日后加装', '静音：无噪音、无燃料']},
+  plus:{fr:['Bascule automatique en coupure', 'Vos panneaux existants : raccordables', 'Silencieux : ni bruit ni carburant'],en:['Automatic switch-over in an outage', 'Connects to your existing panels', 'Silent: no noise, no fuel'],ar:['تحويل تلقائي عند الانقطاع', 'يُربط بألواحكم الموجودة', 'صامت: بلا ضجيج ولا وقود'],zh:['停电时自动切换', '可接入您现有的光伏板', '静音：无噪音、无燃料']},
     name:{fr:'Confort 16 kWh', en:'Comfort 16 kWh', ar:'الراحة \u206616 kWh\u2069', zh:'舒适 16 kWh'},
   hours:{fr:'3 h → 27 h', en:'3 h → 27 h', ar:'من 3h إلى 27h', zh:'3 小时 → 27 小时'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
@@ -335,7 +335,9 @@ function smRenderQuick(){
     html = kit('sm10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + ref +
       card(QK_STUDY, 'SolarMei', '', T('qk.stN'), T('qk.stK'), T('qk.stH'), '', '#cta');
   } else if(SM_AUD === 'inst'){
-    html = [1,2,3].map((i, k) => card(smVisuel(P(['sm5','sm10','sm16'][k])), 'SolarMei', '', T('qk.i' + i + 'N'), T('qk.i' + i + 'K'), T('qk.iGo') + ' →', '', '#installateurs')).join('');
+    /* Installateurs : les mêmes produits, puis une seule carte partenaire. Aucune promesse de service. */
+    html = ['sm5', 'sm10', 'sm16'].map(id => kit(id)).join('') + ref +
+      card(QK_STUDY, 'SolarMei', '', T('qk.iGoN'), T('qk.iGoK'), T('qk.stH'), '', '#installateurs');
   } else {
     html = ['prise', 'sm5', 'sm10', 'sm16'].map(id => kit(id)).join('') + ref;
   }
