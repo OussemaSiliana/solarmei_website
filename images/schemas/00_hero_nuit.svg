@@ -19,7 +19,7 @@
 <g fill="#DFF2FA"><circle class="h00-star" cx="60" cy="70" r="1.6"/><circle class="h00-star" cx="140" cy="40" r="1.2" style="animation-delay:.8s"/><circle class="h00-star" cx="230" cy="95" r="1.4" style="animation-delay:1.6s"/><circle class="h00-star" cx="330" cy="50" r="1.2" style="animation-delay:.4s"/><circle class="h00-star" cx="420" cy="110" r="1.5" style="animation-delay:1.2s"/><circle class="h00-star" cx="545" cy="150" r="1.2" style="animation-delay:2s"/></g>
 <path d="M512 58a26 26 0 1 0 22 40a21 21 0 1 1 -22 -40z" fill="#DFF2FA" opacity=".9"/>
 <rect x="24" y="24" width="250" height="34" rx="9" fill="#C2410C"/>
-<text x="38" y="47" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" data-en="8 PM → 1 AM · STEG OUTAGE" data-ar="20h → 1h · انقطاع الستاغ" data-zh="20:00 → 1:00 · STEG 停电">20 h → 1 h · COUPURE STEG</text>
+<text x="38" y="47" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" data-en="8 PM → 1 AM · POWER CUT" data-ar="20h → 1h · انقطاع الكهرباء" data-zh="20:00 → 1:00 · 停电">20 h → 1 h · COUPURE DE COURANT</text>
 <rect x="0" y="360" width="600" height="80" fill="#0E1817"/>
 <path d="M0 372h600" stroke="#2A3837" stroke-width="3" stroke-dasharray="26 18" stroke-dashoffset="21"/>
 <g fill="#1E2B2A" stroke="#2A3837" stroke-width="2">

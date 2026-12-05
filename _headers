@@ -11,3 +11,9 @@
 
 /*.js
   Cache-Control: public, max-age=0, must-revalidate
+
+/images/schemas/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/images/bd/*
+  Cache-Control: public, max-age=0, must-revalidate
