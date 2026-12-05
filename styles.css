@@ -1065,3 +1065,5 @@ html[lang="zh-CN"] .pcard-pow,html[lang="zh-CN"] .pcard-pow .num{white-space:nor
 /* Menu téléphone : cibles tactiles de 44 px. */
 .nav-links.open>a{display:flex;align-items:center;min-height:44px;width:100%}
 .nav-links.open .lang button{min-height:44px}
+/* Actualités du pays : le bandeau et le bloc de l'accueil ne s'affichent qu'aux visiteurs en Tunisie. La page Actualités reste ouverte à tous. */
+html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}

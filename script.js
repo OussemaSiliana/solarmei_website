@@ -50,8 +50,8 @@ fr:{
  "hero.t2":"La batterie tient.",
  "hero.t1":"Le toit produit.",
  "qk.priseH":"Sans travaux, sans panneaux",
- "qk.refH":"Batterie BYD au choix",
- "qk.refK":"Onduleur allemand",
+ "qk.refH":"Onduleur Kostal, batterie BYD","qk.u.prise":"Se branche sur une prise","qk.u.sm5":"Frigo, lumière, box, télé","qk.u.sm10":"Le quotidien, et la clim","qk.u.sm16":"Clim et longues coupures",
+ "qk.refK":"Grandes maisons et pros",
  "qk.refN":"Référence 3 à 7 kW",
  "qk.order":"Sur commande",
  "qk.h":"{x} de secours",
@@ -79,11 +79,11 @@ fr:{
  "wp.pro":"Je suis installateur",
  "wp.unsure":"Je ne sais pas encore : aidez-moi à choisir",
  "wp.g2":"Autres demandes",
- "wp.ref":"Gamme Référence : onduleur Kostal, sur commande",
- "wp.sm16":"Jusqu'à 4 kW, longues coupures : Villa 16 kWh",
- "wp.sm10":"Jusqu'à 4 kW : Maison 10 kWh",
- "wp.sm5":"Jusqu'à 2,6 kW : Maison 5 kWh",
- "wp.prise":"Jusqu'à 2,5 kW, sans travaux : batterie sur prise",
+ "wp.ref":"Gamme Référence : onduleur Kostal, batterie BYD",
+ "wp.sm16":"Jusqu'à 4 kW, longues coupures : Grand confort 16 kWh",
+ "wp.sm10":"Jusqu'à 4 kW, avec la clim : Confort 10 kWh",
+ "wp.sm5":"Jusqu'à 2,6 kW : Essentiel 5 kWh",
+ "wp.prise":"Jusqu'à 2,5 kW, sans travaux : Simple 5 kWh",
  "wp.g1":"Selon la puissance à secourir",
  "wp.lead":"Choisissez une réponse : WhatsApp s'ouvre avec votre message prêt à envoyer.",
  "wp.title":"Quelle solution vous intéresse ?",
@@ -321,8 +321,8 @@ en:{
  "hero.t2":"The battery lasts.",
  "hero.t1":"The roof produces.",
  "qk.priseH":"No works, no panels",
- "qk.refH":"BYD battery of your choice",
- "qk.refK":"German inverter",
+ "qk.refH":"Kostal inverter, BYD battery","qk.u.prise":"Plugs into a socket","qk.u.sm5":"Fridge, lights, router, TV","qk.u.sm10":"Daily use, plus A/C","qk.u.sm16":"A/C and long outages",
+ "qk.refK":"Large homes, businesses",
  "qk.refN":"Reference 3 to 7 kW",
  "qk.order":"To order",
  "qk.h":"{x} of backup",
@@ -350,11 +350,11 @@ en:{
  "wp.pro":"I am an installer",
  "wp.unsure":"I don't know yet: help me choose",
  "wp.g2":"Other requests",
- "wp.ref":"Reference range: Kostal inverter, to order",
- "wp.sm16":"Up to 4 kW, long outages: Villa 16 kWh",
- "wp.sm10":"Up to 4 kW: Home 10 kWh",
- "wp.sm5":"Up to 2.6 kW: Home 5 kWh",
- "wp.prise":"Up to 2.5 kW, no works: plug-in battery",
+ "wp.ref":"Reference range: Kostal inverter, BYD battery",
+ "wp.sm16":"Up to 4 kW, long outages: Full comfort 16 kWh",
+ "wp.sm10":"Up to 4 kW, with the A/C: Comfort 10 kWh",
+ "wp.sm5":"Up to 2.6 kW: Essential 5 kWh",
+ "wp.prise":"Up to 2.5 kW, no works: Simple 5 kWh",
  "wp.g1":"By the power to back up",
  "wp.lead":"Choose an answer: WhatsApp opens with your message ready to send.",
  "wp.title":"Which solution are you interested in?",
@@ -591,9 +591,9 @@ ar:{
  "hero.t2":"البطارية تصمد.",
  "hero.t1":"السطح يُنتج.",
  "qk.priseH":"دون أشغال ودون ألواح",
- "qk.refH":"بطارية BYD حسب الاختيار",
- "qk.refK":"عاكس ألماني",
- "qk.refN":"مجموعة Référence من ⁦3 kW⁩ إلى ⁦7 kW⁩",
+ "qk.refH":"عاكس Kostal وبطارية BYD","qk.u.prise":"تُوصل بمقبس عادي","qk.u.sm5":"الثلاجة والإنارة والتلفاز","qk.u.sm10":"اليومي، مع المكيّف","qk.u.sm16":"المكيّف والانقطاعات الطويلة",
+ "qk.refK":"للمنازل الكبيرة والمهنيين",
+ "qk.refN":"⁦Référence · 3–7 kW⁩",
  "qk.order":"حسب الطلب",
  "qk.h":"تشغيل احتياطي: {x}",
  "qk.kw":"قدرة احتياطية حتى {x}",
@@ -620,11 +620,11 @@ ar:{
  "wp.pro":"أنا مركّب",
  "wp.unsure":"لا أعرف بعد: ساعدوني على الاختيار",
  "wp.g2":"طلبات أخرى",
- "wp.ref":"مجموعة Référence: عاكس Kostal، حسب الطلب",
- "wp.sm16":"حتى ⁦4 kW⁩، للانقطاعات الطويلة: فيلا ⁦16 kWh⁩",
- "wp.sm10":"حتى ⁦4 kW⁩: منزل ⁦10 kWh⁩",
- "wp.sm5":"حتى ⁦2,6 kW⁩: منزل ⁦5 kWh⁩",
- "wp.prise":"حتى ⁦2,5 kW⁩، دون أشغال: بطارية على المقبس",
+ "wp.ref":"مجموعة Référence: عاكس Kostal وبطارية BYD",
+ "wp.sm16":"حتى ⁦4 kW⁩، للانقطاعات الطويلة: الراحة الكاملة ⁦16 kWh⁩",
+ "wp.sm10":"حتى ⁦4 kW⁩، مع المكيّف: الراحة ⁦10 kWh⁩",
+ "wp.sm5":"حتى ⁦2,6 kW⁩: الأساسي ⁦5 kWh⁩",
+ "wp.prise":"حتى ⁦2,5 kW⁩، دون أشغال: البسيطة ⁦5 kWh⁩",
  "wp.g1":"حسب القدرة المطلوب تأمينها",
  "wp.lead":"اختر إجابة: يُفتح واتساب ورسالتك جاهزة للإرسال.",
  "wp.title":"أيّ حلّ يهمّك؟",
@@ -867,9 +867,9 @@ zh:{
  "hero.t2":"电池续航。",
  "hero.t1":"屋顶发电。",
  "qk.priseH":"无需施工，无需光伏板",
- "qk.refH":"可选 BYD 电池",
- "qk.refK":"德国逆变器",
- "qk.refN":"Référence 系列 3 至 7 kW",
+ "qk.refH":"Kostal 逆变器，BYD 电池","qk.u.prise":"插上插座即可","qk.u.sm5":"冰箱、照明、路由器、电视","qk.u.sm10":"日常用电，再加空调","qk.u.sm16":"空调与长时间停电",
+ "qk.refK":"大户型与商户",
+ "qk.refN":"Référence 3 至 7 kW",
  "qk.order":"按订单供货",
  "qk.h":"备用 {x}",
  "qk.kw":"备用功率最高 {x}",
@@ -896,11 +896,11 @@ zh:{
  "wp.pro":"我是安装商",
  "wp.unsure":"还不确定：请帮我选择",
  "wp.g2":"其他需求",
- "wp.ref":"Référence 系列：Kostal 逆变器，按订单供货",
- "wp.sm16":"4 kW 以内，长时间停电：别墅 16 kWh",
- "wp.sm10":"4 kW 以内：住宅 10 kWh",
- "wp.sm5":"2.6 kW 以内：住宅 5 kWh",
- "wp.prise":"2.5 kW 以内，无需施工：插座式电池",
+ "wp.ref":"Référence 系列：Kostal 逆变器，BYD 电池",
+ "wp.sm16":"4 kW 以内，长时间停电：全舒适 16 kWh",
+ "wp.sm10":"4 kW 以内，含空调：舒适 10 kWh",
+ "wp.sm5":"2.6 kW 以内：基础 5 kWh",
+ "wp.prise":"2.5 kW 以内，无需施工：简易 5 kWh",
  "wp.g1":"按需要备用的功率",
  "wp.lead":"请选择一项：WhatsApp 会打开，并附上已写好的消息。",
  "wp.title":"您对哪种方案感兴趣？",
@@ -1315,6 +1315,8 @@ async function smDetectCc(){
     const r = await fetch('/cdn-cgi/trace', {cache: 'no-store'});
     if(r.ok){ const m = (await r.text()).match(/^loc=([A-Z]{2})$/m); if(m){ loc = m[1]; if(DIALS[loc]) SM_CC = loc; } }
   }catch(e){}
+  /* Actualités tunisiennes de l'accueil : affichées seulement aux visiteurs en Tunisie. */
+  if(loc) document.documentElement.dataset.cc = loc;
   const order = smLangOrder(loc || 'TN');
   smOrdonnerLangues(order);
   if(!smLangChoisie() && lang !== order[0]) applyLang(order[0]);
@@ -1408,7 +1410,7 @@ function applyLang(l){
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T(el.getAttribute('data-i18n-aria')); if(v !== undefined) el.setAttribute('aria-label', v); });
   const bdl = document.getElementById('bdLink'); if(bdl) bdl.href = 'bd.html?lang=' + lang;
   const col = document.getElementById('coLink'); if(col) col.href = 'cours.html?lang=' + lang;
-  const acl = document.getElementById('acLink'); if(acl) acl.href = 'actualites.html?lang=' + lang;
+  document.querySelectorAll('#acLink,.ac-page').forEach(a => a.href = 'actualites.html?lang=' + lang);
   document.title = T('meta.title'); const md = document.querySelector('meta[name="description"]'); if(md) md.content = T('meta.desc');
   smRappelDefaut(); smWaLinks();
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
@@ -1441,7 +1443,7 @@ const SM_WP = [
 function smWaMsg(o){
   if(o.m) return T(o.m);
   const p = (typeof PRODUITS !== 'undefined') && PRODUITS.find(q => q.id === o.x);
-  const nom = p ? p.name[lang].replace(/[\u2066\u2069]/g, '') : (o.x === 'ref' ? ({fr:'gamme Référence (Kostal)', en:'Reference range (Kostal)', ar:'مجموعة Référence (Kostal)', zh:'Référence 系列（Kostal）'})[lang] : '');
+  const nom = p ? p.name[lang].replace(/[\u2066\u2069]/g, '') : (o.x === 'ref' ? ({fr:'gamme Référence (Kostal et BYD)', en:'Reference range (Kostal and BYD)', ar:'مجموعة Référence (Kostal وBYD)', zh:'Référence 系列（Kostal 与 BYD）'})[lang] : '');
   return T('wpm.sol').replace('{x}', nom);
 }
 function smWaList(){
