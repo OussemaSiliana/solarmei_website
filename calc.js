@@ -9,14 +9,14 @@ const CALC_APPS = [
   {id:'pompe',  w:520, k:'a.pompe',  on:false},
   {id:'clim',   w:870, k:'a.clim',   on:false}
 ];
-/* Puissance maximale retenue en secours pour chaque kit (prudence installateur). */
-const CALC_MAX = {sm5:2500, sm10:4000, sm16:4000, prise:2500};
+/* Puissance maximale retenue en secours pour chaque kit. sm5 : 2,6 kW = cas « Cabinet médical » de la brochure clients du 04/12/2026 (p. 2) ; prise : 2,5 kW (p. 9). */
+const CALC_MAX = {sm5:2600, sm10:4000, sm16:4000, prise:2500};
 const CALC_STATE = {};
 CALC_APPS.forEach(a => CALC_STATE[a.id] = a.on);
 
 function calcFmtH(h, L){
   const q = Math.floor(h * 4) / 4, H = Math.floor(q), m = Math.round((q - H) * 60);
-  if(L === 'zh') return (q % 1 ? q.toFixed(2).replace(/0$/, '') : q) + ' 小时';
+  if(L === 'zh') return H + ' 小时' + (m ? ' ' + m + ' 分' : '');
   if(L === 'ar') return H + 'h' + (m ? String(m).padStart(2, '0') : '');
   return H + ' h' + (m ? ' ' + String(m).padStart(2, '0') : '');
 }
@@ -39,7 +39,7 @@ function smRenderCalc(){
     return '<div class="calc-row' + (over ? ' is-over' : '') + (p.vente ? '' : ' is-trial') + '">' +
       '<span class="calc-name">' + esc(p.name[L]) + ' <small dir="ltr">' + esc(p.brand) + '</small></span>' +
       '<span class="calc-bar"><i style="inline-size:' + pct.toFixed(1) + '%"></i></span>' +
-      '<b class="calc-h num">' + (over ? esc(T('calc.over')) : '≈ ' + esc(calcFmtH(h, L))) + '</b></div>';
+      '<b class="calc-h num">' + (over ? esc(T('calc.over')) : (L === 'zh' ? '约 ' : '≈ ') + esc(calcFmtH(h, L))) + '</b></div>';
   }).join('');
 }
 

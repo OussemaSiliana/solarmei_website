@@ -52,8 +52,7 @@
   }, true);
   document.addEventListener('submit', e => {
     const f = e.target; if(f.id !== 'devis') return;
-    const v = n => { const x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };
-    smTrack('callback_submit', {kit: (f.kit || {}).value || '', lieu: (f.lieu || {}).value || '', gouv: (f.gouv || {}).value || '',
-      apps: [...f.querySelectorAll('input[name="app"]:checked')].map(i => i.value).join(','), voisins: !!(f.voisins && f.voisins.checked), rappel: v('rappel'), pv: v('pv')});
+    /* Seuls le fait qu'une demande part et le kit choisi : réponses et coordonnées restent chez SolarMei. */
+    smTrack('callback_submit', {kit: (f.kit || {}).value || ''});
   }, true);
 })();
