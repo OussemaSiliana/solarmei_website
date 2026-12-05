@@ -193,10 +193,10 @@ function smRenderCatalogue(){
   const r = q('catRef'); if(r) r.textContent = t.ref;
   const a = q('catAio'); if(a) a.innerHTML =
     '<p class="aio-t">' + esc(t.aioT) + '</p><ol class="aio-eq">' +
-    '<li class="aio-i aio-i--kit"><span class="aio-ic" aria-hidden="true">' + SM_IC.kit + '</span><b>' + esc(t.aioA) + '</b><small>' + esc(t.aioAs) + '</small></li>' +
-    '<li class="aio-i"><span class="aio-ic" aria-hidden="true">' + SM_IC.pan + '</span><b>' + esc(t.aioB) + '</b><small>' + esc(t.aioBs) + '</small></li>' +
-    '<li class="aio-i aio-i--ok"><span class="aio-ic" aria-hidden="true">' + SM_IC.home + '</span><b>' + esc(t.aioC) + '</b><small>' + esc(t.aioCs) + '</small></li>' +
-    '</ol><p class="aio-p"><span class="aio-ic aio-ic--s" aria-hidden="true">' + SM_IC.plug + '</span>' + esc(t.aioP) + '</p>';
+    '<li><a class="aio-i aio-i--kit" href="#catGrid"><span class="aio-ic" aria-hidden="true">' + SM_IC.kit + '</span><b>' + esc(t.aioA) + '</b><small>' + esc(t.aioAs) + '</small></a></li>' +
+    '<li><a class="aio-i" href="#faq"><span class="aio-ic" aria-hidden="true">' + SM_IC.pan + '</span><b>' + esc(t.aioB) + '</b><small>' + esc(t.aioBs) + '</small></a></li>' +
+    '<li><a class="aio-i aio-i--ok" href="#change"><span class="aio-ic" aria-hidden="true">' + SM_IC.home + '</span><b>' + esc(t.aioC) + '</b><small>' + esc(t.aioCs) + '</small></a></li>' +
+    '</ol><a class="aio-p" href="#catGrid" onclick="smOpenProd(\'prise\');return false"><span class="aio-ic aio-ic--s" aria-hidden="true">' + SM_IC.plug + '</span>' + esc(t.aioP) + '</a>';
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
@@ -281,23 +281,41 @@ function smClearKit(){ KIT = ''; smRenderKit(); }
 /* Accueil : les solutions d'un coup d'œil (dessin, marque, puissance de secours, heures). Aucun prix. */
 const QK_KW = {prise:2.5, sm5:2.6, sm10:4, sm16:4};
 const QK_REF = '<svg viewBox="0 0 72 72" width="88" height="88" fill="none" aria-hidden="true"><rect x="10" y="12" width="26" height="40" rx="4" fill="#fff" stroke="#226C69" stroke-width="2.5"/><circle cx="23" cy="24" r="5" stroke="#226C69" stroke-width="2"/><path d="M16 38h14M16 44h14" stroke="#226C69" stroke-width="2" stroke-linecap="round"/><path d="M36 32h6" stroke="#226C69" stroke-width="2.5"/><rect x="42" y="20" width="20" height="40" rx="3" fill="#fff" stroke="#226C69" stroke-width="2.5"/><path d="M42 33h20M42 46h20" stroke="#226C69" stroke-width="2"/><rect x="47" y="25" width="10" height="4" rx="1" fill="#FF883F"/></svg>';
+const QK_STUDY = '<svg viewBox="0 0 72 72" width="88" height="88" fill="none" aria-hidden="true"><rect x="14" y="10" width="38" height="50" rx="4" fill="#fff" stroke="#226C69" stroke-width="2.5"/><path d="M22 22h22M22 30h22M22 38h14" stroke="#226C69" stroke-width="2" stroke-linecap="round"/><circle cx="48" cy="48" r="10" fill="#fff" stroke="#FF883F" stroke-width="2.5"/><path d="M55 55l7 7" stroke="#FF883F" stroke-width="3" stroke-linecap="round"/></svg>';
+let SM_AUD = 'part';
 function smRenderQuick(){
   const box = document.getElementById('qkSols'); if(!box) return;
-  const L = CATLANG, n = v => (L === 'en' || L === 'zh' ? String(v) : String(v).replace('.', ',')) + '\u00a0kW';
-  const iso = v => L === 'ar' ? '\u2066' + v + '\u2069' : v;
-  const ids = ['prise', 'sm5', 'sm10', 'sm16'];
-  const nb = x => String(x).replace(/(\d) (k?Wh?)/g, '$1\u00a0$2');
-  const card = (vis, brand, tag, name, kw, h, go) =>
-    '<a class="sol" href="#catGrid" onclick="' + go + ';return false"><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
+  const L = CATLANG, n = v => (L === 'en' || L === 'zh' ? String(v) : String(v).replace('.', ',')) + ' kW';
+  const iso = v => L === 'ar' ? '⁦' + v + '⁩' : v;
+  const nb = x => String(x).replace(/(\d) (k?Wh?)/g, '$1 $2');
+  const card = (vis, brand, tag, name, kw, h, go, href) =>
+    '<a class="sol" href="' + (href || '#catGrid') + '"' + (go ? ' onclick="' + go + ';return false"' : '') + '><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
     '<span class="sol-tags"><span class="sol-brand" dir="ltr">' + esc(brand) + '</span>' + (tag ? '<span class="sol-tag">' + esc(tag) + '</span>' : '') + '</span>' +
     '<b class="sol-name">' + esc(nb(name)) + '</b><span class="sol-kw">' + esc(nb(kw)) + '</span><span class="sol-h">' + esc(nb(h)) + '</span></span></a>';
-  box.innerHTML = ids.map(id => {
-    const p = PRODUITS.find(x => x.id === id); if(!p) return '';
+  const P = id => PRODUITS.find(x => x.id === id);
+  const kit = (id, name, use) => { const p = P(id); if(!p) return '';
     const brand = id === 'prise' ? 'Marstek' : p.brand;
-    return card(smVisuel(p), brand, p.vente ? '' : T('qk.trial'), p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
-      id === 'prise' ? T('qk.priseH') : T('qk.h').replace('{x}', p.hours[L]), "smOpenProd('" + id + "')");
-  }).join('') + card(QK_REF, 'Kostal · BYD', T('qk.order'), T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+    return card(smVisuel(p), brand, p.vente ? '' : T('qk.trial'), name || p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
+      use || (id === 'prise' ? T('qk.priseH') : T('qk.h').replace('{x}', p.hours[L])), "smOpenProd('" + id + "')"); };
+  const ref = card(QK_REF, 'Kostal · BYD', T('qk.order'), T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+  let html;
+  if(SM_AUD === 'pro'){
+    html = kit('sm10', T('qk.proN1'), T('qk.n4s')) + kit('sm16', T('qk.proN2'), T('qk.proU2')) + ref +
+      card(QK_STUDY, 'SolarMei', '', T('qk.stN'), T('qk.stK'), T('qk.stH'), '', '#cta');
+  } else if(SM_AUD === 'inst'){
+    html = [1,2,3].map((i, k) => card(smVisuel(P(['sm5','sm10','sm16'][k])), 'SolarMei', '', T('qk.i' + i + 'N'), T('qk.i' + i + 'K'), T('qk.iGo') + ' →', '', '#installateurs')).join('');
+  } else {
+    html = ['prise', 'sm5', 'sm10', 'sm16'].map(id => kit(id)).join('') + ref;
+  }
+  box.innerHTML = html;
+  const h = document.getElementById('qkHead'); if(h) h.textContent = T({part:'qk.hPart', pro:'qk.hPro', inst:'qk.hInst'}[SM_AUD]);
 }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-aud]'); if(!b) return;
+  SM_AUD = b.dataset.aud;
+  document.querySelectorAll('[data-aud]').forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  smRenderQuick();
+});
 
 function smCatLang(l){
   CATLANG = CAT_L[l] ? l : 'fr';

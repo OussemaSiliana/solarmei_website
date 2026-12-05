@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SolarMei · Le secours solaire — Restez serein pendant les coupures</title>
-<meta name="description" content="Le secours solaire en Tunisie : batterie et onduleur SAJ ou Solinteg, de 1 h 30 à 27 h de secours, posés par un installateur agréé. SolarMei dépose le dossier STEG du matériel.">
+<title>SolarMei · Ingénierie solaire en Tunisie — Le soleil, jour et nuit</title>
+<meta name="description" content="Le secours solaire en Tunisie : solutions batterie et onduleur conçues par des ingénieurs, de 1 h 30 à 27 h de secours. Matériel, étude, dossier STEG ; pose par un installateur agréé.">
 <meta name="theme-color" content="#2F8784">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<style>#smSplash{position:fixed;inset:0;z-index:999;background:#FFFDF8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#F3E6DA;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#FF883F;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+<style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
 <header>
@@ -43,13 +43,12 @@
  <div class="wrap hero-grid">
    <div>
      <div class="eyebrow" data-i18n="hero.eyebrow"></div>
-     <h1 data-i18n="hero.title"></h1>
+     <h1 class="h1-big"><span data-i18n="hero.t1"></span> <span class="h1-acc" data-i18n="hero.t2"></span></h1>
      <p class="sub" data-i18n="hero.sub"></p>
      <div class="hero-cta">
-       <a href="#cta" class="btn btn--primary" data-i18n="hero.cta1"></a>
-       <a href="#catGrid" class="btn btn--ghost" data-i18n="hero.cta2"></a>
+       <a href="#choix" class="btn btn--big btn--primary"><span data-i18n="hero.go1"></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+       <a href="#cta" class="btn btn--big btn--line"><span data-i18n="hero.go2"></span><i class="bar bar--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i></a>
      </div>
-     <p class="hero-date" data-i18n="hero.date"></p>
    </div>
    <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
  </div>
@@ -57,26 +56,21 @@
 
 <!-- 1 bis. Besoins et solutions, dès l'arrivée -->
 <section class="choix" id="choix">
+ <div class="aud-bar"><div class="wrap"><div class="aud" role="tablist" data-i18n-aria="qk.audL">
+   <button type="button" role="tab" data-aud="part" aria-selected="true" data-i18n="qk.aud1"></button>
+   <button type="button" role="tab" data-aud="pro" aria-selected="false" data-i18n="qk.aud2"></button>
+   <button type="button" role="tab" data-aud="inst" aria-selected="false" data-i18n="qk.aud3"></button>
+ </div></div></div>
  <div class="wrap">
-   <h2 class="choix-h" data-i18n="qk.need"></h2>
-   <div class="needs">
-     <a class="need" href="#catGrid" onclick="smOpenProd('prise');return false"><b data-i18n="qk.n1"></b><span data-i18n="qk.n1s"></span></a>
-     <a class="need" href="#catGrid" onclick="smOpenProd('sm5');return false"><b data-i18n="qk.n2"></b><span data-i18n="qk.n2s"></span></a>
-     <a class="need" href="#catGrid" onclick="smOpenProd('sm16');return false"><b data-i18n="qk.n3"></b><span data-i18n="qk.n3s"></span></a>
-     <a class="need" href="#change"><b data-i18n="qk.n4"></b><span data-i18n="qk.n4s"></span></a>
-     <a class="need" href="#installateurs"><b data-i18n="qk.n5"></b><span data-i18n="qk.n5s"></span></a>
-     <a class="need" href="#comprendre"><b data-i18n="qk.n6"></b><span data-i18n="qk.n6s"></span></a>
+   <div class="pl-head"><div class="eyebrow" data-i18n="pl.e"></div><h2 class="choix-h" data-i18n="pl.t"></h2></div>
+   <div class="pillars">
+     <a class="pillar" href="#change"><b class="pl-n">01</b><span><b data-i18n="pl.1t"></b><small data-i18n="pl.1d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+     <a class="pillar" href="#comprendre"><b class="pl-n">02</b><span><b data-i18n="pl.2t"></b><small data-i18n="pl.2d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+     <a class="pillar" href="#mission"><b class="pl-n">03</b><span><b data-i18n="pl.3t"></b><small data-i18n="pl.3d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
    </div>
-   <div class="choix-sol-h"><h2 class="choix-h" data-i18n="qk.sol"></h2><a href="#catGrid" data-i18n="qk.more"></a></div>
+   <div class="choix-sol-h"><h2 class="choix-h" id="qkHead"></h2><a href="#catGrid" data-i18n="qk.more"></a></div>
    <div class="sols" id="qkSols"></div>
-   <div class="choix-more">
-     <p class="lead" data-i18n="hero.lead"></p>
-     <ul class="hero-proof">
-       <li><b class="num" data-i18n="hero.p1v"></b><span data-i18n="hero.p1l"></span></li>
-       <li><b class="num" data-i18n="hero.p2v"></b><span data-i18n="hero.p2l"></span></li>
-       <li><b dir="ltr" data-i18n="hero.p3v"></b><span data-i18n="hero.p3l"></span></li>
-     </ul>
-   </div>
+   <p class="qk-note" data-i18n="qk.note"></p>
  </div>
 </section>
 
@@ -89,18 +83,16 @@
      <p class="lead" data-i18n="chg.lead"></p>
    </div>
    <div class="change-grid">
-     <div class="tbl-wrap reveal">
-       <table class="tbl">
-         <thead><tr><th data-i18n="chg.th1"></th><th data-i18n="chg.th2"></th><th class="num">5 kWh</th><th class="num">16 kWh</th></tr></thead>
-         <tbody>
-           <tr><td><b data-i18n="chg.r1"></b></td><td><small data-i18n="chg.r1d"></small></td><td class="h num" data-i18n="chg.r1a"></td><td class="h num" data-i18n="chg.r1b"></td></tr>
-           <tr><td><b data-i18n="chg.r2"></b></td><td><small data-i18n="chg.r2d"></small></td><td class="h num" data-i18n="chg.r2a"></td><td class="h num" data-i18n="chg.r2b"></td></tr>
-           <tr><td><b data-i18n="chg.r3"></b></td><td><small data-i18n="chg.r3d"></small></td><td class="h num" data-i18n="chg.r3a"></td><td class="h num" data-i18n="chg.r3b"></td></tr>
-           <tr><td><b data-i18n="chg.r4"></b></td><td><small data-i18n="chg.r4d"></small></td><td class="h num" data-i18n="chg.r4a"></td><td class="h num" data-i18n="chg.r4b"></td></tr>
-           <tr><td><b data-i18n="chg.r5"></b></td><td><small data-i18n="chg.r5d"></small></td><td class="h num" data-i18n="chg.r5a"></td><td class="h num" data-i18n="chg.r5b"></td></tr>
-         </tbody>
-       </table>
-       <p class="tbl-note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="chg.note"></span></p>
+     <div class="dur reveal" id="dur">
+       <div class="dur-k" role="tablist" data-i18n-aria="dur.b">
+         <button type="button" role="tab" data-kwh="5" aria-selected="true"><span data-i18n="dur.b"></span> <span dir="ltr">5&nbsp;kWh</span></button>
+         <button type="button" role="tab" data-kwh="16" aria-selected="false"><span data-i18n="dur.b"></span> <span dir="ltr">16&nbsp;kWh</span></button>
+       </div>
+       <div class="dur-r" data-r="1"><div class="dur-l"><b data-i18n="chg.r1"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r1d"></small></div>
+       <div class="dur-r" data-r="3"><div class="dur-l"><b data-i18n="chg.r3"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r3d"></small></div>
+       <div class="dur-r" data-r="4"><div class="dur-l"><b data-i18n="chg.r4"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r4d"></small></div>
+       <p class="dur-note" data-i18n="dur.note"></p>
+       <details class="dur-how"><summary data-i18n="dur.how"></summary><p data-i18n="chg.note"></p></details>
      </div>
      <div class="change-side">
        <div class="card card--copper reveal"><h4 data-i18n="chg.c1.t"></h4><p data-i18n="chg.c1.p"></p></div>

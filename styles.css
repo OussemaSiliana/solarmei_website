@@ -733,7 +733,72 @@ html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
 .choix-more .lead{max-width:70ch;margin:0}
 @media (min-width:1000px){.choix-more{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}}
 @media (min-width:901px){.hero h1{font-size:clamp(2.4rem,3.9vw,3.2rem)}.hero .hero-vis{max-width:500px;justify-self:end}.choix{padding-top:1.4rem}}
-@media (max-width:700px){.hero .hero-vis{display:none}}
+@media (max-width:700px){.hero .hero-vis{margin-top:1.2rem}}
 @media (min-width:901px){.hero{padding-top:2rem}.hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.hero .hero-vis{max-width:540px}.need{min-height:64px}.choix-sol-h{margin-top:1.1rem}}
 @media (min-width:1000px){.sol-vis{height:110px}}
 @media (min-width:901px){.hero .hero-vis{width:100%;justify-self:end}}
+
+/* ===== 05/12/2026 : fond blanc, vert-bleu du logo, boutons francs ===== */
+body{background:#fff}
+header{background:rgba(255,255,255,.94)}
+.hero{background:#fff}
+.btn--primary,.btn--primary:hover{background:var(--logo-btn);box-shadow:0 1px 2px rgba(34,108,105,.25),0 8px 18px -8px rgba(34,108,105,.5)}
+.btn--primary:hover{background:var(--logo-d)}
+.h1-big{text-transform:uppercase;font-weight:900;letter-spacing:-.02em;line-height:1}
+.h1-acc{color:var(--logo)}
+[lang="ar"] .h1-big,[lang="zh-CN"] .h1-big,[lang="zh"] .h1-big{text-transform:none}
+.btn--big{display:inline-flex;align-items:stretch;gap:0;padding:0;min-height:58px;border-radius:14px;overflow:hidden;font-size:1.08rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;white-space:normal;text-align:start}
+.btn--big>span{display:flex;align-items:center;padding:.7rem 1.3rem;flex:1}
+.btn--big .bar{display:flex;align-items:center;justify-content:center;width:58px;flex:none;background:rgba(0,0,0,.16);transition:transform .15s}
+.btn--big .bar svg{width:22px;height:22px}
+.btn--big:hover .bar{transform:translateX(3px)}
+[dir="rtl"] .btn--big .bar svg{transform:scaleX(-1)}
+[dir="rtl"] .btn--big:hover .bar{transform:translateX(-3px)}
+.btn--line{background:#fff;color:var(--logo-d);border:2px solid var(--logo)}
+.btn--line .bar--sun{background:var(--logo-sun);color:var(--ink)}
+.btn--line:hover{background:var(--logo-l)}
+[lang="ar"] .btn--big,[lang="zh-CN"] .btn--big{text-transform:none}
+@media (max-width:700px){.hero-cta{flex-direction:column}.hero-cta .btn--big{width:100%}}
+/* bascule de public, collée sous l'en-tête */
+.aud-bar{position:sticky;top:var(--hdr,72px);z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-block:1px solid #E6EEED;padding:.6rem 0}
+.aud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:var(--logo-l);max-width:560px}
+.aud button{min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:inherit;font-weight:800;font-size:.95rem;cursor:pointer}
+.aud button[aria-selected="true"]{background:var(--logo-btn);color:#fff}
+.choix{padding-top:0;background:#fff}
+.pl-head{margin-top:1.8rem}.pl-head .eyebrow{margin-bottom:.3rem}
+.pillars{display:grid;gap:.7rem;margin:.9rem 0 1.6rem}
+@media (min-width:900px){.pillars{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pillar{display:flex;align-items:center;gap:.9rem;padding:1rem;border:1.5px solid #DCE8E7;border-radius:16px;background:#fff;color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.pillar:hover{border-color:var(--logo);transform:translateY(-1px)}
+.pillar .pl-n{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--logo-btn);color:#fff;font-weight:900}
+.pillar>span{flex:1;min-width:0;display:flex;flex-direction:column;gap:.15rem}
+.pillar small{color:var(--muted);font-size:.9rem;line-height:1.4}
+.pillar .bar{flex:none;color:var(--logo)}.pillar .bar svg{width:20px;height:20px;display:block}
+[dir="rtl"] .pillar .bar svg{transform:scaleX(-1)}
+.qk-note{margin:.8rem 0 0;font-size:.9rem;color:var(--muted)}
+/* durée : bascule 5 / 16 kWh et barres */
+.dur{background:var(--logo-l);border-radius:var(--r);padding:1.3rem 1.2rem;display:flex;flex-direction:column;gap:1rem}
+.dur-k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:#fff}
+.dur-k button{min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+.dur-k button[aria-selected="true"]{background:var(--logo-btn);color:#fff}
+.dur-r{display:flex;flex-direction:column;gap:.35rem}
+.dur-l{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.dur-h{font-size:1.45rem;font-weight:900;color:var(--logo-d);white-space:nowrap}
+.dur-t{height:10px;border-radius:6px;background:#CFE3E1;overflow:hidden}
+.dur-t i{display:block;height:100%;border-radius:6px;background:var(--logo);width:0;transition:width .45s ease}
+.dur-r small{color:var(--muted);font-size:.88rem}
+.dur-note{margin:0;font-size:.85rem;color:var(--muted)}
+.dur-how summary{cursor:pointer;font-weight:700;color:var(--logo-d);font-size:.9rem}
+.dur-how p{font-size:.85rem;color:var(--muted);margin:.5rem 0 0}
+/* tout-en-un cliquable */
+a.aio-i{color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+a.aio-i:hover{border-color:var(--logo);transform:translateY(-1px)}
+.aio-eq li{display:flex}.aio-eq li>a{flex:1}
+a.aio-p{display:flex;color:inherit;text-decoration:none}
+a.aio-p:hover{color:var(--logo-d)}
+/* titre sur deux lignes nettes, sous-titre calme, boutons côte à côte sur ordinateur */
+.h1-acc{display:block}
+.hero .sub{color:#3B4A49;font-weight:500;font-size:clamp(1.05rem,1.5vw,1.2rem);line-height:1.55;max-width:56ch}
+@media (min-width:901px){.btn--big{font-size:.98rem}.btn--big>span{padding:.7rem 1.1rem}.btn--big .bar{width:52px}.hero-cta{flex-wrap:nowrap}}
+/* téléphone : la bulle WhatsApp n'apparaît qu'après le haut de page, pour ne pas masquer la bascule */
+@media (max-width:700px){.wa-float{opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}.wa-float.on{opacity:1;visibility:visible;transform:none}}
