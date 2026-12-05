@@ -1372,7 +1372,7 @@ async function smLoadSchemas(){
   await Promise.all(figs.map(async fig => {
     const url = fig.dataset.schema;
     try{
-      if(!cache[url]) cache[url] = fetch(url + '?v=20261207a').then(r => r.ok ? r.text() : Promise.reject(r.status));
+      if(!cache[url]) cache[url] = fetch(url + '?v=20261207b').then(r => r.ok ? r.text() : Promise.reject(r.status));
       const txt = await cache[url];
       const doc = new DOMParser().parseFromString(txt, 'image/svg+xml');
       const svg = doc.documentElement;
