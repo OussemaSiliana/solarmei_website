@@ -19,7 +19,7 @@ const MAT_L = {
   kitLbl:'Kit', more:'See the figures', less:'Less',
   g3:'Référence range · to order', g3n:'After our Accès products, chosen on study, quality and price: a leading European brand, for those who ask. Not yet STEG-accepted; price and lead time on the quote.',
   refNote:'Datasheet and certificates to be received from the manufacturer. Backup of the chosen circuits through an optional switch box: switch-over in a few seconds.', bat2:'Battery', bydTxt:'BYD Battery-Box HVS or HVM (LFP)'},
- ar:{eyebrow:'المعدّات', title:'الأجهزة، بطاقةً ببطاقة.', lead:'أرقام مأخوذة من البطاقات التقنية للمصنّعين. الصور من المصنّعين، للتوضيح فقط.',
+ ar:{eyebrow:'المعدّات', title:'الأجهزة، بطاقةً بطاقة.', lead:'أرقام مأخوذة من البطاقات التقنية للمصنّعين. الصور من المصنّعين، للتوضيح فقط.',
   g1:'ضمن مجموعة Accès', g2:'قيد الدراسة لدى SolarMei', g2n:'غير معروضة بعد: نقارن الموثوقية والشهادات وخدمة ما بعد البيع قبل اعتمادها.',
   photo:'صورة المصنّع', noSheet:'لم تصلنا البطاقة التقنية: أرقام من مصادر عامة، في انتظار التأكيد.', sheetSoon:'طلبنا البطاقة التقنية المفصّلة من المصنّع.',
   inv:'عاكس هجين', bat:'بطارية LFP', prise:'بطارية على المقبس', kit:'طقم عاكس + بطارية', micro:'عاكس هجين مصغّر (micro)',
@@ -27,14 +27,14 @@ const MAT_L = {
   kitLbl:'الطقم', more:'عرض الأرقام', less:'إخفاء',
   g3:'مجموعة Référence · حسب الطلب', g3n:'بعد منتجات Accès التي اخترناها بناءً على الدراسة والجودة والسعر: علامة أوروبية كبرى لمن يطلبها. لم تقبلها الستاغ بعد؛ السعر والآجال في عرض السعر.',
   refNote:'البطاقة التقنية والشهادات في انتظار وصولها من المصنّع. تأمين الدوائر المختارة عبر علبة اختيارية: يتمّ التحويل في بضع ثوانٍ.', bat2:'البطارية', bydTxt:'BYD Battery-Box HVS أو HVM (LFP)'},
- zh:{eyebrow:'设备', title:'逐一了解设备。', lead:'数据来自厂商技术规格书。图片由厂商提供，仅供参考。',
-  g1:'Accès 系列在售', g2:'SolarMei 评估中', g2n:'尚未销售：我们在比较可靠性、认证和售后服务后再做选择。',
-  photo:'厂商图片', noSheet:'尚未收到规格书：数据来自公开资料，待确认。', sheetSoon:'已向厂商索取详细规格书。',
-  inv:'混合逆变器', bat:'LFP 电池', prise:'插座式电池', kit:'逆变器 + 电池套装', micro:'混合微型逆变器',
+ zh:{eyebrow:'设备', title:'逐一了解设备。', lead:'数据来自制造商规格书。图片由制造商提供，仅供参考。',
+  g1:'Accès 系列产品', g2:'SolarMei 评估中', g2n:'尚未销售：我们在比较可靠性、认证和售后服务后再做选择。',
+  photo:'制造商图片', noSheet:'尚未收到规格书：数据来自公开资料，待确认。', sheetSoon:'已向制造商索取详细规格书。',
+  inv:'混合逆变器', bat:'磷酸铁锂电池', prise:'插座式电池', kit:'逆变器 + 电池套装', micro:'混合微型逆变器',
   pow:'功率', cap:'容量', use:'可用容量', sw:'切换时间', cyc:'循环次数', ip:'防护等级', temp:'工作温度', ext:'可扩展至', peak:'峰值',
   kitLbl:'套装', more:'查看数据', less:'收起',
-  g3:'Référence 系列 · 按订单供货', g3n:'排在经过研究、质量和价格筛选的 Accès 产品之后：为有需要的客户提供一个欧洲知名品牌。尚未获 STEG 认可；价格和交期见报价单。',
-  refNote:'技术规格书和认证待厂商提供。所选回路的备用供电需加装可选切换盒：切换需数秒。', bat2:'电池', bydTxt:'BYD Battery-Box HVS 或 HVM（磷酸铁锂）'}
+  g3:'Référence 系列 · 按订单供货', g3n:'在 Accès 产品（经方案研究、质量和价格筛选）之后推出：为有需要的客户提供一个欧洲知名品牌。尚未获 STEG 认可；价格和交期见报价单。',
+  refNote:'规格书和认证证书待制造商提供。所选回路的备用供电通过选配的切换盒实现：切换需数秒。', bat2:'电池', bydTxt:'BYD Battery-Box HVS 或 HVM（磷酸铁锂）'}
 };
 /* v : valeur commune ; vf : valeur avec virgule décimale (FR, AR), ve : avec point (EN, ZH). */
 const MAT = [

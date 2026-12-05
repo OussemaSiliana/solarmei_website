@@ -999,3 +999,33 @@ footer{border-top:var(--bd);background:#fff}
 .wa-btn svg{background:var(--logo-l);color:var(--logo-d)}
 .wa-btn:hover{background:var(--logo-l);border-color:#111111}
 .wa-btn:hover svg{background:#fff}
+
+/* 06/12/2026 : schémas lisibles, texte de 14 px au moins. Ordinateur : dessin large à sa taille d'origine. Téléphone : dessin redessiné en colonne. */
+.schema.schema--large{display:block}
+.schema.schema--tel{display:none}
+@media (max-width:760px){.schema.schema--large{display:none}.schema.schema--tel{display:block;overflow:visible}.schema--tel svg,.schema--tel img{min-width:0;width:100%;max-width:440px;margin:0 auto}}
+@media (max-width:1180px){.schema--reseau.schema--large{display:none}.schema--reseau.schema--tel{display:block}}
+@media (min-width:761px){
+  .sch .schema--large,.ap-b .schema--large{width:100%;max-width:712px}
+  .sch{grid-template-columns:1fr;justify-items:start}
+  .ap-two{grid-template-columns:1fr}
+  .ap-b .schema--large{flex:none;align-self:center}
+}
+@media (min-width:1200px){
+  .sch{grid-template-columns:712px minmax(0,1fr);justify-items:stretch}
+  .ap-b{flex-direction:row;align-items:center}
+  .ap-b .schema--large{flex:0 0 712px;border-bottom:0;align-self:center}
+  .ap-bt{flex:1;min-width:0}
+}
+@media (min-width:1200px){.sch:nth-child(even){grid-template-columns:minmax(0,1fr) 712px}}
+
+.bd-link{display:flex;flex-wrap:wrap;gap:.8rem}
+.nw-more{margin-top:1.4rem}
+@media (max-width:1180px){.schema--reseau.schema--tel svg,.schema--reseau.schema--tel img{width:100%;max-width:440px;margin:0 auto;display:block}}
+/* Très petits écrans (moins de 360 px) : les dessins prennent toute la largeur pour garder un texte de 14 px. */
+@media (max-width:359px){
+  .hero .hero-vis{margin-inline:-10px;box-shadow:4px 4px 0 #111111}
+  .schema.schema--tel{margin-inline:-12px}
+}
+/* Texte de page : 14 px au moins partout (étiquettes de marque, onglets, légendes de photo, watts du calculateur). */
+.mat-type,.mat-photo,.sol-brand,.sol-tag,.aud button,.calc-app small,.calc-name small,.mat-ns,.wp-g,.vis-cap,.vis-cap span,.pcard-aio,.sol-h,.dur-how p,.dur-note,.ft-stats,.aio-i small{font-size:.875rem !important}
