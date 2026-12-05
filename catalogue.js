@@ -245,8 +245,8 @@ function smOpenProd(id){
   const add = document.getElementById('pmAdd'), resa = document.getElementById('pmResa'), wa = document.getElementById('pmWa');
   add.textContent = t.callKit; add.onclick = () => smPickKit(p.id, 'achat');
   resa.textContent = t.resaKit; resa.onclick = () => smPickKit(p.id, 'resa');
-  wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(t.waBuy.replace('{k}', p.name[L]));
-  wa.onclick = () => { if(window.smTrack) smTrack('kit_request', {kit: p.id, via: 'whatsapp'}); };
+  wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(t.waBuy.replace('{k}', p.name[L]) + ' ' + T('f.refL') + ' ' + smRef());
+  wa.onclick = () => { if(window.smTrack) smTrack('kit_request', {kit: p.id, via: 'whatsapp', ref: smRef()}); };
   smPmPrev = document.activeElement;
   const pm = document.getElementById('pmodal'); pm.classList.add('open'); pm.scrollTop = 0;
   document.documentElement.classList.add('sm-lock');
@@ -277,7 +277,7 @@ function smPickKit(id, intent){
   const r = document.querySelector('#devis input[name="demande"][value="' + (intent === 'resa' ? 'resa' : 'achat') + '"]');
   if(r) r.checked = true;
   smRenderKit();
-  if(window.smTrack) smTrack('kit_request', {kit: id, via: intent === 'resa' ? 'reservation' : 'form'});
+  if(window.smTrack) smTrack('kit_request', {kit: id, via: intent === 'resa' ? 'reservation' : 'form', ref: smRef()});
   document.getElementById('kitPick').scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function smRenderKit(){
@@ -293,7 +293,7 @@ function smRenderKit(){
   if(p){
     box.querySelector('b').textContent = p.name[CATLANG];
     const t = CAT_L[CATLANG], wa = document.getElementById('kitWa');
-    wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent((resa ? t.waResa : t.waBuy).replace('{k}', p.name[CATLANG]));
+    wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent((resa ? t.waResa : t.waBuy).replace('{k}', p.name[CATLANG]) + ' ' + T('f.refL') + ' ' + smRef());
   }
 }
 document.addEventListener('change', e => { if(e.target.name === 'demande') smRenderKit(); });
