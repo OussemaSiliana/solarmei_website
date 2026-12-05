@@ -119,7 +119,7 @@ const PRODUITS = [
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg',
-  name:{fr:'Confort 10 kWh', en:'Comfort 10 kWh', ar:'الراحة \u206610 kWh\u2069', zh:'舒适 10 kWh'},
+  name:{fr:'Fiabilité 10 kWh', en:'Reliable 10 kWh', ar:'الموثوقية \u206610 kWh\u2069', zh:'可靠 10 kWh'},
   hours:{fr:'2 h → 16 h 45', en:'2 h → 16 h 45 min', ar:'من 2h إلى 16h45', zh:'2 小时 → 16 小时 45 分'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
@@ -130,7 +130,7 @@ const PRODUITS = [
          zh:[INV.zh,'2 台 SAJ B3 5 kWh 电池，或 1 台 Solinteg 10 kWh 电池（磷酸铁锂）','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm16', kwh:16, vente:true, brand:'SAJ',
-  name:{fr:'Grand confort 16 kWh', en:'Full comfort 16 kWh', ar:'الراحة الكاملة \u206616 kWh\u2069', zh:'全舒适 16 kWh'},
+  name:{fr:'Confort 16 kWh', en:'Comfort 16 kWh', ar:'الراحة \u206616 kWh\u2069', zh:'舒适 16 kWh'},
   hours:{fr:'3 h → 27 h', en:'3 h → 27 h', ar:'من 3h إلى 27h', zh:'3 小时 → 27 小时'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30 min', ar:'≈ 9h30', zh:'约 9 小时 30 分'},
@@ -141,7 +141,7 @@ const PRODUITS = [
          zh:['SAJ H2 6 kW 混合逆变器','SAJ B3 16 kWh 磷酸铁锂电池，单台整机','超过 15 kWh 的电池需安装在合适的房间']}},
 
  {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
-  name:{fr:'Simple 5 kWh', en:'Simple 5 kWh', ar:'البسيطة \u20665 kWh\u2069', zh:'简易 5 kWh'},
+  name:{fr:'Express 5 kWh', en:'Express 5 kWh', ar:'إكسبرس \u20665 kWh\u2069', zh:'快装 5 kWh'},
   hours:{fr:'1 h 30 → 27 h', en:'1.5 h → 27 h', ar:'من 1h30 إلى 27h', zh:'1 小时 30 分 → 27 小时'},
   range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من ⁦2,5 kW⁩ إلى ⁦150 W⁩', zh:'负载 2.5 kW 至 150 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
