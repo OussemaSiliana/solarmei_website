@@ -57,7 +57,7 @@ const MAT = [
   kit:{fr:'Maison 10 kWh (Solinteg)', en:'Home 10 kWh (Solinteg)', ar:'المنزل ⁦10 kWh⁩ (Solinteg)', zh:'住宅 10 kWh（Solinteg）'},
   s:[['cap',['10,36 kWh','10.36 kWh']],['use',['9,32 kWh','9.32 kWh']],['ext',['20,72 kWh','20.72 kWh']]]},
  {g:1, id:'marstek', brand:'Marstek', model:'Venus E 3.0', type:'prise', img:[], ns:true,
-  kit:{fr:'Batterie sur prise 5 kWh (en test)', en:'Plug-in battery 5 kWh (in testing)', ar:'بطارية على المقبس ⁦5 kWh⁩ (قيد التجربة)', zh:'插座式电池 5 kWh（测试中）'},
+  kit:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'بطارية على المقبس ⁦5 kWh⁩', zh:'插座式电池 5 kWh'},
   s:[['cap',['5,12 kWh','5.12 kWh']],['pow',['2,5 kW','2.5 kW']],['sw','≈ 15 ms'],['ext',['15,36 kWh','15.36 kWh']]]},
  {g:3, id:'kostal', brand:'KOSTAL', model:'PLENTICORE MP G3', type:'inv', img:[], ref:true,
   s:[['pow',['3 … 7 kW','3 … 7 kW']],['ip','IP65'],['temp','−20 … 60 °C'],['bat2','BYD HVS · HVM']]},

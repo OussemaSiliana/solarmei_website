@@ -36,7 +36,7 @@ function smRenderCalc(){
   out.innerHTML = PRODUITS.map(p => {
     const over = W > CALC_MAX[p.id], h = p.kwh * 0.81 * 1000 / W;
     const pct = over ? 0 : Math.max(4, Math.min(100, h / maxH * 100));
-    return '<div class="calc-row' + (over ? ' is-over' : '') + (p.vente ? '' : ' is-trial') + '">' +
+    return '<div class="calc-row' + (over ? ' is-over' : '') + '">' +
       '<span class="calc-name">' + esc(p.name[L]) + ' <small dir="ltr">' + esc(p.brand) + '</small></span>' +
       '<span class="calc-bar"><i style="inline-size:' + pct.toFixed(1) + '%"></i></span>' +
       '<b class="calc-h num">' + (over ? esc(T('calc.over')) : (L === 'zh' ? '约 ' : '≈ ') + esc(calcFmtH(h, L))) + '</b></div>';

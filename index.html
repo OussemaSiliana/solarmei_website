@@ -10,8 +10,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261205f">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -28,6 +28,7 @@
      <a href="#installateurs" data-i18n="nav.pro"></a>
      <a href="#partners" class="en-only" data-i18n="nav.partners">Partners</a>
      <a href="#mission" data-i18n="nav.about"></a>
+     <a href="#actu" data-i18n="nav.actu"></a>
      <div class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button><button data-lang="ar" lang="ar">العربية</button><button data-lang="zh" lang="zh-CN">中文</button></div>
      <a href="#cta" class="btn btn--primary btn--sm" data-i18n="nav.cta"></a>
    </nav>
@@ -42,6 +43,7 @@
 <section class="hero">
  <div class="wrap hero-grid">
    <div>
+     <a class="nw-pill" href="#actu"><b data-i18n="nw.pill.k"></b><span data-i18n="nw.pill"></span></a>
      <div class="eyebrow" data-i18n="hero.eyebrow"></div>
      <h1 class="h1-big"><span data-i18n="hero.t1"></span> <span class="h1-acc" data-i18n="hero.t2"></span></h1>
      <p class="sub" data-i18n="hero.sub"></p>
@@ -50,7 +52,7 @@
        <a href="#cta" class="btn btn--big btn--line"><span data-i18n="hero.go2"></span><i class="bar bar--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i></a>
      </div>
    </div>
-   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
+   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_jour.svg"><img src="images/schemas/00_hero_jour.svg" alt="" data-i18n-alt="hero.alt" width="600" height="440"></figure>
  </div>
 </section>
 
@@ -65,12 +67,91 @@
    <div class="pl-head"><div class="eyebrow" data-i18n="pl.e"></div><h2 class="choix-h" data-i18n="pl.t"></h2></div>
    <div class="pillars">
      <a class="pillar" href="#change"><b class="pl-n">01</b><span><b data-i18n="pl.1t"></b><small data-i18n="pl.1d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
-     <a class="pillar" href="#comprendre"><b class="pl-n">02</b><span><b data-i18n="pl.2t"></b><small data-i18n="pl.2d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+     <a class="pillar" href="#apport"><b class="pl-n">02</b><span><b data-i18n="pl.2t"></b><small data-i18n="pl.2d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
      <a class="pillar" href="#mission"><b class="pl-n">03</b><span><b data-i18n="pl.3t"></b><small data-i18n="pl.3d"></small></span><i class="bar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
    </div>
    <div class="choix-sol-h"><h2 class="choix-h" id="qkHead"></h2><a href="#catGrid" data-i18n="qk.more"></a></div>
    <div class="sols" id="qkSols"></div>
    <p class="qk-note" data-i18n="qk.note"></p>
+ </div>
+</section>
+
+<!-- 1 ter. Ce que la batterie apporte : deux services, trois cas (estimations) -->
+<section class="alt apport" id="apport">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="ap.e"></div>
+     <h2 data-i18n="ap.t"></h2>
+     <p class="lead" data-i18n="ap.lead"></p>
+   </div>
+   <div class="ap-two">
+     <article class="ap-b reveal">
+       <figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
+       <div class="ap-bt"><span class="ap-n">1</span><div><h3 data-i18n="ap.1t"></h3><p data-i18n="ap.1p"></p></div></div>
+     </article>
+     <article class="ap-b reveal">
+       <figure class="schema" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
+       <div class="ap-bt"><span class="ap-n">2</span><div><h3 data-i18n="ap.2t"></h3><p data-i18n="ap.2p"></p></div></div>
+     </article>
+   </div>
+   <div class="pf-head"><h3 data-i18n="pf.t"></h3><p data-i18n="pf.lead"></p></div>
+   <div class="pf-grid">
+     <article class="pf reveal">
+       <span class="pf-k" data-i18n="pf.1k"></span>
+       <h4 data-i18n="pf.1t"></h4>
+       <p class="pf-s" data-i18n="pf.1s"></p>
+       <div class="pf-big"><b data-i18n="pf.1v"></b><span data-i18n="pf.1vl"></span></div>
+       <p class="pf-p" data-i18n="pf.1p"></p>
+     </article>
+     <article class="pf reveal">
+       <span class="pf-k" data-i18n="pf.2k"></span>
+       <h4 data-i18n="pf.2t"></h4>
+       <p class="pf-s" data-i18n="pf.2s"></p>
+       <div class="pf-bars">
+         <p class="pf-cap" data-i18n="pf.cap"></p>
+         <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
+         <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vb"></b></div><i class="pf-tr pf-35" aria-hidden="true"></i></div>
+       </div>
+       <p class="pf-p" data-i18n="pf.2p"></p>
+     </article>
+     <article class="pf reveal">
+       <span class="pf-k" data-i18n="pf.3k"></span>
+       <h4 data-i18n="pf.3t"></h4>
+       <p class="pf-s" data-i18n="pf.3s"></p>
+       <div class="pf-bars">
+         <p class="pf-cap" data-i18n="pf.cap"></p>
+         <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
+         <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vc"></b></div><i class="pf-tr pf-40" aria-hidden="true"></i></div>
+       </div>
+       <p class="pf-p" data-i18n="pf.3p"></p>
+     </article>
+   </div>
+   <div class="pf-est">
+     <div class="pf-est-t"><span class="tag tag--est" data-i18n="tag.est"></span><h4 data-i18n="pf.est.t"></h4><p data-i18n="pf.est.p"></p><p data-i18n="pf.est.p2"></p></div>
+     <a class="btn btn--primary" href="#cta" data-i18n="pf.cta"></a>
+   </div>
+ </div>
+</section>
+
+<!-- 1 quater. Actualité : loi de finances 2027 (pas encore publiée) -->
+<section class="actu" id="actu">
+ <div class="wrap">
+   <div class="nw">
+     <div class="nw-main">
+       <div class="eyebrow" data-i18n="nw.e"></div>
+       <h2 data-i18n="nw.t"></h2>
+       <p class="lead" data-i18n="nw.p"></p>
+       <dl class="nw-list">
+         <div><dt data-i18n="nw.1t"></dt><dd data-i18n="nw.1p"></dd></div>
+         <div><dt data-i18n="nw.2t"></dt><dd data-i18n="nw.2p"></dd></div>
+         <div><dt data-i18n="nw.3t"></dt><dd data-i18n="nw.3p"></dd></div>
+         <div><dt data-i18n="nw.4t"></dt><dd data-i18n="nw.4p"></dd></div>
+       </dl>
+       <p class="nw-warn" data-i18n="nw.warn"></p>
+     </div>
+     <aside class="nw-us"><h4 data-i18n="nw.us.t"></h4><p data-i18n="nw.us.p"></p><a class="btn btn--teal btn--sm" href="#cta" data-i18n="nav.cta"></a></aside>
+   </div>
+   <p class="sources" data-i18n="nw.src"></p>
  </div>
 </section>
 
@@ -126,16 +207,12 @@
        <div class="txt"><span class="sch-n">3</span><h3 data-i18n="s03.t"></h3><p class="k" data-i18n="s03.k"></p><p data-i18n="s03.p"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">4</span><h3 data-i18n="s04.t"></h3><p class="k" data-i18n="s04.k"></p><p data-i18n="s04.p1"></p><p data-i18n="s04.p2"></p><p data-i18n="s04.p3"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s05.t"></h3><p class="k" data-i18n="s05.k"></p><p data-i18n="s05.p"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s06.t"></h3><p class="k" data-i18n="s06.k"></p><p data-i18n="s06.p1"></p><p data-i18n="s06.p2"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
+       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">8</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
+       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">9</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
+       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
    </div>
  </div>
 </section>
@@ -379,7 +456,7 @@
      <p class="lead" data-i18n="pt.lead">SolarMei brings home batteries and hybrid inverters to Tunisian households, fitted by ANME-approved installers, with equipment filed for STEG acceptance. We are talking to three kinds of partners.</p>
    </div>
    <div class="grid-3">
-     <div class="card reveal"><h4 data-i18n="pt.1.t">Funders</h4><p data-i18n="pt.1.p">Impact investors, development banks and climate funds: the first installations are planned for the first half of 2027, after STEG acceptance. Ask us for the plan and the figures.</p></div>
+     <div class="card reveal"><h4 data-i18n="pt.1.t">Funders</h4><p data-i18n="pt.1.p">Impact investors, development banks and climate funds: ask us for the plan and the figures.</p></div>
      <div class="card reveal"><h4 data-i18n="pt.2.t">Manufacturers</h4><p data-i18n="pt.2.p">Hybrid inverter and LFP battery makers ready to give a written warranty for Tunisia, in years and in cycles, and to file each model for STEG acceptance.</p></div>
      <div class="card reveal"><h4 data-i18n="pt.3.t">Businesses in Tunisia</h4><p data-i18n="pt.3.p">Shops, offices, clinics and workshops on a low-voltage supply that lose sales or stock during outages: we size a system with you.</p></div>
    </div>
@@ -500,10 +577,10 @@
  </div>
 </div>
 
-<script src="script.js"></script>
-<script src="catalogue.js"></script>
-<script src="calc.js"></script>
-<script src="analytics.js"></script>
-<script src="materiel.js"></script>
+<script src="script.js?v=20261205f"></script>
+<script src="catalogue.js?v=20261205f"></script>
+<script src="calc.js?v=20261205f"></script>
+<script src="analytics.js?v=20261205f"></script>
+<script src="materiel.js?v=20261205f"></script>
 </body>
 </html>

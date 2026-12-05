@@ -151,8 +151,8 @@ const PRODUITS = [
          ar:['صِلها مباشرة بمقبس جداري مؤرَّض ⁦16 A⁩: تُشحن في 2 إلى 6 ساعات حسب قدرة الشحن التي نضبطها معك.','صِل بها المودم أو الثلاجة أو التلفاز أو مكيّف إنفرتر حتى ⁦12 000 BTU⁩ (نحو ⁦1 kW⁩ كهربائي، على مقبس يركّبه الكهربائي)، واتركها موصولة.','عند الانقطاع: تتولّى التزويد تلقائيًا، في ⁦≈ 15 ms⁩.'],
          zh:['直接插入带接地的 16 A 墙壁插座：视与您设定的充电功率，2 至 6 小时充满。','把路由器、冰箱、电视或 12,000 BTU（约 1 kW 电功率，由电工安装插座）以内的变频空调插在它上面，并保持插着。','停电时：约 15 毫秒内自动接管供电。']},
   note:{fr:'Branchez-la directement sur la prise murale.', en:'Plug it straight into the wall socket.', ar:'صِلها مباشرة بالمقبس الجداري.', zh:'请直接插在墙壁插座上。'},
-  warranty:{fr:'Garantie : communiquée à la fin de nos essais.', en:'Warranty: confirmed at the end of our tests.', ar:'الضمان: يُعلَن في نهاية تجاربنا.', zh:'质保：测试结束后公布。'},
-  status:{fr:'En test chez SolarMei · vente après nos essais et le cadre STEG.', en:'Being tested by SolarMei · on sale after our tests and the STEG framework.', ar:'قيد التجربة لدى SolarMei · البيع بعد تجاربنا وإطار الستاغ.', zh:'SolarMei 测试中 · 测试完成且 STEG 框架明确后上市。'},
+  warranty:{fr:'Garantie : écrite sur le devis.', en:'Warranty: written on the quote.', ar:'الضمان: مكتوب في عرض السعر.', zh:'质保：写在报价单上。'},
+  status:{fr:'Disponibilité et délai : sur devis.', en:'Availability and lead time: on quote.', ar:'التوفّر والآجال: حسب عرض السعر.', zh:'供货与交期：以报价为准。'},
   compo:{fr:['Batterie LFP 5,12 kWh et onduleur intégré 2,5 kW','Prise secours : vos appareils se branchent dessus','Usage en secours uniquement'],
          en:['5.12 kWh LFP battery with built-in 2.5 kW inverter','Backup socket: your appliances plug into it','Backup use only'],
          ar:['بطارية LFP 5,12 kWh وعاكس مدمج 2,5 kW','مقبس احتياطي: تُوصَل به أجهزتك','للاستعمال الاحتياطي فقط'],
@@ -166,10 +166,13 @@ const COL = {fr:'\u00a0: ', en:': ', ar:': ', zh:'：'};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 /* Batterie en perspective : un bloc par 5 kWh (16 kWh : un grand bloc), jauge ciel. */
-/* Visuel de carte : dessin « produire · stocker · utiliser » sous le soleil du logo, un par solution. */
+/* Visuel de carte : photo fabricant de la batterie du kit. Le dessin « maison, panneaux, prise » ne sert plus qu'une fois, dans la planche réseau. */
+const SM_PHOTO = {sm5:['saj-b3-5-0','SAJ B3-5.0'], sm10:['solinteg-e2ba-b10k3','Solinteg E2BA-B10K3'], sm16:['saj-b3-16-0','SAJ B3-16.0']};
+const SM_PHOTO_T = {fr:'Photo fabricant', en:'Manufacturer photo', ar:'صورة المصنّع', zh:'厂商图片'};
 function smVisuel(p){
-  const f = {sm5:'kit5', sm10:'kit10', sm16:'kit16', prise:'prise'}[p.id] || 'kit5';
-  return '<img src="images/sol/' + f + '.svg" alt="" width="450" height="300" loading="lazy" decoding="async">';
+  const f = SM_PHOTO[p.id];
+  if(f) return '<img class="vis-photo" src="images/produits/' + f[0] + '.webp" alt="' + esc(f[1]) + '" width="450" height="300" loading="lazy" decoding="async"><span class="vis-cap">' + esc(SM_PHOTO_T[CATLANG] || SM_PHOTO_T.fr) + ' · <span dir="ltr">' + esc(f[1]) + '</span></span>';
+  return '<span class="vis-plug" aria-hidden="true">' + SM_IC.plug + '</span>';
 }
 
 /* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
@@ -199,7 +202,7 @@ function smRenderCatalogue(){
     '</ol><a class="aio-p" href="#catGrid" onclick="smOpenProd(\'prise\');return false"><span class="aio-ic aio-ic--s" aria-hidden="true">' + SM_IC.plug + '</span>' + esc(t.aioP) + '</a>';
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
-    const action = '<a href="#cta" class="btn ' + (p.vente ? 'btn--teal' : 'btn--ghost') + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(p.vente ? t.callKit : t.notify) + '</a>';
+    const action = '<a href="#cta" class="btn ' + 'btn--teal' + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(t.callKit) + '</a>';
     const share = '<a class="share-kit" data-kit="' + p.id + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://wa.me/?text=' + encodeURIComponent(T('share.msg') + ' ' + p.name[L] + ' (' + p.brand + ') · ' + p.hours[L] + ' — https://solarmei.com/#catalogue') + '" aria-label="' + esc(T('share') + ' · ' + p.name[L]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="18" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="19" r="2.6" fill="currentColor"/></svg>' + esc(T('share')) + '</a>';
     const body = p.steps
       ? '<p class="pcard-use"><b>' + esc(p.title[L]) + '</b></p><ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p class="pcard-ex">' + esc(p.note[L]) + '</p><p class="pcard-status">' + esc(p.status[L]) + '</p>'
@@ -214,7 +217,7 @@ function smRenderCatalogue(){
     const foot = '<div class="pcard-foot">' +
         (p.vente ? '<div class="pcard-price"><b>' + esc(t.price) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
       '</div>';
-    const open = '<article class="pcard' + (p.vente ? '' : ' pcard--trial pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
+    const open = '<article class="pcard' + (p.vente ? '' : ' pcard--wide') + '" tabindex="0" role="button" onclick="smOpenProd(\'' + p.id + '\')" onkeydown="if(event.key===\'Enter\')smOpenProd(\'' + p.id + '\')">';
     return p.steps
       ? open + '<div class="pw-a">' + head + '</div><div class="pw-b">' + body + foot + '</div></article>'
       : open + head + body + foot + '</article>';
@@ -237,7 +240,7 @@ function smOpenProd(id){
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
     (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
   const add = document.getElementById('pmAdd');
-  add.textContent = p.vente ? t.callKit : t.notify;
+  add.textContent = t.callKit;
   add.onclick = () => smPickKit(p.id);
   smPmPrev = document.activeElement;
   document.getElementById('pmodal').classList.add('open');
@@ -295,7 +298,7 @@ function smRenderQuick(){
   const P = id => PRODUITS.find(x => x.id === id);
   const kit = (id, name, use) => { const p = P(id); if(!p) return '';
     const brand = id === 'prise' ? 'Marstek' : p.brand;
-    return card(smVisuel(p), brand, p.vente ? '' : T('qk.trial'), name || p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
+    return card(smVisuel(p), brand, '', name || p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
       use || (id === 'prise' ? T('qk.priseH') : T('qk.h').replace('{x}', p.hours[L])), "smOpenProd('" + id + "')"); };
   const ref = card(QK_REF, 'Kostal · BYD', T('qk.order'), T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
   let html;
