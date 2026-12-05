@@ -64,7 +64,7 @@
   });
 }
   /* Un nombre et son unité ne se séparent pas en fin de ligne. */
-  function nb(v){ v = String(v).replace(/(\d) (kWh|kWc|kWp|kW|GWh|MWh|MW|GW|W|%|h|DT)(?![A-Za-z])/g, '$1\u00a0$2').replace(/(\d)[ \u202f](\d{3})(?!\d)/g, '$1\u00a0$2');
+  function nb(v){ v = String(v).replace(/(\d) (kWh|kWc|kWp|kW|GWh|MWh|MW|GW|W|%|h|DT|\$\/kWh)(?![A-Za-z])/g, '$1\u00a0$2').replace(/(\d)[ \u202f](\d{3})(?!\d)/g, '$1\u00a0$2');
     if(lang === 'fr') v = v.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
     return v; }
   window.smPage = function(cfg){

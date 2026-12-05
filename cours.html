@@ -45,7 +45,7 @@
       <div class="gr">
         <div class="card"><span class="u">kW</span><div><h3 data-t="g1t">La puissance · l'onduleur</h3><p data-t="g1p">Le robinet : ce qui peut tourner en même temps. Un onduleur de 5 kW alimente jusqu'à 5 kW d'appareils à la fois.</p></div></div>
         <div class="card"><span class="u">kWh</span><div><h3 data-t="g2t">L'énergie · la batterie</h3><p data-t="g2p">Le réservoir : combien de temps cela dure. Une batterie de 5 kWh donne 1 kW pendant environ 4 heures.</p></div></div>
-        <div class="card"><span class="u">kWc</span><div><h3 data-t="g3t">La puissance crête · les panneaux</h3><p data-t="g3p">Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an.</p></div></div>
+        <div class="card"><span class="u" data-t="u3">kWc</span><div><h3 data-t="g3t">La puissance crête · les panneaux</h3><p data-t="g3p">Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an.</p></div></div>
       </div>
       <div>
         <figure class="fig schema--large" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" loading="lazy"></figure>
@@ -107,9 +107,9 @@
   </section>
 </div></main>
 <footer><div class="wrap">
-  <span>© 2026 SolarMei</span>
+  <span dir="ltr">© 2026 SolarMei</span>
   <span class="links"><a id="fHome" href="index.html" data-t="home">Accueil</a><a href="privacy.html" data-t="privacy">Confidentialité</a><a href="terms.html" data-t="terms">Conditions</a><a href="mailto:contact@solarmei.com">contact@solarmei.com</a></span>
-  <span class="tagline" lang="en">Plug into the sun.</span>
+  <span class="tagline" lang="en" dir="ltr">Plug into the sun.</span>
 </div></footer>
 <script src="pages.js?v=20261206b"></script>
 <script>
@@ -119,7 +119,7 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   s1:'Trois grandeurs', s2:'La formule des heures de secours', s3:'La part couverte par le soleil', s4:'Sources',
   g1t:"La puissance · l'onduleur", g1p:"Le robinet : ce qui peut tourner en même temps. Un onduleur de 5 kW alimente jusqu'à 5 kW d'appareils à la fois.",
   g2t:"L'énergie · la batterie", g2p:'Le réservoir : combien de temps cela dure. Une batterie de 5 kWh donne 1 kW pendant environ 4 heures.',
-  g3t:'La puissance crête · les panneaux', g3p:'Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an (estimation).',
+  u3:'kWc', g3t:'La puissance crête · les panneaux', g3p:'Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an (estimation).',
   f1:'Figure 1. kW : le robinet. kWh : le réservoir.', f2:'Figure 2. On additionne ce qui marche en même temps.',
   fo:'heures = kWh × 0,81 ÷ kW', fo1:'kWh : la capacité de la batterie. kW : la puissance moyenne de ce qui reste allumé.',
   fo2:"0,81 : environ 90 % de la batterie est utilisable, et l'onduleur garde environ 10 % en transformant le courant. 0,9 × 0,9 = 0,81.",
@@ -140,20 +140,20 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   s1:'Three quantities', s2:'The backup-hours formula', s3:'The share covered by the sun', s4:'Sources',
   g1t:'Power · the inverter', g1p:'The tap: what can run at the same time. A 5 kW inverter powers up to 5 kW of appliances at once.',
   g2t:'Energy · the battery', g2p:'The tank: how long it lasts. A 5 kWh battery gives 1 kW for about 4 hours.',
-  g3t:'Peak power · the panels', g3p:'What the roof gives in full sun. In Tunisia, 1 kWp produces about 1,600 kWh a year (estimate).',
+  u3:'kWp', g3t:'Peak power · the panels', g3p:'What the roof gives in full sun. In Tunisia, 1 kWp produces about 1,600 kWh a year (estimate).',
   f1:'Figure 1. kW: the tap. kWh: the tank.', f2:'Figure 2. Add up what runs at the same time.',
   fo:'hours = kWh × 0.81 ÷ kW', fo1:'kWh: the capacity of the battery. kW: the average power of what stays on.',
   fo2:'0.81: about 90% of the battery is usable, and the inverter keeps about 10% when converting the current. 0.9 × 0.9 = 0.81.',
   fo3:'Example. 5 kWh × 0.81 ÷ 0.48 kW ≈ 8.4 hours. We round down to the quarter-hour: about 8 h 15 for the fridge, the lights, the router, the TV and a fan.',
   fo4:'The calculation starts from a full battery, with no sun. In very hot weather, with the A/C, allow about 20% less.',
-  p1:'With panels alone, the midday sun that is not used flows back to the grid. With a battery, it is used in the evening. Three orders of magnitude, as estimates:',
+  p1:'With panels alone, the midday sun that is not used flows back to the grid. With a battery, it is used in the evening. Three rough figures, as estimates:',
   th1:'Case', th2:'Equipment', th3:'Panels alone', th4:'With battery',
   c1a:'Plug-in battery, without panels', c1b:'5 kWh', c1d:'8 to 12 h of backup; the bill does not go down',
   c2a:'Average household, about 150 kWh a month', c2b:'5 kWh + about 1.5 kWp', c2c:'35–40%', c2d:'70–80%',
   c3a:'Villa with two A/C units, about 6,000 kWh a year', c3b:'16 kWh + about 5 kWp', c3c:'40–45%', c3d:'70–80%',
   hy:'Assumptions', hy1:'About 1,600 kWh produced per kWp per year.', hy2:'A reserve kept in the battery for outages.', hy3:'The losses of cloudy days.', hy4:'An hour-by-hour calculation over a typical year; we keep cautious ranges.',
   li:'Limit', li1:'The share covered by the sun is not the cut in your bill: that depends on your tariff and on STEG metering. Your roof, your habits and your appliances change the result.', li2:'We do the calculation with you, from your bills, before any order.',
-  so1:'STEG technical reference on low-voltage storage, July 2026 (exact date to be confirmed).', so2:"Manufacturers' data sheets, by model reference, attached to the quote.", so3:'2027 Finance Act: text adopted in early December 2026; the final conditions are those of the text published in the Official Gazette.',
+  so1:'STEG technical reference on low-voltage storage, July 2026 (exact date to be confirmed).', so2:"Manufacturers' datasheets, by model reference, attached to the quote.", so3:'2027 Finance Act: text adopted in early December 2026; the final conditions are those of the text published in the Official Gazette.',
   cta:'Do the calculation with us', bd:'The same thing as a comic',
   back:'← Back to the site', home:'Home', privacy:'Privacy', terms:'Terms', langs:'Language'},
  ar:{doc:'SolarMei · الدرس: ثلاثة مقادير ومعادلة واحدة', desc:'درس الطاقة الشمسية في المنزل: ⁦kW⁩ و⁦kWh⁩ و⁦kWc⁩، ومعادلة ساعات التشغيل الاحتياطي، وحصّة الاستهلاك التي تغطّيها الشمس. للتحقّق من أرقامنا.',
@@ -161,19 +161,19 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   s1:'ثلاثة مقادير', s2:'معادلة ساعات التشغيل الاحتياطي', s3:'الحصّة التي تغطّيها الشمس', s4:'المصادر',
   g1t:'القدرة · العاكس', g1p:'الصنبور: ما يمكن تشغيله في الوقت نفسه. عاكس بقدرة ⁦5 kW⁩ يغذّي أجهزة مجموعها حتى ⁦5 kW⁩ معًا.',
   g2t:'الطاقة · البطارية', g2p:'الخزّان: كم يدوم التشغيل. بطارية بسعة ⁦5 kWh⁩ تعطي ⁦1 kW⁩ لنحو 4 ساعات.',
-  g3t:'القدرة القصوى · الألواح', g3p:'ما يعطيه السطح تحت شمس ساطعة. في تونس، ينتج ⁦1 kWc⁩ نحو ⁦1600 kWh⁩ في السنة (تقدير).',
+  u3:'kWc', g3t:'القدرة القصوى · الألواح', g3p:'ما يعطيه السطح تحت شمس ساطعة. في تونس، ينتج ⁦1 kWc⁩ نحو ⁦1600 kWh⁩ في السنة (تقدير).',
   f1:'الشكل 1. ⁦kW⁩: الصنبور. ⁦kWh⁩: الخزّان.', f2:'الشكل 2. نجمع ما يشتغل في الوقت نفسه.',
   fo:'h = kWh × 0,81 ÷ kW', fo1:'⁦kWh⁩: سعة البطارية. ⁦kW⁩: متوسط قدرة ما يبقى مشتغلًا. ⁦h⁩: عدد الساعات.',
-  fo2:'0,81: نحو 90 % من البطارية قابل للاستعمال، ويأخذ العاكس نحو 10 % عند تحويل التيار. ⁦0,9 × 0,9 = 0,81⁩.',
+  fo2:'0,81: نحو ⁦90 %⁩ من البطارية قابل للاستعمال، ويأخذ العاكس نحو ⁦10 %⁩ عند تحويل التيار. ⁦0,9 × 0,9 = 0,81⁩.',
   fo3:'مثال. ⁦5 kWh × 0,81 ÷ 0,48 kW ≈ 8,4⁩ ساعات. نقرّب إلى ربع الساعة الأدنى: نحو 8 ساعات وربع للثلاجة والمصابيح والمودم والتلفاز ومروحة.',
-  fo4:'يُحسب ذلك ببطارية مشحونة بالكامل ودون شمس. في الحرّ الشديد ومع المكيّف، توقّع مدة أقل بنحو 20 %.',
+  fo4:'يُحسب ذلك ببطارية مشحونة بالكامل ودون شمس. في الحرّ الشديد ومع المكيّف، توقّع مدة أقل بنحو ⁦20 %⁩.',
   p1:'بالألواح وحدها، شمس الظهيرة التي لا تُستهلك تعود إلى الشبكة. ومع البطارية، تُستعمل في المساء. ثلاثة أرقام تقريبية:',
   th1:'الحالة', th2:'التجهيز', th3:'الألواح وحدها', th4:'مع البطارية',
   c1a:'بطارية على المقبس، دون ألواح', c1b:'⁦5 kWh⁩', c1d:'8 إلى 12 ساعة من التشغيل الاحتياطي؛ والفاتورة لا تنخفض',
-  c2a:'أسرة متوسطة، نحو ⁦150 kWh⁩ في الشهر', c2b:'⁦5 kWh⁩ مع نحو ⁦1,5 kWc⁩', c2c:'35 إلى 40 %', c2d:'70 إلى 80 %',
-  c3a:'فيلا بمكيّفين، نحو ⁦6000 kWh⁩ في السنة', c3b:'⁦16 kWh⁩ مع نحو ⁦5 kWc⁩', c3c:'40 إلى 45 %', c3d:'70 إلى 80 %',
+  c2a:'أسرة متوسطة، نحو ⁦150 kWh⁩ في الشهر', c2b:'⁦5 kWh⁩ مع نحو ⁦1,5 kWc⁩', c2c:'35 إلى ⁦40 %⁩', c2d:'70 إلى ⁦80 %⁩',
+  c3a:'فيلا بمكيّفين، نحو ⁦6000 kWh⁩ في السنة', c3b:'⁦16 kWh⁩ مع نحو ⁦5 kWc⁩', c3c:'40 إلى ⁦45 %⁩', c3d:'70 إلى ⁦80 %⁩',
   hy:'الفرضيات', hy1:'إنتاج نحو ⁦1600 kWh⁩ لكل ⁦kWc⁩ في السنة.', hy2:'احتياطي يبقى في البطارية للانقطاعات.', hy3:'خسائر الأيام الغائمة.', hy4:'حساب ساعة بساعة على سنة نموذجية؛ ونعتمد تقديرات حذرة.',
-  li:'حدود الحساب', li1:'الحصّة التي تغطّيها الشمس ليست هي انخفاض الفاتورة: فهذا الانخفاض يتوقّف على تعريفتك وعلى طريقة احتساب الستاغ. سقفك وعاداتك وأجهزتك تغيّر النتيجة.', li2:'نحسب حالتك معك، انطلاقًا من فواتيرك، قبل أي طلب شراء.',
+  li:'حدود الحساب', li1:'الحصّة التي تغطّيها الشمس ليست هي انخفاض الفاتورة: فهذا الانخفاض يتوقّف على تعريفتك وعلى طريقة احتساب الستاغ. سطحك وعاداتك وأجهزتك تغيّر النتيجة.', li2:'نحسب حالتك معك، انطلاقًا من فواتيرك، قبل أي طلب شراء.',
   so1:'المرجع الفني للستاغ حول التخزين في الجهد المنخفض، جويلية 2026 (التاريخ الدقيق قيد التحقّق).', so2:'البطاقات التقنية للمصنّعين، حسب المرجع، مرفقة بعرض السعر.', so3:'قانون المالية 2027: نص صودق عليه مطلع ديسمبر 2026؛ والشروط النهائية هي التي ترد في النص المنشور في الرائد الرسمي.',
   cta:'لنحسب حالتك معًا', bd:'الشيء نفسه في قصة مصوّرة',
   back:'→ العودة إلى الموقع', home:'الرئيسية', privacy:'الخصوصية', terms:'الشروط', langs:'اللغة'},
@@ -182,13 +182,13 @@ smPage({file:'cours.html', back:'#comprendre', T:{
   s1:'三个物理量', s2:'备用时长公式', s3:'阳光承担的比例', s4:'资料来源',
   g1t:'功率 · 逆变器', g1p:'水龙头：能同时运行多少电器。5 kW 的逆变器最多可同时带动 5 kW 的电器。',
   g2t:'能量 · 电池', g2p:'水箱：能用多久。5 kWh 的电池可以 1 kW 的功率供电约 4 小时。',
-  g3t:'峰值功率 · 光伏板', g3p:'屋顶在强烈日照下的输出。在突尼斯，1 kWp 每年发电约 1,600 kWh（估算）。',
+  u3:'kWp', g3t:'峰值功率 · 光伏板', g3p:'屋顶在强烈日照下的输出。在突尼斯，1 kWp 每年发电约 1,600 kWh（估算）。',
   f1:'图 1. kW：水龙头。kWh：水箱。', f2:'图 2. 把同时运行的电器功率相加。',
   fo:'小时 = kWh × 0.81 ÷ kW', fo1:'kWh：电池容量。kW：保持运行的电器的平均功率。',
   fo2:'0.81：电池约 90% 的电量可用，逆变器转换电流时约损耗 10%。0.9 × 0.9 = 0.81。',
   fo3:'示例：5 kWh × 0.81 ÷ 0.48 kW ≈ 8.4 小时。我们向下取整到一刻钟：冰箱、照明、路由器、电视和一台风扇约可用 8 小时 15 分。',
   fo4:'计算以电池充满、无日照为前提。天气炎热并开空调时，请按减少约 20% 估算。',
-  p1:'只装光伏板时，中午没用完的电会流回电网。装了电池，这些电留到晚上用。以下是三个量级的估算：',
+  p1:'只装光伏板时，中午没用完的电会流回电网。装了电池，这些电留到晚上用。以下是三种情况的粗略估算：',
   th1:'情况', th2:'设备', th3:'只有光伏板', th4:'有电池',
   c1a:'插座式电池，不装光伏板', c1b:'5 kWh', c1d:'备用 8 至 12 小时；电费不会降低',
   c2a:'普通家庭，每月约 150 kWh', c2b:'5 kWh + 约 1.5 kWp', c2c:'35% 至 40%', c2d:'70% 至 80%',

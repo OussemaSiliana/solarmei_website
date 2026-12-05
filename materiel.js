@@ -17,7 +17,7 @@ const MAT_L = {
   inv:'Hybrid inverter', bat:'LFP battery', prise:'Plug-in battery', kit:'Inverter + battery kit', micro:'Hybrid micro-inverter',
   pow:'Power', cap:'Capacity', use:'Usable', sw:'Switch-over on outage', cyc:'Cycles', ip:'Protection', temp:'Temperatures', ext:'Expandable to', peak:'Peak',
   kitLbl:'Kit', more:'See the figures', less:'Less',
-  g3:'Référence range · to order', g3n:'After our Accès products, chosen on study, quality and price: a leading European brand, for those who ask. Not yet STEG-accepted; price and lead time on the quote.',
+  g3:'Reference range · to order', g3n:'After our Accès products, chosen on study, quality and price: a leading European brand, for those who ask. Not yet STEG-accepted; price and lead time on the quote.',
   refNote:'Datasheet and certificates to be received from the manufacturer. Backup of the chosen circuits through an optional switch box: switch-over in a few seconds.', bat2:'Battery', bydTxt:'BYD Battery-Box HVS or HVM (LFP)'},
  ar:{eyebrow:'المعدّات', title:'الأجهزة، بطاقةً بطاقة.', lead:'أرقام مأخوذة من البطاقات التقنية للمصنّعين. الصور من المصنّعين، للتوضيح فقط.',
   g1:'ضمن مجموعة Accès', g2:'قيد الدراسة لدى SolarMei', g2n:'غير معروضة بعد: نقارن الموثوقية والشهادات وخدمة ما بعد البيع قبل اعتمادها.',
