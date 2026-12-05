@@ -22,6 +22,9 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+/* Fenêtre ouverte : la page derrière ne défile pas. */
+html.sm-lock,html.sm-lock body{overflow:hidden}
 body{font-family:'Inter',system-ui,-apple-system,'Segoe UI','Noto Sans Arabic','Noto Sans',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
 img,svg{max-width:100%}
 a{color:inherit;text-decoration:none}
@@ -245,7 +248,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.9);backdrop
 /* téléphone : drapeau + indicatif */
 .tel{display:flex;gap:.5rem;direction:ltr}
 .tel-cc{position:relative;flex:none;display:flex;align-items:center;gap:.35rem;padding:0 .75rem;border-radius:12px;font-weight:700;white-space:nowrap;min-width:6.4rem;justify-content:center}
-.tel-cc .flag{font-size:1.25rem;line-height:1}
+.tel-cc .flag{font-size:.875rem;font-weight:800;letter-spacing:.04em;line-height:1}
 .tel-cc .chev{font-size:.875rem;opacity:.75}
 .tel-cc select{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;font-size:1rem}
 .tel input{flex:1;min-width:0}
@@ -281,9 +284,11 @@ footer{background:var(--cream2);border-top:1px solid var(--line);padding:3rem 0 
 [dir="rtl"] .tel{flex-direction:row}
 
 /* écrans moyens */
-@media(max-width:1180px){
+@media(max-width:1399px){
  .nav-links{display:none} .burger{display:block;margin-inline-start:auto} .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;padding:1rem 1.4rem 1.4rem;border-bottom:1px solid var(--line);gap:.9rem;box-shadow:var(--shadow)}
  .nav-links.open>a{font-size:1.05rem}
+}
+@media(max-width:1180px){
  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:960px){
@@ -512,7 +517,7 @@ footer::before{
 .calc-row.is-over .calc-h{color:var(--muted);font-weight:600;font-size:.85rem;white-space:normal}
 .calc-note,.calc-none{font-size:.88rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.calc-bar i{transition:none}}
-@media (max-width:900px){.calc-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.calc-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.calc-row{grid-template-columns:1fr auto}.calc-bar{grid-column:1/-1;grid-row:2}}
 /* ===== Partage d'un kit ===== */
 .pcard-acts{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
@@ -666,7 +671,7 @@ footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;ba
 .step-n,.lang button.on{background:var(--logo-d)}
 .lang button{white-space:nowrap;min-height:36px}
 .burger{min-width:44px;min-height:44px;place-items:center}
-@media (max-width:1180px){.burger{display:grid}}
+@media (max-width:1399px){.burger{display:grid}}
 .share-kit,.btn--sm{min-height:44px}
 .site-footer a,footer a{display:inline-block;padding-block:.35rem}
 html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
@@ -746,7 +751,7 @@ header{background:rgba(255,255,255,.94)}
 .btn--primary:hover{background:var(--logo-d)}
 .h1-big{text-transform:uppercase;font-weight:900;letter-spacing:-.02em;line-height:1}
 .h1-acc{color:var(--logo)}
-[lang="ar"] .h1-big,[lang="zh-CN"] .h1-big,[lang="zh"] .h1-big{text-transform:none}
+:lang(ar) .h1-big,[lang="zh-CN"] .h1-big,[lang="zh"] .h1-big{text-transform:none}
 .btn--big{display:inline-flex;align-items:stretch;gap:0;padding:0;min-height:58px;border-radius:14px;overflow:hidden;font-size:1.08rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;white-space:normal;text-align:start}
 .btn--big>span{display:flex;align-items:center;padding:.7rem 1.3rem;flex:1}
 .btn--big .bar{display:flex;align-items:center;justify-content:center;width:58px;flex:none;background:rgba(0,0,0,.16);transition:transform .15s}
@@ -757,7 +762,7 @@ header{background:rgba(255,255,255,.94)}
 .btn--line{background:#fff;color:var(--logo-d);border:2px solid var(--logo)}
 .btn--line .bar--sun{background:var(--logo-sun);color:var(--ink)}
 .btn--line:hover{background:var(--logo-l)}
-[lang="ar"] .btn--big,[lang="zh-CN"] .btn--big{text-transform:none}
+:lang(ar) .btn--big,[lang="zh-CN"] .btn--big{text-transform:none}
 @media (max-width:700px){.hero-cta{flex-direction:column}.hero-cta .btn--big{width:100%}}
 /* bascule de public, collée sous l'en-tête */
 .aud-bar{position:sticky;top:var(--hdr,72px);z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-block:1px solid #E6EEED;padding:.6rem 0}
@@ -885,7 +890,7 @@ section,.alt,.apport,.actu,.choix,.hero,.cat,.mat{background:#fff}
 section+section{border-top:var(--bd)}
 h1,h2,h3,.h1-big{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink)}
 h2{line-height:1.08}h3{line-height:1.15}
-[lang="ar"] h1,[lang="ar"] h2,[lang="ar"] h3,[lang="zh-CN"] h1,[lang="zh-CN"] h2,[lang="zh-CN"] h3{font-family:inherit;text-transform:none;letter-spacing:0}
+:lang(ar) h1,:lang(ar) h2,:lang(ar) h3,[lang="zh-CN"] h1,[lang="zh-CN"] h2,[lang="zh-CN"] h3{font-family:inherit;text-transform:none;letter-spacing:0}
 .h1-acc{color:var(--teal)}
 .eyebrow{color:var(--copper);letter-spacing:.1em}
 .lead,.note{color:var(--muted)}
@@ -904,7 +909,7 @@ header{background:#fff;border-bottom:var(--bd);box-shadow:none;backdrop-filter:n
 .btn{border-radius:6px;border:var(--bd);box-shadow:var(--bd-sh-s);font-weight:800;text-transform:uppercase;letter-spacing:.03em;transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #111111}
 .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #111111}
-[lang="ar"] .btn,[lang="zh-CN"] .btn{text-transform:none;letter-spacing:0}
+:lang(ar) .btn,[lang="zh-CN"] .btn{text-transform:none;letter-spacing:0}
 .btn--primary,.btn--primary:hover,.btn--teal,.btn--teal:hover{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:var(--bd-sh-s)}
 .btn--primary:hover,.btn--teal:hover{background:#000;box-shadow:6px 6px 0 var(--logo-sun)}
 .btn--primary,.btn--teal{box-shadow:4px 4px 0 var(--logo-sun)}
@@ -999,3 +1004,64 @@ footer{border-top:var(--bd);background:#fff}
 .wa-btn svg{background:var(--logo-l);color:var(--logo-d)}
 .wa-btn:hover{background:var(--logo-l);border-color:#111111}
 .wa-btn:hover svg{background:#fff}
+
+/* 06/12/2026 : schémas lisibles, texte de 14 px au moins. Ordinateur : dessin large à sa taille d'origine. Téléphone : dessin redessiné en colonne. */
+.schema.schema--large{display:block}
+.schema.schema--tel{display:none}
+@media (max-width:760px){.schema.schema--large{display:none}.schema.schema--tel{display:block;overflow:visible}.schema--tel svg,.schema--tel img{min-width:0;width:100%;max-width:440px;margin:0 auto}}
+@media (max-width:1180px){.schema--reseau.schema--large{display:none}.schema--reseau.schema--tel{display:block}}
+@media (min-width:761px){
+  .sch .schema--large,.ap-b .schema--large{width:100%;max-width:712px}
+  .sch{grid-template-columns:1fr;justify-items:center}
+  .sch:nth-child(even) .schema{order:0}
+  .ap-two{grid-template-columns:1fr}
+  .ap-b .schema--large{flex:none;align-self:center}
+}
+@media (min-width:1200px){
+  .sch{grid-template-columns:712px minmax(0,1fr);justify-items:stretch}
+  .sch:nth-child(even) .schema{order:2}
+  .ap-b{flex-direction:row;align-items:center}
+  .ap-b .schema--large{flex:0 0 712px;border-bottom:0;align-self:center}
+  .ap-bt{flex:1;min-width:0}
+}
+@media (min-width:1200px){.sch:nth-child(even){grid-template-columns:minmax(0,1fr) 712px}}
+
+.bd-link{display:flex;flex-wrap:wrap;gap:.8rem}
+.nw-more{margin-top:1.4rem}
+@media (max-width:1180px){.schema--reseau.schema--tel svg,.schema--reseau.schema--tel img{width:100%;max-width:440px;margin:0 auto;display:block}}
+/* Très petits écrans (moins de 360 px) : les dessins prennent toute la largeur pour garder un texte de 14 px. */
+@media (max-width:359px){
+  .hero .hero-vis{margin-inline:-10px;box-shadow:4px 4px 0 #111111}
+  .schema.schema--tel{margin-inline:-12px}
+}
+/* Texte de page : 14 px au moins partout (étiquettes de marque, onglets, légendes de photo, watts du calculateur). */
+.mat-type,.mat-photo,.sol-brand,.sol-tag,.aud button,.calc-app small,.calc-name small,.mat-ns,.wp-g,.vis-cap,.vis-cap span,.pcard-aio,.sol-h,.dur-how p,.dur-note,.ft-stats,.aio-i small{font-size:.875rem !important}
+/* Informations en cours de vérification auprès de leur source. */
+.tag--tbc{background:#fff;color:var(--copper-d,#7A2A0C);border:2px dashed currentColor}
+.nw-tbc{margin:.2rem 0 1rem}
+.sm-unit{text-transform:none}
+.nw-more .btn{white-space:normal;text-align:center;max-width:100%}
+
+/* La barre du haut a besoin de plus de largeur que le contenu : environ 1 250 px en français. */
+header .wrap{max-width:1400px}
+/* Entre 961 et 1199 px, le cadre du formulaire est étroit : une colonne, pour que le numéro de téléphone s'affiche en entier. */
+@media (min-width:961px) and (max-width:1199px){.devis{grid-template-columns:1fr}}
+/* Chinois : les durées longues passent à la ligne dans les cartes du catalogue. */
+html[lang="zh-CN"] .pcard-pow,html[lang="zh-CN"] .pcard-pow .num{white-space:normal}
+
+/* Pied de page aligné ; bouton WhatsApp masqué hors d'atteinte du clavier. */
+.foot-bottom{align-items:center}
+.wa-float.is-hidden{visibility:hidden}
+/* Calculateur : la carte et ses lignes rétrécissent avec l'écran. */
+.calc-card,.calc-out{grid-template-columns:minmax(0,1fr)}
+/* Téléphone : « Ce que je reçois » en fiches, le libellé au-dessus de sa valeur. */
+@media (max-width:480px){.tbl--2,.tbl--2 thead,.tbl--2 tbody,.tbl--2 tr,.tbl--2 th,.tbl--2 td{display:block;width:auto!important}.tbl--2 td:first-child{padding-bottom:.1rem;border-bottom:0}.tbl--2 td+td{padding-top:0}}
+/* Téléphone : onglets de public sans capitales pour tenir en entier ; fiche produit, durée sur deux lignes si besoin. */
+@media (max-width:560px){.aud button{text-transform:none;letter-spacing:0;line-height:1.15;white-space:normal}}
+@media (max-width:480px){.pm-power b{white-space:normal;font-size:1.9rem}.pm-power b .num{white-space:normal}}
+.tbl--2 td+td{border-top:0}
+/* Arabe : interligne des grands titres. */
+:lang(ar) h1,:lang(ar) h2,:lang(ar) .h1-big{line-height:1.35}
+/* Menu téléphone : cibles tactiles de 44 px. */
+.nav-links.open>a{display:flex;align-items:center;min-height:44px;width:100%}
+.nav-links.open .lang button{min-height:44px}

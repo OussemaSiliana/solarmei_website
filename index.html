@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SolarMei · Ingénierie solaire en Tunisie — Le soleil, jour et nuit</title>
+<title>SolarMei · Ingénierie solaire en Tunisie — Batteries et onduleurs pour la maison</title>
 <meta name="description" content="Le secours solaire en Tunisie : solutions batterie et onduleur conçues par des ingénieurs, de 1 h 30 à 27 h de secours. Matériel, étude, dossier STEG ; pose par un installateur agréé.">
 <meta name="theme-color" content="#2F8784">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261205f">
+<link rel="stylesheet" href="styles.css?v=20261206b">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -86,11 +86,11 @@
    </div>
    <div class="ap-two">
      <article class="ap-b reveal">
-       <figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
+       <figure class="schema schema--large" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/06_coupure_tel.svg"><img src="images/schemas/06_coupure_tel.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
        <div class="ap-bt"><span class="ap-n">1</span><div><h3 data-i18n="ap.1t"></h3><p data-i18n="ap.1p"></p></div></div>
      </article>
      <article class="ap-b reveal">
-       <figure class="schema" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
+       <figure class="schema schema--large" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/05_journee_tel.svg"><img src="images/schemas/05_journee_tel.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
        <div class="ap-bt"><span class="ap-n">2</span><div><h3 data-i18n="ap.2t"></h3><p data-i18n="ap.2p"></p></div></div>
      </article>
    </div>
@@ -141,6 +141,7 @@
        <div class="eyebrow" data-i18n="nw.e"></div>
        <h2 data-i18n="nw.t"></h2>
        <p class="lead" data-i18n="nw.p"></p>
+       <p class="nw-tbc"><span class="tag tag--tbc" data-i18n="tag.tbc"></span></p>
        <dl class="nw-list">
          <div><dt data-i18n="nw.1t"></dt><dd data-i18n="nw.1p"></dd></div>
          <div><dt data-i18n="nw.2t"></dt><dd data-i18n="nw.2p"></dd></div>
@@ -151,6 +152,7 @@
      </div>
      <aside class="nw-us"><h4 data-i18n="nw.us.t"></h4><p data-i18n="nw.us.p"></p><a class="btn btn--teal btn--sm" href="#cta" data-i18n="nav.cta"></a></aside>
    </div>
+   <p class="nw-more"><a class="btn btn--ghost btn--sm" id="acLink" href="actualites.html"><span data-i18n="nw.all"></span></a></p>
    <p class="sources" data-i18n="nw.src"></p>
  </div>
 </section>
@@ -190,7 +192,7 @@
      <div class="eyebrow" data-i18n="how.eyebrow"></div>
      <h2 data-i18n="how.title"></h2>
      <p class="lead" data-i18n="how.lead"></p>
-     <p class="bd-link"><a class="btn btn--ghost btn--sm" id="bdLink" href="bd.html"><span data-i18n="bd.link"></span></a></p>
+     <p class="bd-link"><a class="btn btn--ghost btn--sm" id="bdLink" href="bd.html"><span data-i18n="bd.link"></span></a> <a class="btn btn--ghost btn--sm" id="coLink" href="cours.html"><span data-i18n="co.link"></span></a></p>
    </div>
    <img class="sm-frise" src="images/logo/morph.svg" alt="" aria-hidden="true" width="600" height="160">
    <div class="moments">
@@ -199,19 +201,19 @@
      <div class="moment reveal"><h4 data-i18n="how.m3.t"></h4><p data-i18n="how.m3.p"></p></div>
    </div>
    <div class="sch-list">
-     <article class="sch"><figure class="schema" data-schema="images/schemas/01_personnages.svg"><img src="images/schemas/01_personnages.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/01_personnages.svg"><img src="images/schemas/01_personnages.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/01_personnages_tel.svg"><img src="images/schemas/01_personnages_tel.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">1</span><h3 data-i18n="s01.t"></h3><p class="k" data-i18n="s01.k"></p><p data-i18n="s01.p"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/02_soleil_electrons.svg"><img src="images/schemas/02_soleil_electrons.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/02_soleil_electrons.svg"><img src="images/schemas/02_soleil_electrons.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/02_soleil_electrons_tel.svg"><img src="images/schemas/02_soleil_electrons_tel.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">2</span><h3 data-i18n="s02.t"></h3><p class="k" data-i18n="s02.k"></p><p data-i18n="s02.p"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/03_courant_riviere.svg"><img src="images/schemas/03_courant_riviere.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/03_courant_riviere.svg"><img src="images/schemas/03_courant_riviere.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/03_courant_riviere_tel.svg"><img src="images/schemas/03_courant_riviere_tel.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">3</span><h3 data-i18n="s03.t"></h3><p class="k" data-i18n="s03.k"></p><p data-i18n="s03.p"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/04_kW_ou_kWh_tel.svg"><img src="images/schemas/04_kW_ou_kWh_tel.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">4</span><h3 data-i18n="s04.t"></h3><p class="k" data-i18n="s04.k"></p><p data-i18n="s04.p1"></p><p data-i18n="s04.p2"></p><p data-i18n="s04.p3"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/07_combien_de_temps_tel.svg"><img src="images/schemas/07_combien_de_temps_tel.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/08_prise_ou_hybride_tel.svg"><img src="images/schemas/08_prise_ou_hybride_tel.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
+     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/09_hiver_tel.svg"><img src="images/schemas/09_hiver_tel.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
    </div>
  </div>
@@ -227,12 +229,12 @@
      <p class="lead" data-i18n="why.lead"></p>
    </div>
    <div class="grid-3">
-     <div class="card card--teal reveal"><h4 data-i18n="why.1.t"></h4><p data-i18n="why.1.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.2.t"></h4><p data-i18n="why.2.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.1.t"></h4><p data-i18n="why.1.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.2.t"></h4><p data-i18n="why.2.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
      <div class="card card--copper reveal"><h4 data-i18n="why.3.t"></h4><p data-i18n="why.3.p"></p><span class="tag tag--est" data-i18n="tag.est"></span></div>
      <div class="card card--copper reveal"><h4 data-i18n="why.4.t"></h4><p data-i18n="why.4.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.5.t"></h4><p data-i18n="why.5.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.6.t"></h4><p data-i18n="why.6.p"></p><span class="tag tag--src" data-i18n="tag.src"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.5.t"></h4><p data-i18n="why.5.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
+     <div class="card card--teal reveal"><h4 data-i18n="why.6.t"></h4><p data-i18n="why.6.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
    </div>
    <p class="sources" data-i18n="why.src"></p>
  </div>
@@ -406,7 +408,7 @@
      <div class="eyebrow" data-i18n="ru.eyebrow"></div>
      <h2 data-i18n="ru.title"></h2>
    </div>
-   <figure class="schema rules-top" data-schema="images/schemas/10_regles_or.svg"><img src="images/schemas/10_regles_or.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure>
+   <figure class="schema rules-top schema--large" data-schema="images/schemas/10_regles_or.svg"><img src="images/schemas/10_regles_or.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure><figure class="schema rules-top schema--tel" data-schema="images/schemas/10_regles_or_tel.svg"><img src="images/schemas/10_regles_or_tel.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure>
    <div class="rules">
      <div class="rule reveal"><h4 data-i18n="ru.1.t"></h4><p data-i18n="ru.1.p"></p></div>
      <div class="rule reveal"><h4 data-i18n="ru.2.t"></h4><p data-i18n="ru.2.p"></p></div>
@@ -506,11 +508,11 @@
        <h2 data-i18n="cta.title"></h2>
        <p data-i18n="cta.p1"></p>
        <p data-i18n="cta.p2"></p>
-       <a class="wa wa-btn" href="https://wa.me/33635321561" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="wa.btn"></span><span class="wa-num" dir="ltr">+33 6 35 32 15 61</span></a>
+       <a class="wa wa-btn" href="https://wa.me/33635321561" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="wa.btn"></span><span class="wa-num" dir="ltr">+33 6 35 32 15 61</span></a>
        <a class="mail" href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
        <p class="who-sells" data-i18n="cta.who"></p>
      </div>
-     <form class="devis" id="devis" onsubmit="smDevis(event)">
+     <form class="devis ph-no-capture" id="devis" onsubmit="smDevis(event)">
        <div class="full kitpick" id="kitPick" hidden><span data-i18n="f.kit"></span> <b></b><button type="button" class="kit-x" onclick="smClearKit()" data-i18n-aria="f.kitX">&times;</button></div>
        <input type="hidden" name="kit" id="d-kit">
        <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="given-name"></div>
@@ -552,7 +554,7 @@
        <a href="#mission" data-i18n="nav.about"></a><a href="#installateurs" data-i18n="nav.pro"></a><a href="#faq" data-i18n="nav.faq"></a>
      </div>
      <div><h5 data-i18n="ft.h3"></h5>
-       <a class="wa" href="https://wa.me/33635321561" target="_blank" rel="noopener" dir="ltr">WhatsApp +33 6 35 32 15 61</a>
+       <a class="wa" href="https://wa.me/33635321561" target="_blank" rel="noopener" dir="ltr">WhatsApp +33 6 35 32 15 61</a>
        <a href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
        <a href="#cta" data-i18n="nav.cta"></a>
      </div>
@@ -577,10 +579,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261205f"></script>
-<script src="catalogue.js?v=20261205f"></script>
-<script src="calc.js?v=20261205f"></script>
-<script src="analytics.js?v=20261205f"></script>
-<script src="materiel.js?v=20261205f"></script>
+<script src="script.js?v=20261206b"></script>
+<script src="catalogue.js?v=20261206b"></script>
+<script src="calc.js?v=20261206b"></script>
+<script src="analytics.js?v=20261206b"></script>
+<script src="materiel.js?v=20261206b"></script>
 </body>
 </html>

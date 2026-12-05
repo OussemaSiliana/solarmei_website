@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Une rue dans le noir pendant la coupure ; une seule maison reste éclairée grâce à sa batterie" data-aria-en="A street in the dark during the outage; one house stays lit thanks to its battery" data-aria-ar="شارع مظلم أثناء انقطاع الكهرباء؛ منزل واحد فقط يبقى مضاءً بفضل بطاريته" data-aria-zh="停电时整条街一片漆黑；只有一栋房子因为有电池而灯火通明" style="border-radius:18px">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Une rue dans le noir pendant la coupure ; une seule maison reste éclairée grâce à sa batterie" data-aria-en="A street in the dark during the outage; one house stays lit thanks to its battery" data-aria-ar="شارع مظلم أثناء انقطاع الكهرباء؛ منزل واحد فقط يبقى مضاءً بفضل بطاريته" data-aria-zh="停电时整条街一片漆黑；只有一栋房子靠电池仍亮着灯" style="border-radius:18px">
 <style>
 @media (prefers-reduced-motion:no-preference){
  .h00-lit{animation:h00-on .9s ease-out .7s both}
@@ -49,6 +49,6 @@
 <g transform="translate(284 24)">
  <rect width="196" height="58" rx="16" fill="#FFFFFF"/>
  <text x="98" y="25" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#14201F" data-en="Fridge · lights · router" data-ar="ثلاجة · إنارة · مودم" data-zh="冰箱 · 照明 · 路由器">Frigo · lumière · box</text>
- <text x="98" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسي يبقى يعمل" data-zh="必需电器照常运行">L’essentiel reste allumé</text>
+ <text x="98" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0B5C84" data-en="The essentials stay on" data-ar="الأساسيات تبقى مشتغلة" data-zh="基本用电不断">L’essentiel reste allumé</text>
 </g>
 </svg>

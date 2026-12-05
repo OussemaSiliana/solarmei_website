@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolarMei · Le cours : trois grandeurs, une formule</title>
+<meta name="description" content="Le cours du solaire à la maison : kW, kWh et kWc, la formule des heures de secours et la part de la consommation couverte par le soleil. Pour vérifier nos chiffres.">
+<meta name="theme-color" content="#2F8784">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css?v=20261206b">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a id="home" href="index.html"><img src="images/logo.svg" alt="SolarMei" width="96" height="44"></a>
+  <div class="nav-r">
+    <nav class="lang" id="lang" aria-label="Langue">
+      <a href="cours.html?lang=fr" data-lang="fr" lang="fr">FR</a>
+      <a href="cours.html?lang=en" data-lang="en" lang="en">EN</a>
+      <a href="cours.html?lang=ar" data-lang="ar" lang="ar">العربية</a>
+      <a href="cours.html?lang=zh" data-lang="zh" lang="zh">中文</a>
+    </nav>
+    <a class="back" id="back" href="index.html#comprendre" data-t="back">← Retour au site</a>
+  </div>
+</div></header>
+<main><div class="wrap">
+  <p class="eyebrow" data-t="eyebrow">Comprendre</p>
+  <h1 data-t="title">Le cours</h1>
+  <p class="sub" data-t="sub">Trois grandeurs, une formule.</p>
+  <p class="lead" data-t="lead">Pour qui veut vérifier nos chiffres. Niveau lycée, dix minutes de lecture.</p>
+
+  <ol class="toc wrap--text" id="toc">
+    <li><a href="#grandeurs"><b>1</b><span data-t="s1">Trois grandeurs</span></a></li>
+    <li><a href="#formule"><b>2</b><span data-t="s2">La formule des heures de secours</span></a></li>
+    <li><a href="#part"><b>3</b><span data-t="s3">La part couverte par le soleil</span></a></li>
+    <li><a href="#sources"><b>4</b><span data-t="s4">Sources</span></a></li>
+  </ol>
+
+  <section id="grandeurs">
+    <h2><span data-t="s1">Trois grandeurs</span></h2>
+    <div class="two">
+      <div class="gr">
+        <div class="card"><span class="u">kW</span><div><h3 data-t="g1t">La puissance · l'onduleur</h3><p data-t="g1p">Le robinet : ce qui peut tourner en même temps. Un onduleur de 5 kW alimente jusqu'à 5 kW d'appareils à la fois.</p></div></div>
+        <div class="card"><span class="u">kWh</span><div><h3 data-t="g2t">L'énergie · la batterie</h3><p data-t="g2p">Le réservoir : combien de temps cela dure. Une batterie de 5 kWh donne 1 kW pendant environ 4 heures.</p></div></div>
+        <div class="card"><span class="u" data-t="u3">kWc</span><div><h3 data-t="g3t">La puissance crête · les panneaux</h3><p data-t="g3p">Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an (estimation).</p></div></div>
+      </div>
+      <div>
+        <figure class="fig schema--large" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" loading="lazy"></figure>
+        <figure class="fig schema--tel" data-schema="images/schemas/04_kW_ou_kWh_tel.svg"><img src="images/schemas/04_kW_ou_kWh_tel.svg" alt="" loading="lazy"></figure>
+        <p class="cap" data-t="f1">Figure 1. kW : le robinet. kWh : le réservoir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="formule">
+    <h2><span data-t="s2">La formule des heures de secours</span></h2>
+    <div class="two">
+      <div class="card">
+        <p class="formula" data-t="fo">heures = kWh × 0,81 ÷ kW</p>
+        <p data-t="fo1">kWh : la capacité de la batterie. kW : la puissance moyenne de ce qui reste allumé.</p>
+        <p data-t="fo2">0,81 : environ 90 % de la batterie est utilisable, et l'onduleur garde environ 10 % en transformant le courant. 0,9 × 0,9 = 0,81.</p>
+        <p class="ex" data-t="fo3">Exemple. 5 kWh × 0,81 ÷ 0,48 kW ≈ 8,4 heures. Nous arrondissons au quart d'heure inférieur : environ 8 h 15 pour le frigo, les lampes, la box, la télé et un ventilateur.</p>
+        <p data-t="fo4">Le calcul part d'une batterie pleine, sans soleil. Par forte chaleur, avec la clim, comptez environ 20 % de moins.</p>
+      </div>
+      <div>
+        <figure class="fig schema--large" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" loading="lazy"></figure>
+        <figure class="fig schema--tel" data-schema="images/schemas/07_combien_de_temps_tel.svg"><img src="images/schemas/07_combien_de_temps_tel.svg" alt="" loading="lazy"></figure>
+        <p class="cap" data-t="f2">Figure 2. On additionne ce qui marche en même temps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="part">
+    <h2><span data-t="s3">La part couverte par le soleil</span></h2>
+    <p class="wrap--text" data-t="p1">Avec des panneaux seuls, le soleil de midi qui n'est pas consommé repart vers le réseau. Avec une batterie, il sert le soir. Trois ordres de grandeur, en estimation :</p>
+    <div class="tbl"><table>
+      <thead><tr><th scope="col" data-t="th1">Cas</th><th scope="col" data-t="th2">Équipement</th><th scope="col" data-t="th3">Panneaux seuls</th><th scope="col" data-t="th4">Avec batterie</th></tr></thead>
+      <tbody>
+        <tr><th scope="row" data-t="c1a">Batterie sur prise, sans panneaux</th><td class="num" data-t="c1b">5 kWh</td><td>—</td><td data-t="c1d">8 à 15 h de secours ; la facture ne baisse pas</td></tr>
+        <tr><th scope="row" data-t="c2a">Foyer moyen, environ 150 kWh par mois</th><td data-t="c2b">5 kWh + environ 1,5 kWc</td><td class="num" data-t="c2c">35 à 40 %</td><td class="num"><strong data-t="c2d">70 à 80 %</strong></td></tr>
+        <tr><th scope="row" data-t="c3a">Villa avec deux clims, environ 6 000 kWh par an</th><td data-t="c3b">16 kWh + environ 5 kWc</td><td class="num" data-t="c3c">40 à 45 %</td><td class="num"><strong data-t="c3d">70 à 80 %</strong></td></tr>
+      </tbody>
+    </table></div>
+    <div class="cards2">
+      <div class="card"><span class="tag" data-t="hy">Hypothèses</span>
+        <ul><li data-t="hy1">Environ 1 600 kWh produits par kWc et par an.</li><li data-t="hy2">Une réserve gardée dans la batterie pour les coupures.</li><li data-t="hy3">Les pertes des jours nuageux.</li><li data-t="hy4">Un calcul heure par heure sur une année type ; nous retenons des fourchettes prudentes.</li></ul></div>
+      <div class="card"><span class="tag" data-t="li">Limite</span>
+        <p data-t="li1">La part couverte par le soleil n'est pas la baisse de la facture : celle-ci dépend de votre tarif et du comptage de la STEG. Votre toit, vos habitudes et vos appareils changent le résultat.</p>
+        <p data-t="li2">Nous faisons le calcul avec vous, à partir de vos factures, avant toute commande.</p></div>
+    </div>
+  </section>
+
+  <section id="sources" class="wrap--text">
+    <h2><span data-t="s4">Sources</span></h2>
+    <ol>
+      <li data-t="so1">Référentiel technique de la STEG sur le stockage en basse tension, juillet 2026 (date exacte à confirmer).</li>
+      <li data-t="so2">Fiches techniques des fabricants, par référence, jointes au devis.</li>
+      <li data-t="so3">Loi de finances 2027 : texte adopté début décembre 2026 ; les conditions définitives sont celles du texte publié au Journal officiel.</li>
+    </ol>
+    <div class="btns">
+      <a class="btn" id="cta" href="index.html#cta" data-home="#cta" data-t="cta">Faire le calcul avec nous</a>
+      <a class="btn btn--ghost" id="bd" href="bd.html" data-page="bd.html" data-t="bd">La même chose en bande dessinée</a>
+    </div>
+  </section>
+</div></main>
+<footer><div class="wrap">
+  <span dir="ltr">© 2026 SolarMei</span>
+  <span class="links"><a id="fHome" href="index.html" data-t="home">Accueil</a><a href="privacy.html" data-t="privacy">Confidentialité</a><a href="terms.html" data-t="terms">Conditions</a><a href="mailto:contact@solarmei.com">contact@solarmei.com</a></span>
+  <span class="tagline" lang="en" dir="ltr">Plug into the sun.</span>
+</div></footer>
+<script src="pages.js?v=20261206b"></script>
+<script>
+smPage({file:'cours.html', back:'#comprendre', T:{
+ fr:{doc:'SolarMei · Le cours : trois grandeurs, une formule', desc:"Le cours du solaire à la maison : kW, kWh et kWc, la formule des heures de secours et la part de la consommation couverte par le soleil. Pour vérifier nos chiffres.",
+  eyebrow:'Comprendre', title:'Le cours', sub:'Trois grandeurs, une formule.', lead:'Pour qui veut vérifier nos chiffres. Niveau lycée, dix minutes de lecture.',
+  s1:'Trois grandeurs', s2:'La formule des heures de secours', s3:'La part couverte par le soleil', s4:'Sources',
+  g1t:"La puissance · l'onduleur", g1p:"Le robinet : ce qui peut tourner en même temps. Un onduleur de 5 kW alimente jusqu'à 5 kW d'appareils à la fois.",
+  g2t:"L'énergie · la batterie", g2p:'Le réservoir : combien de temps cela dure. Une batterie de 5 kWh donne 1 kW pendant environ 4 heures.',
+  u3:'kWc', g3t:'La puissance crête · les panneaux', g3p:'Ce que le toit donne en plein soleil. En Tunisie, 1 kWc produit environ 1 600 kWh par an (estimation).',
+  f1:'Figure 1. kW : le robinet. kWh : le réservoir.', f2:'Figure 2. On additionne ce qui marche en même temps.',
+  fo:'heures = kWh × 0,81 ÷ kW', fo1:'kWh : la capacité de la batterie. kW : la puissance moyenne de ce qui reste allumé.',
+  fo2:"0,81 : environ 90 % de la batterie est utilisable, et l'onduleur garde environ 10 % en transformant le courant. 0,9 × 0,9 = 0,81.",
+  fo3:"Exemple. 5 kWh × 0,81 ÷ 0,48 kW ≈ 8,4 heures. Nous arrondissons au quart d'heure inférieur : environ 8 h 15 pour le frigo, les lampes, la box, la télé et un ventilateur.",
+  fo4:"Le calcul part d'une batterie pleine, sans soleil. Par forte chaleur, avec la clim, comptez environ 20 % de moins.",
+  p1:"Avec des panneaux seuls, le soleil de midi qui n'est pas consommé repart vers le réseau. Avec une batterie, il sert le soir. Trois ordres de grandeur, en estimation :",
+  th1:'Cas', th2:'Équipement', th3:'Panneaux seuls', th4:'Avec batterie',
+  c1a:'Batterie sur prise, sans panneaux', c1b:'5 kWh', c1d:'8 à 15 h de secours ; la facture ne baisse pas',
+  c2a:'Foyer moyen, environ 150 kWh par mois', c2b:'5 kWh + environ 1,5 kWc', c2c:'35 à 40 %', c2d:'70 à 80 %',
+  c3a:'Villa avec deux clims, environ 6 000 kWh par an', c3b:'16 kWh + environ 5 kWc', c3c:'40 à 45 %', c3d:'70 à 80 %',
+  hy:'Hypothèses', hy1:'Environ 1 600 kWh produits par kWc et par an.', hy2:'Une réserve gardée dans la batterie pour les coupures.', hy3:'Les pertes des jours nuageux.', hy4:'Un calcul heure par heure sur une année type ; nous retenons des fourchettes prudentes.',
+  li:'Limite', li1:"La part couverte par le soleil n'est pas la baisse de la facture : celle-ci dépend de votre tarif et du comptage de la STEG. Votre toit, vos habitudes et vos appareils changent le résultat.", li2:'Nous faisons le calcul avec vous, à partir de vos factures, avant toute commande.',
+  so1:'Référentiel technique de la STEG sur le stockage en basse tension, juillet 2026 (date exacte à confirmer).', so2:'Fiches techniques des fabricants, par référence, jointes au devis.', so3:'Loi de finances 2027 : texte adopté début décembre 2026 ; les conditions définitives sont celles du texte publié au Journal officiel.',
+  cta:'Faire le calcul avec nous', bd:'La même chose en bande dessinée',
+  back:'← Retour au site', home:'Accueil', privacy:'Confidentialité', terms:'Conditions', langs:'Langue'},
+ en:{doc:'SolarMei · The course: three quantities, one formula', desc:'The course on solar at home: kW, kWh and kWp, the backup-hours formula and the share of consumption covered by the sun. So you can check our figures.',
+  eyebrow:'Understand', title:'The course', sub:'Three quantities, one formula.', lead:'For anyone who wants to check our figures. Secondary-school level, ten minutes of reading.',
+  s1:'Three quantities', s2:'The backup-hours formula', s3:'The share covered by the sun', s4:'Sources',
+  g1t:'Power · the inverter', g1p:'The tap: what can run at the same time. A 5 kW inverter powers up to 5 kW of appliances at once.',
+  g2t:'Energy · the battery', g2p:'The tank: how long it lasts. A 5 kWh battery gives 1 kW for about 4 hours.',
+  u3:'kWp', g3t:'Peak power · the panels', g3p:'What the roof gives in full sun. In Tunisia, 1 kWp produces about 1,600 kWh a year (estimate).',
+  f1:'Figure 1. kW: the tap. kWh: the tank.', f2:'Figure 2. Add up what runs at the same time.',
+  fo:'hours = kWh × 0.81 ÷ kW', fo1:'kWh: the capacity of the battery. kW: the average power of what stays on.',
+  fo2:'0.81: about 90% of the battery is usable, and the inverter keeps about 10% when converting the current. 0.9 × 0.9 = 0.81.',
+  fo3:'Example. 5 kWh × 0.81 ÷ 0.48 kW ≈ 8.4 hours. We round down to the quarter-hour: about 8 h 15 for the fridge, the lights, the router, the TV and a fan.',
+  fo4:'The calculation starts from a full battery, with no sun. In very hot weather, with the A/C, allow about 20% less.',
+  p1:'With panels alone, the midday sun that is not used flows back to the grid. With a battery, it is used in the evening. Three rough figures, as estimates:',
+  th1:'Case', th2:'Equipment', th3:'Panels alone', th4:'With battery',
+  c1a:'Plug-in battery, without panels', c1b:'5 kWh', c1d:'8 to 15 h of backup; the bill does not go down',
+  c2a:'Average household, about 150 kWh a month', c2b:'5 kWh + about 1.5 kWp', c2c:'35–40%', c2d:'70–80%',
+  c3a:'Villa with two A/C units, about 6,000 kWh a year', c3b:'16 kWh + about 5 kWp', c3c:'40–45%', c3d:'70–80%',
+  hy:'Assumptions', hy1:'About 1,600 kWh produced per kWp per year.', hy2:'A reserve kept in the battery for outages.', hy3:'The losses of cloudy days.', hy4:'An hour-by-hour calculation over a typical year; we keep cautious ranges.',
+  li:'Limit', li1:'The share covered by the sun is not the cut in your bill: that depends on your tariff and on STEG metering. Your roof, your habits and your appliances change the result.', li2:'We do the calculation with you, from your bills, before any order.',
+  so1:'STEG technical reference on low-voltage storage, July 2026 (exact date to be confirmed).', so2:"Manufacturers' datasheets, by model reference, attached to the quote.", so3:'2027 Finance Act: text adopted in early December 2026; the final conditions are those of the text published in the Official Gazette.',
+  cta:'Do the calculation with us', bd:'The same thing as a comic',
+  back:'← Back to the site', home:'Home', privacy:'Privacy', terms:'Terms', langs:'Language'},
+ ar:{doc:'SolarMei · الدرس: ثلاثة مقادير ومعادلة واحدة', desc:'درس الطاقة الشمسية في المنزل: ⁦kW⁩ و⁦kWh⁩ و⁦kWc⁩، ومعادلة ساعات التشغيل الاحتياطي، وحصّة الاستهلاك التي تغطّيها الشمس. للتحقّق من أرقامنا.',
+  eyebrow:'للفهم', title:'الدرس', sub:'ثلاثة مقادير ومعادلة واحدة.', lead:'لمن يريد التحقّق من أرقامنا. بمستوى التعليم الثانوي، في عشر دقائق من القراءة.',
+  s1:'ثلاثة مقادير', s2:'معادلة ساعات التشغيل الاحتياطي', s3:'الحصّة التي تغطّيها الشمس', s4:'المصادر',
+  g1t:'القدرة · العاكس', g1p:'الصنبور: ما يمكن تشغيله في الوقت نفسه. عاكس بقدرة ⁦5 kW⁩ يغذّي أجهزة مجموعها حتى ⁦5 kW⁩ معًا.',
+  g2t:'الطاقة · البطارية', g2p:'الخزّان: كم يدوم التشغيل. بطارية بسعة ⁦5 kWh⁩ تعطي ⁦1 kW⁩ لنحو 4 ساعات.',
+  u3:'kWc', g3t:'القدرة القصوى · الألواح', g3p:'ما يعطيه السطح تحت شمس ساطعة. في تونس، ينتج ⁦1 kWc⁩ نحو ⁦1600 kWh⁩ في السنة (تقدير).',
+  f1:'الشكل 1. ⁦kW⁩: الصنبور. ⁦kWh⁩: الخزّان.', f2:'الشكل 2. نجمع ما يشتغل في الوقت نفسه.',
+  fo:'h = kWh × 0,81 ÷ kW', fo1:'⁦kWh⁩: سعة البطارية. ⁦kW⁩: متوسط قدرة ما يبقى مشتغلًا. ⁦h⁩: عدد الساعات.',
+  fo2:'0,81: نحو ⁦90 %⁩ من البطارية قابل للاستعمال، ويأخذ العاكس نحو ⁦10 %⁩ عند تحويل التيار. ⁦0,9 × 0,9 = 0,81⁩.',
+  fo3:'مثال. ⁦5 kWh × 0,81 ÷ 0,48 kW ≈ 8,4⁩ ساعات. نقرّب إلى ربع الساعة الأدنى: نحو 8 ساعات وربع للثلاجة والمصابيح والمودم والتلفاز ومروحة.',
+  fo4:'يُحسب ذلك ببطارية مشحونة بالكامل ودون شمس. في الحرّ الشديد ومع المكيّف، توقّع مدة أقل بنحو ⁦20 %⁩.',
+  p1:'بالألواح وحدها، شمس الظهيرة التي لا تُستهلك تعود إلى الشبكة. ومع البطارية، تُستعمل في المساء. ثلاثة أرقام تقريبية:',
+  th1:'الحالة', th2:'التجهيز', th3:'الألواح وحدها', th4:'مع البطارية',
+  c1a:'بطارية على المقبس، دون ألواح', c1b:'⁦5 kWh⁩', c1d:'8 إلى 15 ساعة من التشغيل الاحتياطي؛ والفاتورة لا تنخفض',
+  c2a:'أسرة متوسطة، نحو ⁦150 kWh⁩ في الشهر', c2b:'⁦5 kWh⁩ مع نحو ⁦1,5 kWc⁩', c2c:'35 إلى ⁦40 %⁩', c2d:'70 إلى ⁦80 %⁩',
+  c3a:'فيلا بمكيّفين، نحو ⁦6000 kWh⁩ في السنة', c3b:'⁦16 kWh⁩ مع نحو ⁦5 kWc⁩', c3c:'40 إلى ⁦45 %⁩', c3d:'70 إلى ⁦80 %⁩',
+  hy:'الفرضيات', hy1:'إنتاج نحو ⁦1600 kWh⁩ لكل ⁦kWc⁩ في السنة.', hy2:'احتياطي يبقى في البطارية للانقطاعات.', hy3:'خسائر الأيام الغائمة.', hy4:'حساب ساعة بساعة على سنة نموذجية؛ ونعتمد تقديرات حذرة.',
+  li:'حدود الحساب', li1:'الحصّة التي تغطّيها الشمس ليست هي انخفاض الفاتورة: فهذا الانخفاض يتوقّف على تعريفتك وعلى طريقة احتساب الستاغ. سطحك وعاداتك وأجهزتك تغيّر النتيجة.', li2:'نحسب حالتك معك، انطلاقًا من فواتيرك، قبل أي طلب شراء.',
+  so1:'المرجع الفني للستاغ حول التخزين في الجهد المنخفض، جويلية 2026 (التاريخ الدقيق قيد التحقّق).', so2:'البطاقات التقنية للمصنّعين، حسب المرجع، مرفقة بعرض السعر.', so3:'قانون المالية 2027: نص صودق عليه مطلع ديسمبر 2026؛ والشروط النهائية هي التي ترد في النص المنشور في الرائد الرسمي.',
+  cta:'لنحسب حالتك معًا', bd:'الشيء نفسه في قصة مصوّرة',
+  back:'→ العودة إلى الموقع', home:'الرئيسية', privacy:'الخصوصية', terms:'الشروط', langs:'اللغة'},
+ zh:{doc:'SolarMei · 课程：三个物理量，一个公式', desc:'家用太阳能课程：kW、kWh 和 kWp，备用时长公式，以及阳光承担的用电比例。方便您核对我们的数字。',
+  eyebrow:'了解原理', title:'课程', sub:'三个物理量，一个公式。', lead:'写给想核对我们数字的人。高中水平，阅读约十分钟。',
+  s1:'三个物理量', s2:'备用时长公式', s3:'阳光承担的比例', s4:'资料来源',
+  g1t:'功率 · 逆变器', g1p:'水龙头：能同时运行多少电器。5 kW 的逆变器最多可同时带动 5 kW 的电器。',
+  g2t:'能量 · 电池', g2p:'水箱：能用多久。5 kWh 的电池可以 1 kW 的功率供电约 4 小时。',
+  u3:'kWp', g3t:'峰值功率 · 光伏板', g3p:'屋顶在强烈日照下的输出。在突尼斯，1 kWp 每年发电约 1,600 kWh（估算）。',
+  f1:'图 1. kW：水龙头。kWh：水箱。', f2:'图 2. 把同时运行的电器功率相加。',
+  fo:'小时 = kWh × 0.81 ÷ kW', fo1:'kWh：电池容量。kW：保持运行的电器的平均功率。',
+  fo2:'0.81：电池约 90% 的电量可用，逆变器转换电流时约损耗 10%。0.9 × 0.9 = 0.81。',
+  fo3:'示例：5 kWh × 0.81 ÷ 0.48 kW ≈ 8.4 小时。我们向下取整到一刻钟：冰箱、照明、路由器、电视和一台风扇约可用 8 小时 15 分。',
+  fo4:'计算以电池充满、无日照为前提。天气炎热并开空调时，请按减少约 20% 估算。',
+  p1:'只装光伏板时，中午没用完的电会流回电网。装了电池，这些电留到晚上用。以下是三种情况的粗略估算：',
+  th1:'情况', th2:'设备', th3:'只有光伏板', th4:'有电池',
+  c1a:'插座式电池，不装光伏板', c1b:'5 kWh', c1d:'备用 8 至 15 小时；电费不会降低',
+  c2a:'普通家庭，每月约 150 kWh', c2b:'5 kWh + 约 1.5 kWp', c2c:'35% 至 40%', c2d:'70% 至 80%',
+  c3a:'带两台空调的别墅，每年约 6,000 kWh', c3b:'16 kWh + 约 5 kWp', c3c:'40% 至 45%', c3d:'70% 至 80%',
+  hy:'假设', hy1:'每 kWp 每年发电约 1,600 kWh。', hy2:'电池中为停电保留一部分储备。', hy3:'计入阴天的损失。', hy4:'按典型年份逐小时计算；我们采用偏保守的区间。',
+  li:'局限', li1:'阳光承担的比例并不等于电费的降幅：电费取决于您的电价和 STEG 的计量方式。您的屋顶、用电习惯和电器都会改变结果。', li2:'我们根据您的电费单和您一起计算，然后您再决定是否下单。',
+  so1:'STEG 低压储能技术规范，2026 年 7 月（具体日期待核实）。', so2:'各型号的制造商规格书，随报价单提供。', so3:'2027 年财政法：2026 年 12 月初通过的文本；最终条件以官方公报公布的文本为准。',
+  cta:'和我们一起计算', bd:'同样的内容，漫画版',
+  back:'← 返回网站', home:'首页', privacy:'隐私', terms:'条款', langs:'语言'}
+}});
+</script>
+</body>
+</html>
