@@ -802,3 +802,69 @@ a.aio-p:hover{color:var(--logo-d)}
 @media (min-width:901px){.btn--big{font-size:.98rem}.btn--big>span{padding:.7rem 1.1rem}.btn--big .bar{width:52px}.hero-cta{flex-wrap:nowrap}}
 /* téléphone : la bulle WhatsApp n'apparaît qu'après le haut de page, pour ne pas masquer la bascule */
 @media (max-width:700px){.wa-float{opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}.wa-float.on{opacity:1;visibility:visible;transform:none}}
+
+/* ── Ce que la batterie apporte : deux services, trois cas (05/12/2026) ── */
+.apport{background:var(--logo-l)}
+.ap-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.ap-b{background:#fff;border:1px solid #D5E7E5;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ap-b .schema{margin:0;border-radius:0;background:#fff;border-bottom:1px solid #E6EEED;padding:.6rem}
+@media (min-width:761px){.ap-b .schema{flex:1;display:flex;align-items:center;justify-content:center}}
+.ap-bt{display:flex;gap:.9rem;align-items:flex-start;padding:1.2rem 1.3rem 1.4rem}
+.ap-n{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--logo-btn);color:#fff;font-weight:800}
+.ap-bt h3{font-size:clamp(1.12rem,1.7vw,1.3rem);margin-bottom:.4rem}
+.ap-bt p{color:#3B4A49;font-size:1rem}
+.pf-head{margin:clamp(2.2rem,5vw,3.2rem) 0 1.1rem;max-width:780px}
+.pf-head h3{font-size:clamp(1.35rem,2.4vw,1.75rem)}
+.pf-head p{color:var(--muted);margin-top:.35rem;font-size:1.05rem}
+.pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.pf{background:#fff;border:1px solid #D5E7E5;border-radius:var(--r);padding:1.4rem 1.4rem 1.5rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pf-k{align-self:flex-start;font-size:.875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--logo-d);background:var(--logo-l);border-radius:999px;padding:.2rem .7rem;margin-bottom:.8rem}
+.pf h4{font-size:1.18rem;line-height:1.25}
+.pf-s{color:var(--muted);font-size:.9375rem;margin-top:.35rem}
+.pf-big{margin:1.1rem 0 .2rem;padding:1rem 1.1rem;border-radius:14px;background:var(--logo-sun-l);display:flex;flex-direction:column;gap:.2rem}
+.pf-big b{font-size:clamp(1.9rem,3.2vw,2.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.1;color:var(--copper-d)}
+.pf-big span{font-size:.9375rem;color:#3B4A49;line-height:1.45}
+.pf-bars{margin:1.1rem 0 .2rem;display:grid;gap:.75rem}
+.pf-cap{font-size:.875rem;color:var(--muted);line-height:1.4}
+.pf-bl{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem;margin-bottom:.3rem}
+.pf-bl span{font-weight:700;font-size:.9375rem}
+.pf-bl b{font-size:1.3rem;font-weight:900;letter-spacing:-.01em;color:var(--logo-d)}
+.pf-bar--off .pf-bl b{font-size:1.05rem;font-weight:800;color:#8A4B12}
+.pf-bar--off .pf-bl span{font-weight:600;color:var(--muted)}
+.pf-tr{display:block;position:relative;height:14px;border-radius:999px;background:#E6EEED;overflow:hidden}
+.pf-tr::before,.pf-tr::after{content:"";position:absolute;inset-block:0}
+.pf-tr::before{inset-inline-start:0;width:var(--a);background:var(--logo-btn)}
+.pf-tr::after{inset-inline-start:var(--a);width:calc(var(--b) - var(--a));background:var(--logo-btn);opacity:.45}
+.pf-bar--off .pf-tr{height:10px}
+.pf-bar--off .pf-tr::before,.pf-bar--off .pf-tr::after{background:var(--sun-d)}
+.pf-70{--a:70%;--b:80%}.pf-35{--a:35%;--b:40%}.pf-40{--a:40%;--b:45%}
+.pf-p{margin-top:auto;padding-top:1rem;color:#3B4A49;font-size:1rem}
+.pf-est{margin-top:1.2rem;background:#fff;border:1px solid #F3D9C7;border-inline-start:5px solid var(--copper);border-radius:var(--r);padding:1.3rem 1.4rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem 2rem;align-items:center}
+.pf-est h4{margin:.6rem 0 .5rem;font-size:1.15rem}
+.pf-est p{color:#3B4A49;font-size:1rem;max-width:78ch}
+.pf-est p+p{margin-top:.6rem}
+/* Actualité */
+.actu{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.nw{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:start;border:1px solid #D5E7E5;border-radius:calc(var(--r) + 4px);padding:clamp(1.3rem,3.2vw,2.4rem);background:#fff;box-shadow:var(--shadow)}
+.nw h2{font-size:clamp(1.45rem,2.6vw,2rem)}
+.nw .lead{margin-top:.8rem;max-width:64ch;color:#3B4A49}
+.nw-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.4rem;margin-top:1.3rem}
+.nw-list>div{border-top:2px solid var(--logo-l);padding-top:.6rem}
+.nw-list dt{font-size:.875rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--logo-d)}
+.nw-list dd{margin-top:.15rem;font-size:1rem;color:var(--ink)}
+.nw-warn{margin-top:1.3rem;padding:.8rem 1rem;border-radius:12px;background:var(--copper-l);color:#7A2A0C;font-weight:600;font-size:.9375rem}
+.nw{align-items:stretch}
+.nw-us{background:var(--logo-l);border-radius:var(--r);padding:1.4rem 1.4rem 1.5rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.nw-us h4{color:var(--logo-d);margin-bottom:.45rem}
+.nw-us p{font-size:1rem;color:#3B4A49;margin-bottom:1rem}
+.nw-pill{display:inline-flex;align-items:center;gap:.6rem;max-width:100%;margin-bottom:1rem;padding:.3rem .9rem .3rem .3rem;border:1px solid #D5E7E5;border-radius:999px;background:#fff;font-size:.9375rem;line-height:1.35;color:var(--ink);box-shadow:var(--shadow)}
+.nw-pill b{flex:none;background:var(--logo-sun-l);color:#8A3A0C;border-radius:999px;padding:.2rem .65rem;font-size:.875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.nw-pill:hover{border-color:var(--logo)}
+.nw-pill:hover span{color:var(--logo-d)}
+[dir="rtl"] .nw-pill{padding:.3rem .3rem .3rem .9rem}
+[dir="rtl"] .pf-k,[dir="rtl"] .nw-list dt,[dir="rtl"] .nw-pill b{letter-spacing:0}
+@media (max-width:960px){.pf-grid{grid-template-columns:1fr}.nw{grid-template-columns:1fr}.pf-est{grid-template-columns:1fr}}
+@media (max-width:760px){.ap-two{grid-template-columns:1fr}}
+@media (max-width:560px){.nw-list{grid-template-columns:1fr}.nw-pill{border-radius:16px;align-items:flex-start;padding:.45rem .7rem .5rem .45rem}.pf-est .btn{width:100%;white-space:normal}}
+[dir="rtl"] .nw h2,[dir="rtl"] .ap-bt h3,[dir="rtl"] .pf h4,[dir="rtl"] .pf-head h3,[dir="rtl"] .pf-est h4{line-height:1.45}
+[dir="rtl"] .apport h2{line-height:1.35}
