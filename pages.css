@@ -118,3 +118,6 @@ footer a{text-decoration:none;display:inline-flex;align-items:center;min-height:
   .planche figure{margin-inline:-1rem;border-inline:0;border-radius:0;box-shadow:none;overflow:hidden}
   .planche figure svg,.planche figure img{width:calc(100% + 14px);max-width:none;margin-inline:-7px}
 }
+/* Informations en cours de vérification auprès de leur source. */
+.tag--tbc{background:#fff;color:var(--copper);border:2px dashed currentColor}
+.tbc-note{border-inline-start:4px solid var(--copper);padding:.5rem .9rem;margin:0 0 1.6rem;color:var(--ink);max-width:60ch}

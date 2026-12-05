@@ -1029,3 +1029,6 @@ footer{border-top:var(--bd);background:#fff}
 }
 /* Texte de page : 14 px au moins partout (étiquettes de marque, onglets, légendes de photo, watts du calculateur). */
 .mat-type,.mat-photo,.sol-brand,.sol-tag,.aud button,.calc-app small,.calc-name small,.mat-ns,.wp-g,.vis-cap,.vis-cap span,.pcard-aio,.sol-h,.dur-how p,.dur-note,.ft-stats,.aio-i small{font-size:.875rem !important}
+/* Informations en cours de vérification auprès de leur source. */
+.tag--tbc{background:#fff;color:var(--copper-d,#7A2A0C);border:2px dashed currentColor}
+.nw-tbc{margin:.2rem 0 1rem}
