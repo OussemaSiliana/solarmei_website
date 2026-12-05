@@ -15,6 +15,7 @@ const CAT_L = {
   aioP:'Batterie sur prise : tout-en-un, même sans panneaux. Branchez-la, c’est prêt.',
   aioTag:'Tout-en-un · batterie + onduleur',
   aioTagP:'Tout-en-un · sans panneaux, sur prise',
+  plusT:'Les plus',
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques présentes en Europe, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix sur devis',
@@ -39,6 +40,7 @@ const CAT_L = {
   aioP:'Plug-in battery: all-in-one, no panels needed. Plug it in and you are set.',
   aioTag:'All-in-one · battery + inverter',
   aioTagP:'All-in-one · no panels, plugs in',
+  plusT:'Extras',
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from brands sold in Europe, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Price on quotation',
@@ -63,6 +65,7 @@ const CAT_L = {
   aioP:'بطارية على المقبس: الكلّ في واحد، حتى دون ألواح. صِلها بالمقبس وتصبح جاهزة.',
   aioTag:'الكلّ في واحد · بطارية + عاكس',
   aioTagP:'الكلّ في واحد · دون ألواح، على المقبس',
+  plusT:'المزايا',
   eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات حاضرة في أوروبا، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
   hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'السعر حسب عرض السعر',
@@ -87,6 +90,7 @@ const CAT_L = {
   aioP:'插座式电池：一体化，无需光伏板。插上即可使用。',
   aioTag:'一体化 · 电池 + 逆变器',
   aioTagP:'一体化 · 无需光伏板，即插即用',
+  plusT:'附加优势',
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'欧洲市场在售品牌的混合逆变器和磷酸铁锂（LFP）电池，由认证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'价格以报价单为准',
@@ -108,7 +112,8 @@ const INV = {
 
 const PRODUITS = [
  {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg',
-  name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي \u20665 kWh\u2069', zh:'基础 5 kWh'},
+  plus:{fr:['Bascule automatique en coupure', 'Panneaux ajoutables plus tard', 'Suivi sur l’application du fabricant'],en:['Automatic switch-over in an outage', 'Panels can be added later', 'Monitoring in the maker’s app'],ar:['تحويل تلقائي عند الانقطاع', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'متابعة عبر تطبيق المصنّع'],zh:['停电时自动切换', '光伏板可现在或日后加装', '通过厂家应用监控']},
+    name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي \u20665 kWh\u2069', zh:'基础 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 15', en:'1.5 h → 8 h 15 min', ar:'من 1h30 إلى 8h15', zh:'1 小时 30 分 → 8 小时 15 分'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
@@ -119,7 +124,8 @@ const PRODUITS = [
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg',
-  name:{fr:'Fiabilité 10 kWh', en:'Reliable 10 kWh', ar:'الموثوقية \u206610 kWh\u2069', zh:'可靠 10 kWh'},
+  plus:{fr:['Version Solinteg : extensible à 20 kWh', 'Panneaux ajoutables plus tard', 'Suivi sur l’application du fabricant'],en:['Solinteg version: expandable to 20 kWh', 'Panels can be added later', 'Monitoring in the maker’s app'],ar:['نسخة Solinteg: قابلة للتوسعة إلى ⁦20 kWh⁩', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'متابعة عبر تطبيق المصنّع'],zh:['Solinteg 版本：可扩展至 20 kWh', '光伏板可现在或日后加装', '通过厂家应用监控']},
+    name:{fr:'Fiabilité 10 kWh', en:'Reliable 10 kWh', ar:'الموثوقية \u206610 kWh\u2069', zh:'可靠 10 kWh'},
   hours:{fr:'2 h → 16 h 45', en:'2 h → 16 h 45 min', ar:'من 2h إلى 16h45', zh:'2 小时 → 16 小时 45 分'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
@@ -130,7 +136,8 @@ const PRODUITS = [
          zh:[INV.zh,'2 台 SAJ B3 5 kWh 电池，或 1 台 Solinteg 10 kWh 电池（磷酸铁锂）','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm16', kwh:16, vente:true, brand:'SAJ',
-  name:{fr:'Confort 16 kWh', en:'Comfort 16 kWh', ar:'الراحة \u206616 kWh\u2069', zh:'舒适 16 kWh'},
+  plus:{fr:['Bascule automatique en coupure', 'Panneaux ajoutables plus tard', 'Silencieux : ni bruit ni carburant'],en:['Automatic switch-over in an outage', 'Panels can be added later', 'Silent: no noise, no fuel'],ar:['تحويل تلقائي عند الانقطاع', 'يمكن إضافة الألواح، الآن أو لاحقًا', 'صامت: بلا ضجيج ولا وقود'],zh:['停电时自动切换', '光伏板可现在或日后加装', '静音：无噪音、无燃料']},
+    name:{fr:'Confort 16 kWh', en:'Comfort 16 kWh', ar:'الراحة \u206616 kWh\u2069', zh:'舒适 16 kWh'},
   hours:{fr:'3 h → 27 h', en:'3 h → 27 h', ar:'من 3h إلى 27h', zh:'3 小时 → 27 小时'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30 min', ar:'≈ 9h30', zh:'约 9 小时 30 分'},
@@ -141,7 +148,8 @@ const PRODUITS = [
          zh:['SAJ H2 6 kW 混合逆变器','SAJ B3 16 kWh 磷酸铁锂电池，单台整机','超过 15 kWh 的电池需安装在合适的房间']}},
 
  {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
-  name:{fr:'Express 5 kWh', en:'Express 5 kWh', ar:'إكسبرس \u20665 kWh\u2069', zh:'快装 5 kWh'},
+  plus:{fr:['Aucun chantier : elle se branche sur une prise', 'Extensible à 15 kWh, selon le fabricant', 'Suivi sur l’application du fabricant'],en:['No building work: it plugs into a socket', 'Expandable to 15 kWh, per the maker', 'Monitoring in the maker’s app'],ar:['بلا أشغال: تُوصَل بمقبس', 'قابلة للتوسعة إلى ⁦15 kWh⁩ حسب المصنّع', 'متابعة عبر تطبيق المصنّع'],zh:['无需施工：插上插座即可', '厂家标称可扩展至 15 kWh', '通过厂家应用监控']},
+    name:{fr:'Express 5 kWh', en:'Express 5 kWh', ar:'إكسبرس \u20665 kWh\u2069', zh:'快装 5 kWh'},
   hours:{fr:'1 h 30 → 27 h', en:'1.5 h → 27 h', ar:'من 1h30 إلى 27h', zh:'1 小时 30 分 → 27 小时'},
   range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من ⁦2,5 kW⁩ إلى ⁦150 W⁩', zh:'负载 2.5 kW 至 150 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
@@ -213,7 +221,8 @@ function smRenderCatalogue(){
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.hours[L]) + '</span></div>' +
       '<div class="pcard-sub">' + esc(t.hoursLbl) + SEP[L] + '<span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></div>' +
-      '<p class="pcard-clim">' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b></p>';
+      '<p class="pcard-clim">' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b></p>' +
+      (p.plus ? '<ul class="pcard-plus" aria-label="' + esc(t.plusT) + '">' + p.plus[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '');
     const foot = '<div class="pcard-foot">' +
         (p.vente ? '<div class="pcard-price"><b>' + esc(t.price) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
       '</div>';
@@ -236,6 +245,7 @@ function smOpenProd(id){
     (p.steps ? blk(t.how, '<ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p>' + esc(p.note[L]) + '</p>')
              : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
     blk(t.autonomy, '<p>' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b>. ' + esc(t.heat) + '</p>') +
+    (p.plus ? blk(t.plusT, '<ul class="pm-plus">' + p.plus[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>') : '') +
     blk(t.compo, '<ul>' + p.compo[L].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
     blk(t.warranty, '<p>' + esc(p.warranty ? p.warranty[L] : t.warrantyTxt) + '</p>') +
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
