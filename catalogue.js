@@ -18,11 +18,11 @@ const CAT_L = {
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques présentes en Europe, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix sur devis',
-  details:'Détails', notify:'Être prévenu', callKit:'Être rappelé avec ce kit',
+  details:'Détails', notify:'Être prévenu', callKit:'Demander ce kit', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour le kit {k}.', waResa:'Bonjour SolarMei, je voudrais réserver le kit {k}, sans paiement.',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
   status:'Marques retenues · contrat fournisseur en cours · vous recevez la marque acceptée par la STEG, écrite sur votre devis. Dossiers STEG : onduleur Solinteg déposé en octobre 2026, SAJ en préparation.',
   money:'Prix ferme sur devis, pose comprise, le même pour tous, écrit avant toute commande. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
-  ref:'Gamme Référence, sur commande : onduleur hybride Kostal (Allemagne) et batterie BYD, après nos produits Accès. Pas encore accepté par la STEG ; fiche, prix et délai sur devis.',
+  ref:'Gamme Référence : onduleur hybride Kostal et batterie BYD, après nos produits Accès. Pas encore accepté par la STEG ; fiche, prix et délai sur devis.',
   panneaux:'Panneaux : homologués ANME, fournis et posés par l’installateur partenaire.',
   heat:'Par forte chaleur, avec la clim, comptez environ 20 % de moins.',
   warrantyTxt:'La garantie du fabricant, en années et en cycles, est écrite sur votre devis avant toute commande. Les fiches de nos batteries LFP annoncent jusqu’à 10 ans. SolarMei est votre interlocuteur.',
@@ -42,11 +42,11 @@ const CAT_L = {
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from brands sold in Europe, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Price on quotation',
-  details:'Details', notify:'Notify me', callKit:'Get a call about this kit',
+  details:'Details', notify:'Notify me', callKit:'Request this kit', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} kit.', waResa:'Hello SolarMei, I would like to reserve the {k} kit, with no payment.',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
   status:'Selected brands · supplier contract in progress · you receive the STEG-accepted brand, written on your quote. STEG applications: Solinteg inverter filed in October 2026, SAJ in preparation.',
   money:'Firm price on the quote, installation included, the same for everyone, written before any order. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
-  ref:'Reference range, to order: Kostal hybrid inverter (Germany) with a BYD battery, after our Accès products. Not yet STEG-accepted; datasheet, price and lead time on the quote.',
+  ref:'Reference range: Kostal hybrid inverter with a BYD battery, after our Accès products. Not yet STEG-accepted; datasheet, price and lead time on the quote.',
   panneaux:'Panels: ANME-approved, supplied and fitted by the partner installer.',
   heat:'In strong heat, with the A/C on, allow about 20% less.',
   warrantyTxt:'The manufacturer’s warranty, in years and in cycles, is written on your quote before you order. Our LFP batteries’ datasheets state up to 10 years. SolarMei is your point of contact.',
@@ -66,11 +66,11 @@ const CAT_L = {
   eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات حاضرة في أوروبا، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
   hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'السعر حسب عرض السعر',
-  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب اتصالاً بشأن هذا الطقم',
+  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب هذا الطقم', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لطقم «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز طقم «{k}»، دون دفع.',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
   status:'علامات مختارة · عقد المورّد قيد الإبرام · تحصل على العلامة التي قبلتها الستاغ، مكتوبة في عرض السعر الخاص بك. ملفات الستاغ: قُدّم ملف عاكس Solinteg في أكتوبر 2026، وملف SAJ قيد الإعداد.',
   money:'سعر نهائي في عرض السعر، شامل التركيب، نفسه للجميع، ومكتوب قبل أي طلب شراء. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
-  ref:'مجموعة Référence، حسب الطلب: عاكس هجين Kostal (ألمانيا) مع بطارية BYD، بعد منتجات Accès. لم تقبله الستاغ بعد؛ البطاقة التقنية والسعر والآجال في عرض السعر.',
+  ref:'مجموعة Référence: عاكس هجين Kostal مع بطارية BYD، بعد منتجات Accès. لم تقبله الستاغ بعد؛ البطاقة التقنية والسعر والآجال في عرض السعر.',
   panneaux:'الألواح: معتمدة من الوكالة الوطنية للتحكم في الطاقة، يوفّرها ويركّبها المركّب الشريك.',
   heat:'في الحرّ الشديد، ومع تشغيل المكيّف، توقّع مدة أقل بنحو 20 %.',
   warrantyTxt:'ضمان الشركة المصنّعة، بالسنوات وبعدد الدورات، مكتوب في عرض السعر قبل أي طلب شراء. وتُعلن البطاقات التقنية لبطارياتنا LFP ضمانًا يصل إلى 10 سنوات. وSolarMei هي مخاطَبك.',
@@ -90,11 +90,11 @@ const CAT_L = {
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'欧洲市场在售品牌的混合逆变器和磷酸铁锂（LFP）电池，由认证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'价格以报价单为准',
-  details:'详情', notify:'上市时通知我', callKit:'请就这款套装给我回电',
+  details:'详情', notify:'上市时通知我', callKit:'咨询购买此套装', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 套装的报价。', waResa:'您好 SolarMei，我想预订 {k} 套装（暂不付款）。',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
   status:'选定品牌 · 供应商合同洽谈中 · 您将获得经 STEG 认可的品牌，写在报价单上。STEG 申请：Solinteg 逆变器已于 2026 年 10 月提交，SAJ 准备中。',
   money:'固定价格写在报价单上，含安装，人人相同，下单前写明。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们会建议您咨询您的银行、小额信贷机构或伊斯兰金融机构。',
-  ref:'Référence 系列，按订单供货：Kostal 混合逆变器（德国）配 BYD 电池，在 Accès 产品之后推出。尚未获 STEG 认可；规格书、价格和交期见报价单。',
+  ref:'Référence 系列：Kostal 混合逆变器配 BYD 电池，在 Accès 产品之后推出。尚未获 STEG 认可；规格书、价格和交期见报价单。',
   panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
   heat:'高温天气下开空调，时长约减少 20%。',
   warrantyTxt:'制造商质保的年限和循环次数，在下单前写在您的报价单上。我们的磷酸铁锂电池规格书标明最长 10 年质保。SolarMei 是您的对接方。',
@@ -108,7 +108,7 @@ const INV = {
 
 const PRODUITS = [
  {id:'sm5', kwh:5, vente:true, brand:'SAJ · Solinteg',
-  name:{fr:'Maison 5 kWh', en:'Home 5 kWh', ar:'منزل \u20665 kWh\u2069', zh:'住宅 5 kWh'},
+  name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي \u20665 kWh\u2069', zh:'基础 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 15', en:'1.5 h → 8 h 15 min', ar:'من 1h30 إلى 8h15', zh:'1 小时 30 分 → 8 小时 15 分'},
   range:{fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
@@ -119,7 +119,7 @@ const PRODUITS = [
          zh:[INV.zh,'同品牌 5 kWh 磷酸铁锂电池','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm10', kwh:10, vente:true, brand:'SAJ · Solinteg',
-  name:{fr:'Maison 10 kWh', en:'Home 10 kWh', ar:'منزل \u206610 kWh\u2069', zh:'住宅 10 kWh'},
+  name:{fr:'Confort 10 kWh', en:'Comfort 10 kWh', ar:'الراحة \u206610 kWh\u2069', zh:'舒适 10 kWh'},
   hours:{fr:'2 h → 16 h 45', en:'2 h → 16 h 45 min', ar:'من 2h إلى 16h45', zh:'2 小时 → 16 小时 45 分'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
@@ -130,7 +130,7 @@ const PRODUITS = [
          zh:[INV.zh,'2 台 SAJ B3 5 kWh 电池，或 1 台 Solinteg 10 kWh 电池（磷酸铁锂）','经 STEG 认可的品牌写在报价单上']}},
 
  {id:'sm16', kwh:16, vente:true, brand:'SAJ',
-  name:{fr:'Villa 16 kWh', en:'Villa 16 kWh', ar:'فيلا \u206616 kWh\u2069', zh:'别墅 16 kWh'},
+  name:{fr:'Grand confort 16 kWh', en:'Full comfort 16 kWh', ar:'الراحة الكاملة \u206616 kWh\u2069', zh:'全舒适 16 kWh'},
   hours:{fr:'3 h → 27 h', en:'3 h → 27 h', ar:'من 3h إلى 27h', zh:'3 小时 → 27 小时'},
   range:{fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'},
   climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30 min', ar:'≈ 9h30', zh:'约 9 小时 30 分'},
@@ -141,7 +141,7 @@ const PRODUITS = [
          zh:['SAJ H2 6 kW 混合逆变器','SAJ B3 16 kWh 磷酸铁锂电池，单台整机','超过 15 kWh 的电池需安装在合适的房间']}},
 
  {id:'prise', kwh:5, vente:false, brand:'Marstek Venus E 3.0',
-  name:{fr:'Batterie sur prise 5 kWh', en:'Plug-in battery 5 kWh', ar:'بطارية على المقبس \u20665 kWh\u2069', zh:'插座式电池 5 kWh'},
+  name:{fr:'Simple 5 kWh', en:'Simple 5 kWh', ar:'البسيطة \u20665 kWh\u2069', zh:'简易 5 kWh'},
   hours:{fr:'1 h 30 → 27 h', en:'1.5 h → 27 h', ar:'من 1h30 إلى 27h', zh:'1 小时 30 分 → 27 小时'},
   range:{fr:'de 2,5 kW à 150 W', en:'from 2.5 kW to 150 W', ar:'من ⁦2,5 kW⁩ إلى ⁦150 W⁩', zh:'负载 2.5 kW 至 150 W'},
   climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
@@ -241,9 +241,12 @@ function smOpenProd(id){
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
     (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
   if(typeof smUnitCase === 'function') smUnitCase(document.getElementById('pmodal'));
-  const add = document.getElementById('pmAdd');
-  add.textContent = t.callKit;
-  add.onclick = () => smPickKit(p.id);
+  /* Accès direct : demande d'achat, réservation sans paiement, ou WhatsApp prérempli avec le kit. */
+  const add = document.getElementById('pmAdd'), resa = document.getElementById('pmResa'), wa = document.getElementById('pmWa');
+  add.textContent = t.callKit; add.onclick = () => smPickKit(p.id, 'achat');
+  resa.textContent = t.resaKit; resa.onclick = () => smPickKit(p.id, 'resa');
+  wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(t.waBuy.replace('{k}', p.name[L]));
+  wa.onclick = () => { if(window.smTrack) smTrack('kit_request', {kit: p.id, via: 'whatsapp'}); };
   smPmPrev = document.activeElement;
   const pm = document.getElementById('pmodal'); pm.classList.add('open'); pm.scrollTop = 0;
   document.documentElement.classList.add('sm-lock');
@@ -269,8 +272,12 @@ document.addEventListener('keydown', e => {
 
 /* « Être rappelé avec ce kit » : le kit choisi s'affiche au-dessus du formulaire et part avec la demande. */
 let KIT = '';
-function smPickKit(id){
-  KIT = id; smCloseProd(false); smRenderKit();
+function smPickKit(id, intent){
+  KIT = id; smCloseProd(false);
+  const r = document.querySelector('#devis input[name="demande"][value="' + (intent === 'resa' ? 'resa' : 'achat') + '"]');
+  if(r) r.checked = true;
+  smRenderKit();
+  if(window.smTrack) smTrack('kit_request', {kit: id, via: intent === 'resa' ? 'reservation' : 'form'});
   document.getElementById('kitPick').scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function smRenderKit(){
@@ -279,8 +286,17 @@ function smRenderKit(){
   const p = PRODUITS.find(x => x.id === KIT);
   inp.value = p ? p.name.fr + ' (' + p.brand + ')' : '';
   box.hidden = !p;
-  if(p) box.querySelector('b').textContent = p.name[CATLANG];
+  const f = document.getElementById('devis');
+  f.classList.toggle('has-kit', !!p);
+  const resa = !!f.querySelector('input[name="demande"][value="resa"]:checked');
+  document.getElementById('kitNote').hidden = !(p && resa);
+  if(p){
+    box.querySelector('b').textContent = p.name[CATLANG];
+    const t = CAT_L[CATLANG], wa = document.getElementById('kitWa');
+    wa.href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent((resa ? t.waResa : t.waBuy).replace('{k}', p.name[CATLANG]));
+  }
 }
+document.addEventListener('change', e => { if(e.target.name === 'demande') smRenderKit(); });
 function smClearKit(){ KIT = ''; smRenderKit(); }
 
 /* Accueil : les solutions d'un coup d'œil (dessin, marque, puissance de secours, heures). Aucun prix. */
@@ -300,12 +316,13 @@ function smRenderQuick(){
   const P = id => PRODUITS.find(x => x.id === id);
   const kit = (id, name, use) => { const p = P(id); if(!p) return '';
     const brand = id === 'prise' ? 'Marstek' : p.brand;
-    return card(smVisuel(p), brand, '', name || p.name[L], T('qk.kw').replace('{x}', iso(n(QK_KW[id]))),
-      use || (id === 'prise' ? T('qk.priseH') : T('qk.h').replace('{x}', p.hours[L])), "smOpenProd('" + id + "')"); };
-  const ref = card(QK_REF, 'Kostal · BYD', T('qk.order'), T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+    /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
+    return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
+      use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')"); };
+  const ref = card(QK_REF, 'Kostal · BYD', '', T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
   let html;
   if(SM_AUD === 'pro'){
-    html = kit('sm10', T('qk.proN1'), T('qk.n4s')) + kit('sm16', T('qk.proN2'), T('qk.proU2')) + ref +
+    html = kit('sm10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + ref +
       card(QK_STUDY, 'SolarMei', '', T('qk.stN'), T('qk.stK'), T('qk.stH'), '', '#cta');
   } else if(SM_AUD === 'inst'){
     html = [1,2,3].map((i, k) => card(smVisuel(P(['sm5','sm10','sm16'][k])), 'SolarMei', '', T('qk.i' + i + 'N'), T('qk.i' + i + 'K'), T('qk.iGo') + ' →', '', '#installateurs')).join('');

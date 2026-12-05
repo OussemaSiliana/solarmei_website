@@ -1065,3 +1065,21 @@ html[lang="zh-CN"] .pcard-pow,html[lang="zh-CN"] .pcard-pow .num{white-space:nor
 /* Menu téléphone : cibles tactiles de 44 px. */
 .nav-links.open>a{display:flex;align-items:center;min-height:44px;width:100%}
 .nav-links.open .lang button{min-height:44px}
+/* Actualités du pays : le bandeau et le bloc de l'accueil ne s'affichent qu'aux visiteurs en Tunisie. La page Actualités reste ouverte à tous. */
+html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}
+/* Accès direct à la demande d'un kit (fiche et formulaire) */
+.pm-cta{position:sticky;bottom:calc(-1 * clamp(1.2rem,3vw,2rem));background:#fff;padding:.9rem 0 calc(.9rem + env(safe-area-inset-bottom));margin-top:1rem;border-top:1px solid var(--line);z-index:2;align-items:center}
+.pm-cta .btn{flex:1 1 auto}
+.pm-wa{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;padding:0 .6rem;color:var(--teal-d);font-weight:700;text-decoration:none}
+.pm-wa svg{width:22px;height:22px}
+.devis:not(.has-kit) .kit-int,.devis:not(.has-kit) .kit-wa,.devis.has-kit .opts-app{display:none}
+.kit-note{margin:0;font-size:.9375rem;line-height:1.5;opacity:.92}
+.kit-note[hidden]{display:none}
+.kit-wa{margin:0}
+.kit-wa a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;min-height:44px;align-items:center}
+.pm-cta #pmAdd{flex:1 1 100%}
+.pm-cta #pmResa{flex:1 1 auto}
+@media(max-width:600px){.pm-cta{gap:.5rem;padding-top:.7rem;padding-bottom:calc(.7rem + env(safe-area-inset-bottom))}.pm-cta .btn{min-height:48px;padding:.65rem 1rem;font-size:.9375rem}}
+.devis .kitpick{background:#fff;color:var(--ink,#14201f)}
+.devis .kitpick b{color:var(--teal-d)}
+.devis .kitpick .kit-x{color:var(--ink,#14201f)}
