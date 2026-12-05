@@ -245,15 +245,15 @@ function smOpenProd(id){
   add.textContent = t.callKit;
   add.onclick = () => smPickKit(p.id);
   smPmPrev = document.activeElement;
-  document.getElementById('pmodal').classList.add('open');
-  document.body.style.overflow = 'hidden';
-  document.querySelector('#pmodal .pm-box').focus();
+  const pm = document.getElementById('pmodal'); pm.classList.add('open'); pm.scrollTop = 0;
+  document.documentElement.classList.add('sm-lock');
+  document.querySelector('#pmodal .pm-box').focus({preventScroll: true});
 }
 let smPmPrev = null;
 function smCloseProd(back){
   const m = document.getElementById('pmodal');
   if(!m.classList.contains('open')) return;
-  m.classList.remove('open'); document.body.style.overflow = '';
+  m.classList.remove('open'); document.documentElement.classList.remove('sm-lock');
   if(back !== false && smPmPrev && smPmPrev.focus) smPmPrev.focus({preventScroll: true});
 }
 /* Tab reste dans la fenêtre détail */

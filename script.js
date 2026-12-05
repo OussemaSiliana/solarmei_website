@@ -1299,14 +1299,15 @@ function smLangOrder(cc){
 }
 function smLangChoisie(){
   const q = new URLSearchParams(location.search).get('lang');
-  if(q && SM_LANGS.includes(q)) return q;
+  if(q && SM_LANGS.includes(q)){ try{ localStorage.setItem('smLang', q); }catch(e){} return q; }
   try{ const v = localStorage.getItem('smLang'); if(v && SM_LANGS.includes(v)) return v; }catch(e){}
   return null;
 }
 function smOrdonnerLangues(order){
   document.querySelectorAll('.lang').forEach(box => order.forEach(l => { const b = box.querySelector('button[data-lang="' + l + '"]'); if(b) box.appendChild(b); }));
 }
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { try{ localStorage.setItem('smLang', b.dataset.lang); }catch(e){} }));
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { try{ localStorage.setItem('smLang', b.dataset.lang); }catch(e){}
+  const u = new URL(location.href); if(u.searchParams.has('lang')){ u.searchParams.set('lang', b.dataset.lang); history.replaceState(null, '', u.pathname + u.search + u.hash); } }));
 
 async function smDetectCc(){
   let loc = '';
@@ -1456,13 +1457,13 @@ let smWaPrev = null;
 function smWaOpen(){
   const m = document.getElementById('waPick'); if(!m) return false;
   smWaList(); smWaPrev = document.activeElement;
-  m.classList.add('open'); document.body.style.overflow = 'hidden';
+  m.classList.add('open'); document.documentElement.classList.add('sm-lock');
   m.querySelector('.wp-box').focus();
   return true;
 }
 function smWaClose(){
   const m = document.getElementById('waPick'); if(!m || !m.classList.contains('open')) return;
-  m.classList.remove('open'); document.body.style.overflow = '';
+  m.classList.remove('open'); document.documentElement.classList.remove('sm-lock');
   if(smWaPrev && smWaPrev.focus) smWaPrev.focus({preventScroll: true});
 }
 document.addEventListener('click', e => {
@@ -1570,3 +1571,17 @@ function smHdr(){ const h = document.querySelector('header'); if(h) document.doc
 addEventListener('resize', smHdr); smHdr(); smDur();
 /* Bulle WhatsApp : visible une fois le haut de page passé (masquée seulement sur téléphone, voir styles.css). */
 (function(){const f=document.querySelector('.wa-float');if(!f)return;const s=()=>f.classList.toggle('on',scrollY>420);addEventListener('scroll',s,{passive:true});s();})();
+
+/* Arrivée sur une ancre (#cta, #faq…) depuis une autre page : les dessins s'insèrent après le saut et allongent la page.
+   On garde la cible en vue pendant le chargement, tant que le visiteur n'a pas défilé lui-même. */
+(function(){
+  const id = decodeURIComponent((location.hash || '').slice(1)); if(!id) return;
+  const t = document.getElementById(id); if(!t || !('ResizeObserver' in window)) return;
+  let moi = false; const stop = () => { moi = true; ro.disconnect(); };
+  ['wheel','touchstart','keydown','mousedown'].forEach(ev => addEventListener(ev, stop, {once: true, passive: true}));
+  const go = () => { if(!moi) t.scrollIntoView({block: 'start', behavior: 'instant'}); };
+  const ro = new ResizeObserver(go); ro.observe(document.body);
+  addEventListener('load', go); setTimeout(() => ro.disconnect(), 6000);
+})();
+/* Menu téléphone : Échap le ferme. */
+document.addEventListener('keydown', e => { if(e.key !== 'Escape') return; const n = document.getElementById('navlinks'); if(n && n.classList.contains('open')){ n.classList.remove('open'); const b = document.getElementById('burger'); b.setAttribute('aria-expanded', 'false'); b.focus(); } });

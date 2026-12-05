@@ -22,6 +22,9 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+/* Fenêtre ouverte : la page derrière ne défile pas. */
+html.sm-lock,html.sm-lock body{overflow:hidden}
 body{font-family:'Inter',system-ui,-apple-system,'Segoe UI','Noto Sans Arabic','Noto Sans',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
 img,svg{max-width:100%}
 a{color:inherit;text-decoration:none}
