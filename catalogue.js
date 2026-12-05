@@ -222,6 +222,7 @@ function smRenderCatalogue(){
       ? open + '<div class="pw-a">' + head + '</div><div class="pw-b">' + body + foot + '</div></article>'
       : open + head + body + foot + '</article>';
   }).join('');
+  if(typeof smUnitCase === 'function') smUnitCase(q('catGrid'));
 }
 
 function smOpenProd(id){
@@ -239,6 +240,7 @@ function smOpenProd(id){
     blk(t.warranty, '<p>' + esc(p.warranty ? p.warranty[L] : t.warrantyTxt) + '</p>') +
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
     (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
+  if(typeof smUnitCase === 'function') smUnitCase(document.getElementById('pmodal'));
   const add = document.getElementById('pmAdd');
   add.textContent = t.callKit;
   add.onclick = () => smPickKit(p.id);

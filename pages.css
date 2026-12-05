@@ -81,7 +81,7 @@ footer a{text-decoration:none;display:inline-flex;align-items:center;min-height:
 .toc a:hover{background:var(--teal-l)}
 .toc b{color:var(--copper);min-width:1.2rem}
 .two{display:grid;gap:1.4rem;align-items:start}
-@media (min-width:1000px){.two{grid-template-columns:minmax(0,1fr) 712px}}
+@media (min-width:1200px){.two{grid-template-columns:minmax(0,1fr) 712px}}
 .formula{font-family:Archivo,Inter,sans-serif;font-weight:900;font-size:clamp(1.3rem,4.6vw,1.9rem);line-height:1.2;color:var(--ink);margin:0 0 .7rem;direction:ltr;unicode-bidi:isolate}
 [dir="rtl"] .formula{text-align:right}
 .ex{background:var(--orange-l);border:2px solid var(--ink);border-radius:6px;padding:.7rem .9rem;margin:.9rem 0 0;color:var(--ink)}

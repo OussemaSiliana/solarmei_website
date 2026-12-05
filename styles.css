@@ -281,9 +281,11 @@ footer{background:var(--cream2);border-top:1px solid var(--line);padding:3rem 0 
 [dir="rtl"] .tel{flex-direction:row}
 
 /* écrans moyens */
-@media(max-width:1180px){
+@media(max-width:1399px){
  .nav-links{display:none} .burger{display:block;margin-inline-start:auto} .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;padding:1rem 1.4rem 1.4rem;border-bottom:1px solid var(--line);gap:.9rem;box-shadow:var(--shadow)}
  .nav-links.open>a{font-size:1.05rem}
+}
+@media(max-width:1180px){
  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:960px){
@@ -666,7 +668,7 @@ footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;ba
 .step-n,.lang button.on{background:var(--logo-d)}
 .lang button{white-space:nowrap;min-height:36px}
 .burger{min-width:44px;min-height:44px;place-items:center}
-@media (max-width:1180px){.burger{display:grid}}
+@media (max-width:1399px){.burger{display:grid}}
 .share-kit,.btn--sm{min-height:44px}
 .site-footer a,footer a{display:inline-block;padding-block:.35rem}
 html[lang="zh-CN"] .tbl td.h,html[lang="zh-CN"] .tbl .num{white-space:normal}
@@ -746,7 +748,7 @@ header{background:rgba(255,255,255,.94)}
 .btn--primary:hover{background:var(--logo-d)}
 .h1-big{text-transform:uppercase;font-weight:900;letter-spacing:-.02em;line-height:1}
 .h1-acc{color:var(--logo)}
-[lang="ar"] .h1-big,[lang="zh-CN"] .h1-big,[lang="zh"] .h1-big{text-transform:none}
+:lang(ar) .h1-big,[lang="zh-CN"] .h1-big,[lang="zh"] .h1-big{text-transform:none}
 .btn--big{display:inline-flex;align-items:stretch;gap:0;padding:0;min-height:58px;border-radius:14px;overflow:hidden;font-size:1.08rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;white-space:normal;text-align:start}
 .btn--big>span{display:flex;align-items:center;padding:.7rem 1.3rem;flex:1}
 .btn--big .bar{display:flex;align-items:center;justify-content:center;width:58px;flex:none;background:rgba(0,0,0,.16);transition:transform .15s}
@@ -757,7 +759,7 @@ header{background:rgba(255,255,255,.94)}
 .btn--line{background:#fff;color:var(--logo-d);border:2px solid var(--logo)}
 .btn--line .bar--sun{background:var(--logo-sun);color:var(--ink)}
 .btn--line:hover{background:var(--logo-l)}
-[lang="ar"] .btn--big,[lang="zh-CN"] .btn--big{text-transform:none}
+:lang(ar) .btn--big,[lang="zh-CN"] .btn--big{text-transform:none}
 @media (max-width:700px){.hero-cta{flex-direction:column}.hero-cta .btn--big{width:100%}}
 /* bascule de public, collée sous l'en-tête */
 .aud-bar{position:sticky;top:var(--hdr,72px);z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-block:1px solid #E6EEED;padding:.6rem 0}
@@ -885,7 +887,7 @@ section,.alt,.apport,.actu,.choix,.hero,.cat,.mat{background:#fff}
 section+section{border-top:var(--bd)}
 h1,h2,h3,.h1-big{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink)}
 h2{line-height:1.08}h3{line-height:1.15}
-[lang="ar"] h1,[lang="ar"] h2,[lang="ar"] h3,[lang="zh-CN"] h1,[lang="zh-CN"] h2,[lang="zh-CN"] h3{font-family:inherit;text-transform:none;letter-spacing:0}
+:lang(ar) h1,:lang(ar) h2,:lang(ar) h3,[lang="zh-CN"] h1,[lang="zh-CN"] h2,[lang="zh-CN"] h3{font-family:inherit;text-transform:none;letter-spacing:0}
 .h1-acc{color:var(--teal)}
 .eyebrow{color:var(--copper);letter-spacing:.1em}
 .lead,.note{color:var(--muted)}
@@ -904,7 +906,7 @@ header{background:#fff;border-bottom:var(--bd);box-shadow:none;backdrop-filter:n
 .btn{border-radius:6px;border:var(--bd);box-shadow:var(--bd-sh-s);font-weight:800;text-transform:uppercase;letter-spacing:.03em;transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #111111}
 .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #111111}
-[lang="ar"] .btn,[lang="zh-CN"] .btn{text-transform:none;letter-spacing:0}
+:lang(ar) .btn,[lang="zh-CN"] .btn{text-transform:none;letter-spacing:0}
 .btn--primary,.btn--primary:hover,.btn--teal,.btn--teal:hover{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:var(--bd-sh-s)}
 .btn--primary:hover,.btn--teal:hover{background:#000;box-shadow:6px 6px 0 var(--logo-sun)}
 .btn--primary,.btn--teal{box-shadow:4px 4px 0 var(--logo-sun)}
@@ -1007,12 +1009,14 @@ footer{border-top:var(--bd);background:#fff}
 @media (max-width:1180px){.schema--reseau.schema--large{display:none}.schema--reseau.schema--tel{display:block}}
 @media (min-width:761px){
   .sch .schema--large,.ap-b .schema--large{width:100%;max-width:712px}
-  .sch{grid-template-columns:1fr;justify-items:start}
+  .sch{grid-template-columns:1fr;justify-items:center}
+  .sch:nth-child(even) .schema{order:0}
   .ap-two{grid-template-columns:1fr}
   .ap-b .schema--large{flex:none;align-self:center}
 }
 @media (min-width:1200px){
   .sch{grid-template-columns:712px minmax(0,1fr);justify-items:stretch}
+  .sch:nth-child(even) .schema{order:2}
   .ap-b{flex-direction:row;align-items:center}
   .ap-b .schema--large{flex:0 0 712px;border-bottom:0;align-self:center}
   .ap-bt{flex:1;min-width:0}
@@ -1034,3 +1038,14 @@ footer{border-top:var(--bd);background:#fff}
 .nw-tbc{margin:.2rem 0 1rem}
 .sm-unit{text-transform:none}
 .nw-more .btn{white-space:normal;text-align:center;max-width:100%}
+
+/* La barre du haut a besoin de plus de largeur que le contenu : environ 1 250 px en français. */
+header .wrap{max-width:1400px}
+/* Entre 961 et 1199 px, le cadre du formulaire est étroit : une colonne, pour que le numéro de téléphone s'affiche en entier. */
+@media (min-width:961px) and (max-width:1199px){.devis{grid-template-columns:1fr}}
+/* Chinois : les durées longues passent à la ligne dans les cartes du catalogue. */
+html[lang="zh-CN"] .pcard-pow,html[lang="zh-CN"] .pcard-pow .num{white-space:normal}
+
+/* Pied de page aligné ; bouton WhatsApp masqué hors d'atteinte du clavier. */
+.foot-bottom{align-items:center}
+.wa-float.is-hidden{visibility:hidden}

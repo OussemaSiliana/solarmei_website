@@ -81,7 +81,7 @@ function matDessin(p){
     (p.type === 'inv'
       ? '<rect x="58" y="100" width="44" height="18" rx="4" fill="#DFF2FA" stroke="#14201F" stroke-width="2"/><path d="M66 109h10M84 109h10" stroke="#FF883F" stroke-width="2.5" stroke-linecap="round"/><path d="M56 126h48" stroke="#14201F" stroke-width="2" stroke-linecap="round" opacity=".35"/>'
       : '<rect x="96" y="104" width="34" height="26" rx="7" fill="#DFF2FA" stroke="#14201F" stroke-width="2.5"/><circle cx="108" cy="117" r="2.6" fill="#14201F"/><circle cx="118" cy="117" r="2.6" fill="#14201F"/>') +
-    '<text x="80" y="88" font-size="13" font-weight="800" fill="#226C69" text-anchor="middle" font-family="Inter,sans-serif">' + matEsc(p.brand) + '</text></svg>';
+    '<text x="80" y="89" font-size="16" font-weight="800" fill="#226C69" text-anchor="middle" font-family="Inter,sans-serif">' + matEsc(p.brand) + '</text></svg>';
 }
 function matCard(p){
   const t = MAT_L[MATLANG], L = MATLANG;

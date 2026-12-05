@@ -8,7 +8,7 @@
 <g stroke="#FF883F" stroke-width="5" stroke-linecap="round" opacity=".9"><path d="M508 14v18M508 152v18M430 92h18M568 92h18M453 37l13 13M550 134l13 13M453 147l13 -13M550 50l13 -13"/></g>
 <circle cx="508" cy="92" r="42" fill="#FF883F"/>
 <rect x="22" y="18" width="376" height="52" rx="9" fill="#C2410C"/>
-<text x="38" y="54" font-family="Inter,sans-serif" font-size="29" font-weight="800" fill="#FFFFFF" data-en="2 PM · STEG OUTAGE" data-ar="14h · انقطاع الستاغ" data-zh="14:00 · STEG 停电">14 h · COUPURE STEG</text>
+<text x="38" y="54" font-family="Inter,sans-serif" font-size="29" font-weight="800" fill="#FFFFFF" data-en="2 PM · STEG OUTAGE" data-ar="الساعة 14 · انقطاع الستاغ" data-zh="14:00 · STEG 停电">14 h · COUPURE STEG</text>
 <rect x="0" y="360" width="600" height="80" fill="#D9CDB6"/>
 <path d="M0 374h600" stroke="#F6EEDD" stroke-width="3" stroke-dasharray="26 18" stroke-dashoffset="21"/>
 <g fill="#EFE4CE" stroke="#C9B994" stroke-width="2"><path d="M18 362v-110l62 -44l62 44v110z"/><path d="M494 362v-96l68 -48l68 48v96z"/></g>
