@@ -10,8 +10,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261205c">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261205f">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -28,6 +28,7 @@
      <a href="#installateurs" data-i18n="nav.pro"></a>
      <a href="#partners" class="en-only" data-i18n="nav.partners">Partners</a>
      <a href="#mission" data-i18n="nav.about"></a>
+     <a href="#actu" data-i18n="nav.actu"></a>
      <div class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button><button data-lang="ar" lang="ar">العربية</button><button data-lang="zh" lang="zh-CN">中文</button></div>
      <a href="#cta" class="btn btn--primary btn--sm" data-i18n="nav.cta"></a>
    </nav>
@@ -51,7 +52,7 @@
        <a href="#cta" class="btn btn--big btn--line"><span data-i18n="hero.go2"></span><i class="bar bar--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i></a>
      </div>
    </div>
-   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_nuit.svg"><img src="images/schemas/00_hero_nuit.svg" alt="" data-i18n-alt="hero.alt"></figure>
+   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_jour.svg"><img src="images/schemas/00_hero_jour.svg" alt="" data-i18n-alt="hero.alt" width="600" height="440"></figure>
  </div>
 </section>
 
@@ -206,16 +207,12 @@
        <div class="txt"><span class="sch-n">3</span><h3 data-i18n="s03.t"></h3><p class="k" data-i18n="s03.k"></p><p data-i18n="s03.p"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
        <div class="txt"><span class="sch-n">4</span><h3 data-i18n="s04.t"></h3><p class="k" data-i18n="s04.k"></p><p data-i18n="s04.p1"></p><p data-i18n="s04.p2"></p><p data-i18n="s04.p3"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s05.t"></h3><p class="k" data-i18n="s05.k"></p><p data-i18n="s05.p"></p></div></article>
-     <article class="sch"><figure class="schema" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s06.t"></h3><p class="k" data-i18n="s06.k"></p><p data-i18n="s06.p1"></p><p data-i18n="s06.p2"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
+       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">8</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
+       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
      <article class="sch"><figure class="schema" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">9</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
+       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
    </div>
  </div>
 </section>
@@ -580,10 +577,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261205c"></script>
-<script src="catalogue.js?v=20261205c"></script>
-<script src="calc.js?v=20261205c"></script>
-<script src="analytics.js?v=20261205c"></script>
-<script src="materiel.js?v=20261205c"></script>
+<script src="script.js?v=20261205f"></script>
+<script src="catalogue.js?v=20261205f"></script>
+<script src="calc.js?v=20261205f"></script>
+<script src="analytics.js?v=20261205f"></script>
+<script src="materiel.js?v=20261205f"></script>
 </body>
 </html>
