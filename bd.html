@@ -47,7 +47,7 @@
     var sec = document.createElement('section');
     sec.className = 'planche' + (more ? ' planche--more' : ''); sec.dataset.id = id;
     sec.innerHTML = '<h2><span class="n">' + n + '</span><span class="pt"></span></h2>' + (more ? '' : '<p class="pa"></p>') +
-      '<figure data-svg="images/bd/' + id + '.svg"><img src="images/bd/' + id + '.svg" alt="" width="560" loading="' + (n < 3 ? 'eager' : 'lazy') + '"></figure>';
+      '<figure data-svg="images/bd/' + id + '.svg?v=20261207e"><img src="images/bd/' + id + '.svg?v=20261207e" alt="" width="560" loading="' + (n < 3 ? 'eager' : 'lazy') + '"></figure>';
     box.appendChild(sec);
   }
   ORDER.forEach(function(id, k){ add(id, k + 1, false); });
