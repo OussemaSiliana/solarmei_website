@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolarMei · Nour et le soleil</title>
-<meta name="description" content="La bande dessinée du solaire, en dix planches : le soleil, le panneau, l'onduleur et la batterie expliqués simplement.">
+<meta name="description" content="La bande dessinée du solaire : la coupure, la batterie, la durée, la bonne solution, l'hiver et les précautions.">
 <meta name="theme-color" content="#2F8784">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="pages.css?v=20261206b">
+<link rel="stylesheet" href="pages.css?v=20261207a">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -28,7 +28,7 @@
 </div></header>
 <main><div class="wrap wrap--text">
   <h1 data-t="title">Nour et le soleil</h1>
-  <p class="sub" data-t="sub">La bande dessinée du solaire, en dix planches</p>
+  <p class="sub" data-t="sub">Le solaire en six questions</p>
   <p class="lead"><a data-page="cours.html" href="cours.html" data-t="cours">Ensuite : le cours, pour qui veut vérifier les chiffres</a></p>
   <div id="planches"></div>
 </div></main>
@@ -37,36 +37,52 @@
   <span class="links"><a id="fHome" href="index.html" data-t="home">Accueil</a><a href="privacy.html" data-t="privacy">Confidentialité</a><a href="terms.html" data-t="terms">Conditions</a><a href="mailto:contact@solarmei.com">contact@solarmei.com</a></span>
   <span class="tagline" lang="en" dir="ltr">Plug into the sun.</span>
 </div></footer>
-<script src="pages.js?v=20261206b"></script>
+<script src="pages.js?v=20261207a"></script>
 <script>
 (function(){
+  /* D'abord six questions de foyer, chacune avec sa réponse en une ligne ; ensuite, pour aller plus loin, la physique. */
+  var ORDER = ['06','05','07','08','09','10'], MORE = ['01','02','03','04'];
   var box = document.getElementById('planches');
-  for(var i = 1; i <= 10; i++){
-    var id = (i < 10 ? '0' : '') + i;
+  function add(id, n, more){
     var sec = document.createElement('section');
-    sec.className = 'planche'; sec.id = 'planche-' + i;
-    sec.innerHTML = '<h2><span class="n">' + i + '</span><span class="pt"></span></h2><figure data-svg="images/bd/' + id + '.svg"><img src="images/bd/' + id + '.svg" alt="" width="560" loading="' + (i < 3 ? 'eager' : 'lazy') + '"></figure>';
+    sec.className = 'planche' + (more ? ' planche--more' : ''); sec.dataset.id = id;
+    sec.innerHTML = '<h2><span class="n">' + n + '</span><span class="pt"></span></h2>' + (more ? '' : '<p class="pa"></p>') +
+      '<figure data-svg="images/bd/' + id + '.svg"><img src="images/bd/' + id + '.svg" alt="" width="560" loading="' + (n < 3 ? 'eager' : 'lazy') + '"></figure>';
     box.appendChild(sec);
   }
+  ORDER.forEach(function(id, k){ add(id, k + 1, false); });
+  var h = document.createElement('h2'); h.className = 'more-h'; box.appendChild(h);
+  MORE.forEach(function(id, k){ add(id, ORDER.length + k + 1, true); });
   smPage({file:'bd.html', back:'#comprendre', T:{
-    fr:{doc:'SolarMei · Nour et le soleil', desc:"La bande dessinée du solaire, en dix planches : le soleil, le panneau, l'onduleur et la batterie expliqués simplement.",
-        title:'Nour et le soleil', sub:'La bande dessinée du solaire, en dix planches', back:'← Retour au site', home:'Accueil', privacy:'Confidentialité', terms:'Conditions', langs:'Langue', cours:'Ensuite : le cours, pour qui veut vérifier les chiffres',
-        p:['Les personnages','La lumière met Nour en mouvement','Le courant, comme une rivière','kW et kWh : le robinet et le réservoir','Une journée à la maison','La coupure STEG','Combien de temps dure la batterie','Batterie sur prise ou onduleur hybride',"L'hiver","Les règles d'or de la batterie"]},
-    en:{doc:'SolarMei · Nour and the sun', desc:'The solar comic, in ten pages: the sun, the panel, the inverter and the battery, simply explained.',
-        title:'Nour and the sun', sub:'The solar comic, in ten pages', back:'← Back to the site', home:'Home', privacy:'Privacy', terms:'Terms', langs:'Language', cours:'Next: the course, for anyone who wants to check the figures',
-        p:['The characters','Light sets Nour in motion','Current, like a river','kW and kWh: the tap and the tank','A day at home','A STEG power cut','How long the battery lasts','Plug-in battery or hybrid inverter','Winter',"The battery's golden rules"]},
-    ar:{doc:'SolarMei · نور والشمس', desc:'القصة المصوّرة للطاقة الشمسية، في عشر لوحات: الشمس واللوح والعاكس والبطارية بشرح بسيط.',
-        title:'نور والشمس', sub:'القصة المصوّرة للطاقة الشمسية، في عشر لوحات', back:'→ العودة إلى الموقع', home:'الرئيسية', privacy:'الخصوصية', terms:'الشروط', langs:'اللغة', cours:'بعد ذلك: الدرس، لمن يريد التحقّق من الأرقام',
-        p:['الشخصيات','الضوء يحرّك نور','التيار، مثل النهر','kW و‏kWh: الصنبور والخزان','يوم في المنزل','انقطاع كهرباء الستاغ','كم تدوم البطارية','بطارية على المقبس أو عاكس هجين','الشتاء','القواعد الذهبية للبطارية']},
-    zh:{doc:'SolarMei · 努尔与太阳', desc:'太阳能漫画，共十幅：用简单的方式讲解太阳、光伏板、逆变器和电池。',
-        title:'努尔与太阳', sub:'太阳能漫画，共十幅', back:'← 返回网站', home:'首页', privacy:'隐私', terms:'条款', langs:'语言', cours:'接下来：课程，供想核对数字的读者阅读',
-        p:['角色','光让努尔动起来','电流就像河流','kW 和 kWh：水龙头和水箱','家里的一天','STEG 停电','电池能用多久','插座式电池还是混合逆变器','冬天','电池的黄金法则']}
+    fr:{doc:'SolarMei · Nour et le soleil', desc:"La bande dessinée du solaire : la coupure, la batterie, la durée, la bonne solution, l'hiver et les précautions.",
+        title:'Nour et le soleil', sub:'Le solaire en six questions', back:'← Retour au site', home:'Accueil', privacy:'Confidentialité', terms:'Conditions', langs:'Langue', cours:'Ensuite : le cours, pour qui veut vérifier les chiffres', more:'Pour aller plus loin',
+        q:{'06':'Une coupure : que se passe-t-il chez moi ?','05':'Comment la batterie se remplit-elle ?','07':'Combien de temps ça tient ?','08':'Quelle solution pour moi ?','09':"Et l'hiver ?",'10':'Quelles précautions ?',
+           '01':'Les personnages','02':'La lumière met Nour en mouvement','03':'Le courant, comme une rivière','04':'kW et kWh : le robinet et le réservoir'},
+        a:{'06':"Sans batterie, tout s'éteint. Avec, vos circuits choisis restent allumés.",'05':"Le jour, avec le soleil. Le soir, elle rend l'énergie. La nuit, le réseau prend le relais.",'07':'Frigo, lumière, box, télé et ventilateur : environ 8 h avec 5 kWh, 27 h avec 16 kWh.','08':'Sans travaux : la batterie sur prise. Pour toute la maison : l’onduleur hybride avec panneaux.','09':'Peu de coupures : la batterie se recharge et garde sa réserve pour l’été.','10':'À l’ombre, au frais, posée par un pro, jamais ouverte.'}},
+    en:{doc:'SolarMei · Nour and the sun', desc:'The solar comic: the outage, the battery, how long it lasts, the right solution, winter and precautions.',
+        title:'Nour and the sun', sub:'Solar in six questions', back:'← Back to the site', home:'Home', privacy:'Privacy', terms:'Terms', langs:'Language', cours:'Next: the course, for anyone who wants to check the figures', more:'Going further',
+        q:{'06':'A power cut: what happens at home?','05':'How does the battery fill up?','07':'How long does it last?','08':'Which solution for me?','09':'And in winter?','10':'What precautions?',
+           '01':'The characters','02':'Light sets Nour in motion','03':'Current, like a river','04':'kW and kWh: the tap and the tank'},
+        a:{'06':'Without a battery, everything goes off. With one, your chosen circuits stay on.','05':'By day, with the sun. In the evening, it gives the energy back. At night, the grid takes over.','07':'Fridge, lights, router, TV and fan: about 8 h with 5 kWh, 27 h with 16 kWh.','08':'No building work: the plug-in battery. For the whole house: the hybrid inverter with panels.','09':'Few outages: the battery recharges and keeps its reserve for summer.','10':'In the shade, kept cool, fitted by a professional, never opened.'}},
+    ar:{doc:'SolarMei · نور والشمس', desc:'القصة المصوّرة للطاقة الشمسية: الانقطاع، البطارية، المدة، الحل المناسب، الشتاء والاحتياطات.',
+        title:'نور والشمس', sub:'الطاقة الشمسية في ستة أسئلة', back:'→ العودة إلى الموقع', home:'الرئيسية', privacy:'الخصوصية', terms:'الشروط', langs:'اللغة', cours:'بعد ذلك: الدرس، لمن يريد التحقّق من الأرقام', more:'للتعمّق أكثر',
+        q:{'06':'انقطاع الكهرباء: ماذا يحدث في منزلي؟','05':'كيف تمتلئ البطارية؟','07':'كم تدوم؟','08':'أيّ حلّ يناسبني؟','09':'وفي الشتاء؟','10':'ما الاحتياطات؟',
+           '01':'الشخصيات','02':'الضوء يحرّك نور','03':'التيار، مثل النهر','04':'kW و‏kWh: الصنبور والخزان'},
+        a:{'06':'دون بطارية، ينطفئ كل شيء. ومعها، تبقى دوائرك المختارة مشتغلة.','05':'في النهار بالشمس. وفي المساء تُعيد الطاقة. وفي الليل تتولّى الشبكة المهمة.','07':'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات مع ⁦5 kWh⁩، و27 ساعة مع ⁦16 kWh⁩.','08':'دون أشغال: البطارية على المقبس. وللمنزل كله: العاكس الهجين مع الألواح.','09':'انقطاعات قليلة: تُشحن البطارية وتحتفظ باحتياطيها للصيف.','10':'في الظل وفي مكان بارد، يركّبها مختص، ولا تُفتح أبدًا.'}},
+    zh:{doc:'SolarMei · 努尔与太阳', desc:'太阳能漫画：停电、电池、能用多久、合适的方案、冬天和注意事项。',
+        title:'努尔与太阳', sub:'六个问题读懂太阳能', back:'← 返回网站', home:'首页', privacy:'隐私', terms:'条款', langs:'语言', cours:'接下来：课程，供想核对数字的读者阅读', more:'延伸阅读',
+        q:{'06':'停电了：家里会怎样？','05':'电池怎么充电？','07':'能用多久？','08':'哪种方案适合我？','09':'冬天呢？','10':'要注意什么？',
+           '01':'角色','02':'光让努尔动起来','03':'电流就像河流','04':'kW 和 kWh：水龙头和水箱'},
+        a:{'06':'没有电池，全部断电。有了电池，您选定的回路照常供电。','05':'白天靠太阳充电，晚上把电放出来，夜里由电网接管。','07':'冰箱、照明、路由器、电视和风扇：5 kWh 约 8 小时，16 kWh 约 27 小时。','08':'不想施工：插座式电池。全屋供电：混合逆变器加光伏板。','09':'停电少：电池照常充电，把储备留到夏天。','10':'放在阴凉处，由专业人员安装，切勿拆开。'}}
   },
     onRender:function(t){
-      document.querySelectorAll('.planche').forEach(function(sec, k){
-        sec.querySelector('.pt').textContent = t.p[k];
-        var img = sec.querySelector('img'); if(img) img.alt = t.p[k];
+      document.querySelectorAll('.planche').forEach(function(sec){
+        var id = sec.dataset.id;
+        sec.querySelector('.pt').textContent = t.q[id];
+        var pa = sec.querySelector('.pa'); if(pa) pa.textContent = t.a[id];
+        var img = sec.querySelector('img'); if(img) img.alt = t.q[id];
       });
+      var mh = document.querySelector('.more-h'); if(mh) mh.textContent = t.more;
     }});
 })();
 </script>
