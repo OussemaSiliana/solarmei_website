@@ -1087,3 +1087,18 @@ html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}
 .pcard-plus,.pm-plus{list-style:none;margin:.5rem 0 .2rem;padding:0;display:grid;gap:.25rem}
 .pcard-plus li,.pm-plus li{position:relative;padding-inline-start:1.35rem;font-size:.9375rem;line-height:1.35;color:var(--ink,#14201f)}
 .pcard-plus li::before,.pm-plus li::before{content:"";position:absolute;inset-inline-start:.15rem;top:.32em;width:.42rem;height:.75rem;border:solid var(--teal-d,#0f6b63);border-width:0 2px 2px 0;transform:rotate(45deg)}
+/* Logo : une seule apparition forte (en-tête, accueil). Plus de répétition sur les titres et les cartes. */
+.eyebrow::before{background:var(--copper,#C2410C);width:1.4em;height:2px;vertical-align:.3em;border-radius:1px}
+.cta::after,.aio::after,.mat-g::before,.pcard-vis::before,.mat-card .mat-vis::before{content:none;display:none}
+/* Les deux gains, en gros chiffres */
+.gain{display:grid;gap:14px;margin:6px 0 28px}
+@media(min-width:760px){.gain{grid-template-columns:1fr 1fr}}
+.gain-c{background:#fff;border:2px solid var(--ink,#14201F);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.gain-k{font-size:.9375rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-d,#0E6461)}
+.gain-v{font-size:clamp(2.2rem,8vw,3rem);line-height:1.05;font-weight:900;color:var(--ink,#14201F)}
+.gain-c--sun .gain-k{color:var(--copper,#C2410C)}
+.gain-c--sun .gain-v{color:var(--copper,#C2410C)}
+.gain-s{font-size:1rem;line-height:1.45;color:var(--ink,#14201F)}
+.gain-c .tag{align-self:flex-start;margin-top:4px}
+.pf-hyp summary{cursor:pointer;font-weight:700;color:var(--teal-d,#0E6461);font-size:.9375rem;margin:.3rem 0}
+.pf-hyp p{font-size:.9375rem}

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207c">
+<link rel="stylesheet" href="styles.css?v=20261207e">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -76,19 +76,22 @@
    <div class="head">
      <div class="eyebrow" data-i18n="ap.e"></div>
      <h2 data-i18n="ap.t"></h2>
-     <p class="lead" data-i18n="ap.lead"></p>
+   </div>
+   <div class="gain">
+     <div class="gain-c"><span class="gain-k" data-i18n="gn.1k"></span><b class="gain-v" data-i18n="gn.1v"></b><span class="gain-s" data-i18n="gn.1s"></span></div>
+     <div class="gain-c gain-c--sun"><span class="gain-k" data-i18n="gn.2k"></span><b class="gain-v" data-i18n="gn.2v"></b><span class="gain-s" data-i18n="gn.2s"></span><span class="tag tag--est" data-i18n="tag.est"></span></div>
    </div>
    <div class="ap-two">
      <article class="ap-b reveal">
        <figure class="schema schema--large" data-schema="images/schemas/06_coupure.svg"><img src="images/schemas/06_coupure.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/06_coupure_tel.svg"><img src="images/schemas/06_coupure_tel.svg" alt="" data-i18n-alt="s06.alt" loading="lazy"></figure>
-       <div class="ap-bt"><span class="ap-n">1</span><div><h3 data-i18n="ap.1t"></h3><p data-i18n="ap.1p"></p></div></div>
+       <div class="ap-bt"><span class="ap-n">1</span><div><h3 data-i18n="ap.1t"></h3></div></div>
      </article>
      <article class="ap-b reveal">
        <figure class="schema schema--large" data-schema="images/schemas/05_journee.svg"><img src="images/schemas/05_journee.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/05_journee_tel.svg"><img src="images/schemas/05_journee_tel.svg" alt="" data-i18n-alt="s05.alt" loading="lazy"></figure>
-       <div class="ap-bt"><span class="ap-n">2</span><div><h3 data-i18n="ap.2t"></h3><p data-i18n="ap.2p"></p></div></div>
+       <div class="ap-bt"><span class="ap-n">2</span><div><h3 data-i18n="ap.2t"></h3></div></div>
      </article>
    </div>
-   <div class="pf-head"><h3 data-i18n="pf.t"></h3><p data-i18n="pf.lead"></p></div>
+   <div class="pf-head"><h3 data-i18n="pf.t"></h3></div>
    <div class="pf-grid">
      <article class="pf reveal">
        <span class="pf-k" data-i18n="pf.1k"></span>
@@ -106,7 +109,7 @@
          <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
          <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vb"></b></div><i class="pf-tr pf-35" aria-hidden="true"></i></div>
        </div>
-       <p class="pf-p" data-i18n="pf.2p"></p>
+       
      </article>
      <article class="pf reveal">
        <span class="pf-k" data-i18n="pf.3k"></span>
@@ -117,11 +120,11 @@
          <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
          <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vc"></b></div><i class="pf-tr pf-40" aria-hidden="true"></i></div>
        </div>
-       <p class="pf-p" data-i18n="pf.3p"></p>
+       
      </article>
    </div>
    <div class="pf-est">
-     <div class="pf-est-t"><span class="tag tag--est" data-i18n="tag.est"></span><h4 data-i18n="pf.est.t"></h4><p data-i18n="pf.est.p"></p><p data-i18n="pf.est.p2"></p></div>
+     <div class="pf-est-t"><span class="tag tag--est" data-i18n="tag.est"></span><h4 data-i18n="pf.est.t"></h4><details class="pf-hyp"><summary data-i18n="pf.hyp"></summary><p data-i18n="pf.est.p"></p><p data-i18n="pf.est.p2"></p></details></div>
      <a class="btn btn--primary" href="#cta" data-i18n="pf.cta"></a>
    </div>
  </div>
@@ -578,10 +581,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261207c"></script>
-<script src="catalogue.js?v=20261207c"></script>
-<script src="calc.js?v=20261207c"></script>
-<script src="analytics.js?v=20261207c"></script>
-<script src="materiel.js?v=20261207c"></script>
+<script src="script.js?v=20261207e"></script>
+<script src="catalogue.js?v=20261207e"></script>
+<script src="calc.js?v=20261207e"></script>
+<script src="analytics.js?v=20261207e"></script>
+<script src="materiel.js?v=20261207e"></script>
 </body>
 </html>

@@ -135,3 +135,7 @@ footer a{text-decoration:none;display:inline-flex;align-items:center;min-height:
   [lang="ar"] .tbl td[data-label]::before{letter-spacing:0}
   .tbl .num{white-space:normal}
 }
+/* BD : une question, sa réponse en une ligne, puis le dessin */
+.planche .pa{margin:.1rem 0 .9rem;font-size:1.0625rem;line-height:1.5;font-weight:600;color:#0E6461}
+.more-h{margin:3rem 0 .4rem;padding-top:1.4rem;border-top:2px solid #14201F;font-size:1.25rem}
+.planche--more h2{font-size:1.05rem}
