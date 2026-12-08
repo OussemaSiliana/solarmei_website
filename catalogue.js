@@ -329,7 +329,7 @@ function smRenderQuick(){
     /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
     return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
       use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')"); };
-  const ref = card(QK_REF, 'Kostal · BYD', '', T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+  const ref = card(QK_REF, 'Kostal · BYD', '', T('qk.refN'), T('qk.refK'), T('qk.refH'), "var d=document.getElementById('matMore');if(d)d.open=true;document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
   let html;
   if(SM_AUD === 'pro'){
     html = kit('sm10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + ref +

@@ -1102,3 +1102,21 @@ html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}
 .gain-c .tag{align-self:flex-start;margin-top:4px}
 .pf-hyp summary{cursor:pointer;font-weight:700;color:var(--teal-d,#0E6461);font-size:.9375rem;margin:.3rem 0}
 .pf-hyp p{font-size:.9375rem}
+/* Menu ouvert (08/12) : panneau compact à droite, pas de liste pleine largeur */
+@media (max-width:1399px){
+ .nav-links.open{left:auto;right:max(12px,calc((100vw - 1200px)/2));width:min(320px,calc(100vw - 24px));gap:0;padding:.5rem;border:1px solid var(--line);border-radius:14px;max-height:calc(100vh - 80px);overflow-y:auto}
+ .nav-links.open>a{min-height:44px;width:100%;padding:0 .8rem;border-radius:8px;font-size:1rem}
+ .nav-links.open>a:not(.btn):hover{background:var(--logo-l,#E4F3F2)}
+ .nav-links.open .lang{margin:.5rem .8rem}
+ .nav-links.open>a.btn{justify-content:center;margin-top:.3rem}
+}
+@media (max-width:560px){.nav-links.open{right:12px;left:12px;width:auto}}
+/* Accueil épuré (08/12) */
+.mat-more>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 1.2rem;border:2px solid var(--ink,#111);border-radius:10px;font-weight:700;cursor:pointer;list-style:none}
+.mat-more>summary::-webkit-details-marker{display:none}
+.mat-more>summary::after{content:"▾";margin-inline-start:.6rem}
+.mat-more[open]>summary{margin-bottom:1.6rem}
+.mat-more[open]>summary::after{content:"▴"}
+#achat .step p{display:none}
+#catGrid .pcard-plus,#catGrid .pcard-use,#catGrid .pcard-aio,#catPanneaux{display:none}
+.f-rappel[hidden],.opts[hidden]{display:none!important}

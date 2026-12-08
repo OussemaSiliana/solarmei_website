@@ -211,7 +211,7 @@ fr:{
  "pr.pub.1":"Des dossiers STEG acceptés, référence par référence","pr.pub.2":"Des installateurs formés avant toute vente","pr.pub.3":"Une filière de reprise des batteries en fin de vie","pr.pub.4":"Des données de pointe proposées à la STEG, avec l'accord des clients","pr.pub.5":"Des armoires assemblées à Tunis d'ici trois ans",
 
  "faq.eyebrow":"Vos questions","faq.title":"Les réponses courtes, sans détour.",
- "faq.q1":"La maison entière reste-t-elle alimentée ?","faq.a1":"Les circuits secourus choisis avec vous restent alimentés : frigo, lumières, box… On les définit au devis.",
+ "mm.sum":"Voir les fiches du matériel","faq.q1":"La maison entière reste-t-elle alimentée ?","faq.a1":"Les circuits secourus choisis avec vous restent alimentés : frigo, lumières, box… On les définit au devis.",
  "faq.q2":"Puis-je faire tourner la clim toute la nuit ?","faq.a2":"Avec une clim inverter en plus du frigo, des lampes, de la box, de la télé et du ventilateur : environ 3 h avec 5 kWh, 6 h avec 10 kWh, 9 h 30 avec 16 kWh, batterie pleine. On calcule votre cas avec vous.",
  "faq.q3":"Quand puis-je être équipé ?","faq.a3":"La pose suit l'acceptation STEG du matériel et de votre dossier, toujours par un installateur agréé. Laissez votre numéro : SolarMei vous rappelle et vous donne le délai pour votre cas.",
  "faq.q4":"Est-ce autorisé ?","faq.a4":"Oui. La STEG autorise les batteries depuis son référentiel de juillet 2026, et chaque onduleur raccordé au réseau doit être accepté. SolarMei dépose le dossier STEG du matériel ; votre installateur agréé dépose celui de votre maison, et nous vous disons où il en est.",
@@ -482,7 +482,7 @@ en:{
  "pr.pub.1":"STEG applications accepted, item by item","pr.pub.2":"Installers trained before any sale","pr.pub.3":"A take-back scheme for end-of-life batteries","pr.pub.4":"Peak-time data offered to STEG, with customers' consent","pr.pub.5":"Cabinets assembled in Tunis within three years",
 
  "faq.eyebrow":"Your questions","faq.title":"Short, straight answers.",
- "faq.q1":"Does the whole house stay powered?","faq.a1":"The backed-up circuits chosen with you stay powered: fridge, lights, router… We set them on the quote.",
+ "mm.sum":"See the equipment data sheets","faq.q1":"Does the whole house stay powered?","faq.a1":"The backed-up circuits chosen with you stay powered: fridge, lights, router… We set them on the quote.",
  "faq.q2":"Can I run the A/C all night?","faq.a2":"With an inverter A/C on top of the fridge, lamps, router, TV and fan: about 3 h with 5 kWh, 6 h with 10 kWh, 9 h 30 min with 16 kWh, on a full battery. We work out your case with you.",
  "faq.q3":"When can I get it installed?","faq.a3":"Installation follows STEG acceptance of the equipment and of your file, always by an approved installer. Leave your number: SolarMei calls you back and gives you the timing for your case.",
  "faq.q4":"Is it permitted?","faq.a4":"Yes. STEG has allowed batteries since its technical reference of July 2026, and every grid-connected inverter must be accepted. SolarMei files the STEG application for the equipment; your approved installer files the one for your home, and we tell you where it stands.",
@@ -752,7 +752,7 @@ ar:{
  "pr.pub.1":"ملفات مقبولة لدى الستاغ، مرجعًا تلو الآخر","pr.pub.2":"مركّبون مدرَّبون قبل أي بيع","pr.pub.3":"منظومة لاسترجاع البطاريات في نهاية عمرها","pr.pub.4":"بيانات ساعات الذروة تُعرض على الستاغ، بموافقة الحرفاء","pr.pub.5":"خزائن تُجمَّع في تونس العاصمة في غضون ثلاث سنوات",
 
  "faq.eyebrow":"أسئلتك","faq.title":"إجابات قصيرة ومباشرة.",
- "faq.q1":"هل يبقى المنزل كله مزوَّدًا بالكهرباء؟","faq.a1":"تبقى الدوائر المؤمَّنة التي نختارها معك مزوَّدة بالكهرباء: الثلاجة، الإنارة، المودم… ونحدّدها في عرض السعر.",
+ "mm.sum":"عرض البطاقات التقنية للمعدات","faq.q1":"هل يبقى المنزل كله مزوَّدًا بالكهرباء؟","faq.a1":"تبقى الدوائر المؤمَّنة التي نختارها معك مزوَّدة بالكهرباء: الثلاجة، الإنارة، المودم… ونحدّدها في عرض السعر.",
  "faq.q2":"هل يمكنني تشغيل المكيّف طوال الليل؟","faq.a2":"مع مكيّف إنفرتر إضافةً إلى الثلاجة والمصابيح والمودم والتلفاز والمروحة: نحو 3 ساعات مع ⁦5 kWh⁩، و6 ساعات مع ⁦10 kWh⁩، و9 ساعات ونصف مع ⁦16 kWh⁩، والبطارية مشحونة بالكامل. نحسب حالتك معك.",
  "faq.q3":"متى يمكن تجهيز منزلي؟","faq.a3":"يتمّ التركيب بعد موافقة الستاغ على المعدّات وعلى ملفّك، دائمًا على يد مركّب معتمد. اترك رقمك: SolarMei تتصل بك وتُعلمك بالأجل الخاص بحالتك.",
  "faq.q4":"هل هذا مسموح به؟","faq.a4":"نعم. تسمح الستاغ بالبطاريات منذ مرجعها الفني الصادر في جويلية 2026، ويجب قبول كل عاكس موصول بالشبكة. تقدّم SolarMei ملف الستاغ الخاص بالمعدّات؛ ويقدّم مركّبك المعتمد ملف منزلك، ونُطلعك على مراحل تقدّمه.",
@@ -1090,7 +1090,7 @@ zh:{
  "pr.pub.5":"三年内在突尼斯市组装储能柜",
  "faq.eyebrow":"您的问题",
  "faq.title":"简短、直接的回答。",
- "faq.q1":"全屋都能供电吗？",
+ "mm.sum":"查看设备技术资料","faq.q1":"全屋都能供电吗？",
  "faq.a1":"与您一起选定的备用回路保持供电：冰箱、照明、路由器……在报价单中确定。",
  "faq.q2":"空调能整夜运行吗？",
  "faq.a2":"在冰箱、灯、路由器、电视和风扇之外再加一台变频空调：电池充满时，5 kWh 约 3 小时，10 kWh 约 6 小时，16 kWh 约 9 小时 30 分。我们和您一起计算。",
