@@ -17,3 +17,6 @@
 
 /images/bd/*
   Cache-Control: public, max-age=0, must-revalidate
+
+/maquettes/*
+  X-Robots-Tag: noindex, nofollow

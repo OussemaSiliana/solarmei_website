@@ -18,7 +18,7 @@ const CAT_L = {
   plusT:'Les plus',
   eyebrow:'La gamme Accès', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP) de marques présentes en Europe, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
-  hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', price:'Prix sur devis',
+  hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', climP:'Une clim inverter branchée dessus', price:'Prix sur devis',
   details:'Détails', notify:'Être prévenu', callKit:'Demander ce kit', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour le kit {k}.', waResa:'Bonjour SolarMei, je voudrais réserver le kit {k}, sans paiement.',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
   status:'Marques retenues · contrat fournisseur en cours · vous recevez la marque acceptée par la STEG, écrite sur votre devis. Dossiers STEG : onduleur Solinteg déposé en octobre 2026, SAJ en préparation.',
@@ -43,7 +43,7 @@ const CAT_L = {
   plusT:'Extras',
   eyebrow:'The Accès range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery from brands sold in Europe, fitted by an approved installer. Hours estimated on a full battery, without sun.',
-  hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', price:'Price on quotation',
+  hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', climP:'One inverter A/C plugged into it', price:'Price on quotation',
   details:'Details', notify:'Notify me', callKit:'Request this kit', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} kit.', waResa:'Hello SolarMei, I would like to reserve the {k} kit, with no payment.',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
   status:'Selected brands · supplier contract in progress · you receive the STEG-accepted brand, written on your quote. STEG applications: Solinteg inverter filed in October 2026, SAJ in preparation.',
@@ -68,7 +68,7 @@ const CAT_L = {
   plusT:'المزايا',
   eyebrow:'مجموعة Accès', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP) من علامات حاضرة في أوروبا، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
-  hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', price:'السعر حسب عرض السعر',
+  hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', climP:'مكيّف إنفرتر موصول بها', price:'السعر حسب عرض السعر',
   details:'التفاصيل', notify:'أعلمني', callKit:'اطلب هذا الطقم', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لطقم «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز طقم «{k}»، دون دفع.',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
   status:'علامات مختارة · عقد المورّد قيد الإبرام · تحصل على العلامة التي قبلتها الستاغ، مكتوبة في عرض السعر الخاص بك. ملفات الستاغ: قُدّم ملف عاكس Solinteg في أكتوبر 2026، وملف SAJ قيد الإعداد.',
@@ -93,7 +93,7 @@ const CAT_L = {
   plusT:'附加优势',
   eyebrow:'Accès 系列', title:'选择您需要的备用时长。',
   lead:'欧洲市场在售品牌的混合逆变器和磷酸铁锂（LFP）电池，由认证安装商安装。时长按电池充满、无日照估算。',
-  hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', price:'价格以报价单为准',
+  hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', climP:'直接接一台变频空调', price:'价格以报价单为准',
   details:'详情', notify:'上市时通知我', callKit:'咨询购买此套装', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 套装的报价。', waResa:'您好 SolarMei，我想预订 {k} 套装（暂不付款）。',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
   status:'选定品牌 · 供应商合同洽谈中 · 您将获得经 STEG 认可的品牌，写在报价单上。STEG 申请：Solinteg 逆变器已于 2026 年 10 月提交，SAJ 准备中。',
@@ -221,7 +221,7 @@ function smRenderCatalogue(){
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.hours[L]) + '</span></div>' +
       '<div class="pcard-sub">' + esc(t.hoursLbl) + SEP[L] + '<span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></div>' +
-      '<p class="pcard-clim">' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b></p>' +
+      '<p class="pcard-clim">' + esc(p.vente ? t.clim : t.climP) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b></p>' +
       (p.plus ? '<ul class="pcard-plus" aria-label="' + esc(t.plusT) + '">' + p.plus[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '');
     const foot = '<div class="pcard-foot">' +
         (p.vente ? '<div class="pcard-price"><b>' + esc(t.price) + '</b></div>' : '<span></span>') + '<span class="pcard-acts">' + share + action + '</span>' +
@@ -244,7 +244,7 @@ function smOpenProd(id){
     (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
     (p.steps ? blk(t.how, '<ol class="pcard-steps">' + p.steps[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ol><p>' + esc(p.note[L]) + '</p>')
              : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
-    blk(t.autonomy, '<p>' + esc(t.clim) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b>. ' + esc(t.heat) + '</p>') +
+    blk(t.autonomy, '<p>' + esc(p.vente ? t.clim : t.climP) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b>. ' + esc(t.heat) + '</p>') +
     (p.plus ? blk(t.plusT, '<ul class="pm-plus">' + p.plus[L].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>') : '') +
     blk(t.compo, '<ul>' + p.compo[L].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
     blk(t.warranty, '<p>' + esc(p.warranty ? p.warranty[L] : t.warrantyTxt) + '</p>') +
@@ -329,7 +329,7 @@ function smRenderQuick(){
     /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
     return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
       use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')"); };
-  const ref = card(QK_REF, 'Kostal · BYD', '', T('qk.refN'), T('qk.refK'), T('qk.refH'), "document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
+  const ref = card(QK_REF, 'Kostal · BYD', '', T('qk.refN'), T('qk.refK'), T('qk.refH'), "var d=document.getElementById('matMore');if(d)d.open=true;document.getElementById('materiel').scrollIntoView({behavior:'smooth'})");
   let html;
   if(SM_AUD === 'pro'){
     html = kit('sm10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + ref +

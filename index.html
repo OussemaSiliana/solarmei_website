@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207e">
+<link rel="stylesheet" href="styles.css?v=20261208b">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -43,7 +43,7 @@
 <section class="hero">
  <div class="wrap hero-grid">
    <div>
-     <a class="nw-pill" href="#actu"><b data-i18n="nw.pill.k"></b><span data-i18n="nw.pill"></span></a>
+     <a class="nw-pill" href="actualites.html"><b data-i18n="nw.pill.k"></b><span data-i18n="nw.pill"></span></a>
      <div class="eyebrow" data-i18n="hero.eyebrow"></div>
      <h1 class="h1-big"><span data-i18n="hero.t1"></span> <span class="h1-acc" data-i18n="hero.t2"></span></h1>
      <p class="sub" data-i18n="hero.sub"></p>
@@ -79,7 +79,6 @@
    </div>
    <div class="gain">
      <div class="gain-c"><span class="gain-k" data-i18n="gn.1k"></span><b class="gain-v" data-i18n="gn.1v"></b><span class="gain-s" data-i18n="gn.1s"></span></div>
-     <div class="gain-c gain-c--sun"><span class="gain-k" data-i18n="gn.2k"></span><b class="gain-v" data-i18n="gn.2v"></b><span class="gain-s" data-i18n="gn.2s"></span><span class="tag tag--est" data-i18n="tag.est"></span></div>
    </div>
    <div class="ap-two">
      <article class="ap-b reveal">
@@ -91,96 +90,10 @@
        <div class="ap-bt"><span class="ap-n">2</span><div><h3 data-i18n="ap.2t"></h3></div></div>
      </article>
    </div>
-   <div class="pf-head"><h3 data-i18n="pf.t"></h3></div>
-   <div class="pf-grid">
-     <article class="pf reveal">
-       <span class="pf-k" data-i18n="pf.1k"></span>
-       <h4 data-i18n="pf.1t"></h4>
-       <p class="pf-s" data-i18n="pf.1s"></p>
-       <div class="pf-big"><b data-i18n="pf.1v"></b><span data-i18n="pf.1vl"></span></div>
-       <p class="pf-p" data-i18n="pf.1p"></p>
-     </article>
-     <article class="pf reveal">
-       <span class="pf-k" data-i18n="pf.2k"></span>
-       <h4 data-i18n="pf.2t"></h4>
-       <p class="pf-s" data-i18n="pf.2s"></p>
-       <div class="pf-bars">
-         <p class="pf-cap" data-i18n="pf.cap"></p>
-         <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
-         <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vb"></b></div><i class="pf-tr pf-35" aria-hidden="true"></i></div>
-       </div>
-       
-     </article>
-     <article class="pf reveal">
-       <span class="pf-k" data-i18n="pf.3k"></span>
-       <h4 data-i18n="pf.3t"></h4>
-       <p class="pf-s" data-i18n="pf.3s"></p>
-       <div class="pf-bars">
-         <p class="pf-cap" data-i18n="pf.cap"></p>
-         <div class="pf-bar"><div class="pf-bl"><span data-i18n="pf.with"></span><b class="num" data-i18n="pf.va"></b></div><i class="pf-tr pf-70" aria-hidden="true"></i></div>
-         <div class="pf-bar pf-bar--off"><div class="pf-bl"><span data-i18n="pf.without"></span><b class="num" data-i18n="pf.vc"></b></div><i class="pf-tr pf-40" aria-hidden="true"></i></div>
-       </div>
-       
-     </article>
-   </div>
-   <div class="pf-est">
-     <div class="pf-est-t"><span class="tag tag--est" data-i18n="tag.est"></span><h4 data-i18n="pf.est.t"></h4><details class="pf-hyp"><summary data-i18n="pf.hyp"></summary><p data-i18n="pf.est.p"></p><p data-i18n="pf.est.p2"></p></details></div>
-     <a class="btn btn--primary" href="#cta" data-i18n="pf.cta"></a>
-   </div>
  </div>
 </section>
 
-<!-- 1 quater. Actualité : loi de finances 2027 (pas encore publiée) -->
-<section class="actu" id="actu">
- <div class="wrap">
-   <div class="nw">
-     <div class="nw-main">
-       <div class="eyebrow" data-i18n="nw.e"></div>
-       <h2 data-i18n="nw.t"></h2>
-       <p class="lead" data-i18n="nw.p"></p>
-       <p class="nw-tbc"><span class="tag tag--tbc" data-i18n="tag.tbc"></span></p>
-       <dl class="nw-list">
-         <div><dt data-i18n="nw.1t"></dt><dd data-i18n="nw.1p"></dd></div>
-         <div><dt data-i18n="nw.2t"></dt><dd data-i18n="nw.2p"></dd></div>
-         <div><dt data-i18n="nw.3t"></dt><dd data-i18n="nw.3p"></dd></div>
-         <div><dt data-i18n="nw.4t"></dt><dd data-i18n="nw.4p"></dd></div>
-       </dl>
-       <p class="nw-warn" data-i18n="nw.warn"></p>
-     </div>
-     <aside class="nw-us"><h4 data-i18n="nw.us.t"></h4><p data-i18n="nw.us.p"></p><a class="btn btn--teal btn--sm" href="#cta" data-i18n="nav.cta"></a></aside>
-   </div>
-   <p class="nw-more"><a class="btn btn--ghost btn--sm" id="acLink" href="actualites.html"><span data-i18n="nw.all"></span></a></p>
-   <p class="sources" data-i18n="nw.src"></p>
- </div>
-</section>
 
-<!-- 2. Ce qui change chez vous -->
-<section id="change">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="chg.eyebrow"></div>
-     <h2 data-i18n="chg.title"></h2>
-     <p class="lead" data-i18n="chg.lead"></p>
-   </div>
-   <div class="change-grid">
-     <div class="dur reveal" id="dur">
-       <div class="dur-k" role="tablist" data-i18n-aria="dur.b">
-         <button type="button" role="tab" data-kwh="5" aria-selected="true"><span data-i18n="dur.b"></span> <span dir="ltr">5&nbsp;kWh</span></button>
-         <button type="button" role="tab" data-kwh="16" aria-selected="false"><span data-i18n="dur.b"></span> <span dir="ltr">16&nbsp;kWh</span></button>
-       </div>
-       <div class="dur-r" data-r="1"><div class="dur-l"><b data-i18n="chg.r1"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r1d"></small></div>
-       <div class="dur-r" data-r="3"><div class="dur-l"><b data-i18n="chg.r3"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r3d"></small></div>
-       <div class="dur-r" data-r="4"><div class="dur-l"><b data-i18n="chg.r4"></b><span class="dur-h num"></span></div><div class="dur-t"><i></i></div><small data-i18n="chg.r4d"></small></div>
-       <p class="dur-note" data-i18n="dur.note"></p>
-       <details class="dur-how"><summary data-i18n="dur.how"></summary><p data-i18n="chg.note"></p></details>
-     </div>
-     <div class="change-side">
-       <div class="card card--copper reveal"><h4 data-i18n="chg.c1.t"></h4><p data-i18n="chg.c1.p"></p></div>
-       <div class="card card--teal reveal"><h4 data-i18n="chg.c2.t"></h4><p data-i18n="chg.c2.p"></p></div>
-     </div>
-   </div>
- </div>
-</section>
 
 <!-- 3. Comment ça marche -->
 <section class="alt" id="comprendre">
@@ -191,51 +104,9 @@
      <p class="lead" data-i18n="how.lead"></p>
      <p class="bd-link"><a class="btn btn--ghost btn--sm" id="bdLink" href="bd.html"><span data-i18n="bd.link"></span></a> <a class="btn btn--ghost btn--sm" id="coLink" href="cours.html"><span data-i18n="co.link"></span></a></p>
    </div>
-   <img class="sm-frise" src="images/logo/morph.svg" alt="" aria-hidden="true" width="600" height="160">
-   <div class="moments">
-     <div class="moment reveal"><h4 data-i18n="how.m1.t"></h4><p data-i18n="how.m1.p"></p></div>
-     <div class="moment reveal"><h4 data-i18n="how.m2.t"></h4><p data-i18n="how.m2.p"></p></div>
-     <div class="moment reveal"><h4 data-i18n="how.m3.t"></h4><p data-i18n="how.m3.p"></p></div>
-   </div>
-   <div class="sch-list">
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/01_personnages.svg"><img src="images/schemas/01_personnages.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/01_personnages_tel.svg"><img src="images/schemas/01_personnages_tel.svg" alt="" data-i18n-alt="s01.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">1</span><h3 data-i18n="s01.t"></h3><p class="k" data-i18n="s01.k"></p><p data-i18n="s01.p"></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/02_soleil_electrons.svg"><img src="images/schemas/02_soleil_electrons.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/02_soleil_electrons_tel.svg"><img src="images/schemas/02_soleil_electrons_tel.svg" alt="" data-i18n-alt="s02.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">2</span><h3 data-i18n="s02.t"></h3><p class="k" data-i18n="s02.k"></p><p data-i18n="s02.p"></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/03_courant_riviere.svg"><img src="images/schemas/03_courant_riviere.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/03_courant_riviere_tel.svg"><img src="images/schemas/03_courant_riviere_tel.svg" alt="" data-i18n-alt="s03.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">3</span><h3 data-i18n="s03.t"></h3><p class="k" data-i18n="s03.k"></p><p data-i18n="s03.p"></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/04_kW_ou_kWh.svg"><img src="images/schemas/04_kW_ou_kWh.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/04_kW_ou_kWh_tel.svg"><img src="images/schemas/04_kW_ou_kWh_tel.svg" alt="" data-i18n-alt="s04.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">4</span><h3 data-i18n="s04.t"></h3><p class="k" data-i18n="s04.k"></p><p data-i18n="s04.p1"></p><p data-i18n="s04.p2"></p><p data-i18n="s04.p3"></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/07_combien_de_temps.svg"><img src="images/schemas/07_combien_de_temps.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/07_combien_de_temps_tel.svg"><img src="images/schemas/07_combien_de_temps_tel.svg" alt="" data-i18n-alt="s07.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">5</span><h3 data-i18n="s07.t"></h3><p class="k" data-i18n="s07.k"></p><p data-i18n="s07.p"></p><p class="note"><span class="tag tag--est" data-i18n="tag.est"></span> <span data-i18n="s07.n"></span></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/08_prise_ou_hybride.svg"><img src="images/schemas/08_prise_ou_hybride.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/08_prise_ou_hybride_tel.svg"><img src="images/schemas/08_prise_ou_hybride_tel.svg" alt="" data-i18n-alt="s08.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">6</span><h3 data-i18n="s08.t"></h3><p class="k" data-i18n="s08.k"></p><p data-i18n="s08.p"></p><p class="note" data-i18n="s08.n"></p></div></article>
-     <article class="sch"><figure class="schema schema--large" data-schema="images/schemas/09_hiver.svg"><img src="images/schemas/09_hiver.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure><figure class="schema schema--tel" data-schema="images/schemas/09_hiver_tel.svg"><img src="images/schemas/09_hiver_tel.svg" alt="" data-i18n-alt="s09.alt" loading="lazy"></figure>
-       <div class="txt"><span class="sch-n">7</span><h3 data-i18n="s09.t"></h3><p class="k" data-i18n="s09.k"></p><p data-i18n="s09.p"></p><p><b data-i18n="s09.f.t"></b> <span data-i18n="s09.f.p"></span></p></div></article>
-   </div>
  </div>
 </section>
 
-<!-- 4. Pourquoi une batterie, et pourquoi avec nous -->
-<section id="pourquoi">
- <div class="wrap">
-   <img class="sm-sep" src="images/logo/separateur.svg" alt="" aria-hidden="true" width="600" height="44">
-   <div class="head">
-     <div class="eyebrow" data-i18n="why.eyebrow"></div>
-     <h2 data-i18n="why.title"></h2>
-     <p class="lead" data-i18n="why.lead"></p>
-   </div>
-   <div class="grid-3">
-     <div class="card card--teal reveal"><h4 data-i18n="why.1.t"></h4><p data-i18n="why.1.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.2.t"></h4><p data-i18n="why.2.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
-     <div class="card card--copper reveal"><h4 data-i18n="why.3.t"></h4><p data-i18n="why.3.p"></p><span class="tag tag--est" data-i18n="tag.est"></span></div>
-     <div class="card card--copper reveal"><h4 data-i18n="why.4.t"></h4><p data-i18n="why.4.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.5.t"></h4><p data-i18n="why.5.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
-     <div class="card card--teal reveal"><h4 data-i18n="why.6.t"></h4><p data-i18n="why.6.p"></p><span class="tag tag--tbc" data-i18n="tag.tbc"></span></div>
-   </div>
-   <p class="sources" data-i18n="why.src"></p>
- </div>
-</section>
 
 <!-- 4 bis. Calculateur -->
 <section id="calcul">
@@ -263,9 +134,6 @@
      <h2 id="catTitle"></h2>
      <p class="lead" id="catLead"></p>
    </div>
-   <div class="aio" id="catAio"></div>
-   <figure class="schema schema--reseau schema--large" data-schema="images/schemas/11_reseau.svg"><img src="images/schemas/11_reseau.svg" alt="" loading="lazy"></figure>
-   <figure class="schema schema--reseau schema--tel" data-schema="images/schemas/11_reseau_tel.svg"><img src="images/schemas/11_reseau_tel.svg" alt="" loading="lazy"></figure>
    <div class="grid-prod" id="catGrid"></div>
    <div class="cat-notes">
      <p class="cat-status" id="catStatus"></p>
@@ -304,34 +172,10 @@
      <h2 id="matTitle"></h2>
      <p class="lead" id="matLead"></p>
    </div>
-   <div id="matGrid"></div>
+   <details class="mat-more" id="matMore"><summary data-i18n="mm.sum"></summary><div id="matGrid"></div></details>
  </div>
 </section>
 
-<section class="alt" id="recois">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="rec.eyebrow"></div>
-     <h2 data-i18n="rec.title"></h2>
-     <p class="lead" data-i18n="rec.lead"></p>
-   </div>
-   <div class="tbl-wrap reveal">
-     <table class="tbl tbl--2">
-       <thead><tr><th colspan="2" data-i18n="rec.th"></th></tr></thead>
-       <tbody>
-         <tr><td data-i18n="rec.1.k"></td><td data-i18n="rec.1.v"></td></tr>
-         <tr><td data-i18n="rec.2.k"></td><td data-i18n="rec.2.v"></td></tr>
-         <tr><td data-i18n="rec.3.k"></td><td data-i18n="rec.3.v"></td></tr>
-         <tr><td data-i18n="rec.4.k"></td><td data-i18n="rec.4.v"></td></tr>
-         <tr><td data-i18n="rec.5.k"></td><td data-i18n="rec.5.v"></td></tr>
-         <tr><td data-i18n="rec.6.k"></td><td data-i18n="rec.6.v"></td></tr>
-         <tr><td data-i18n="rec.7.k"></td><td data-i18n="rec.7.v"></td></tr>
-         <tr><td data-i18n="rec.8.k"></td><td data-i18n="rec.8.v"></td></tr>
-       </tbody>
-     </table>
-   </div>
- </div>
-</section>
 
 <!-- 7. Comment se passe l'achat -->
 <section id="achat">
@@ -350,29 +194,6 @@
  </div>
 </section>
 
-<!-- 8. Ce que nous promettons -->
-<section class="alt" id="promesses">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="pr.eyebrow"></div>
-     <h2 data-i18n="pr.title"></h2>
-   </div>
-   <div class="grid-3">
-     <div class="card card--teal reveal"><h4 data-i18n="pr.1.t"></h4><p data-i18n="pr.1.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="pr.2.t"></h4><p data-i18n="pr.2.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="pr.3.t"></h4><p data-i18n="pr.3.p"></p></div>
-     <div class="card card--copper reveal"><h4 data-i18n="pr.4.t"></h4><p data-i18n="pr.4.p"></p></div>
-     <div class="card card--copper reveal"><h4 data-i18n="pr.5.t"></h4><p data-i18n="pr.5.p"></p></div>
-     <div class="card card--copper reveal"><h4 data-i18n="pr.6.t"></h4><p data-i18n="pr.6.p"></p></div>
-   </div>
-   <div class="pledges reveal">
-     <h3 data-i18n="pr.pub.t"></h3>
-     <ul>
-       <li data-i18n="pr.pub.1"></li><li data-i18n="pr.pub.2"></li><li data-i18n="pr.pub.3"></li><li data-i18n="pr.pub.4"></li><li data-i18n="pr.pub.5"></li>
-     </ul>
-   </div>
- </div>
-</section>
 
 <!-- 9. Vos questions -->
 <section id="faq">
@@ -383,41 +204,16 @@
      <h2 data-i18n="faq.title"></h2>
    </div>
    <div class="faqs">
-     <details class="faq"><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
      <details class="faq"><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
      <details class="faq"><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
      <details class="faq"><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
      <details class="faq"><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
      <details class="faq"><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
      <details class="faq"><summary data-i18n="faq.q7"></summary><p data-i18n="faq.a7"></p></details>
-     <details class="faq"><summary data-i18n="faq.q8"></summary><p data-i18n="faq.a8"></p></details>
-     <details class="faq"><summary data-i18n="faq.q9"></summary><p data-i18n="faq.a9"></p></details>
-     <details class="faq"><summary data-i18n="faq.q10"></summary><p data-i18n="faq.a10"></p></details>
-     <details class="faq"><summary data-i18n="faq.q11"></summary><p data-i18n="faq.a11"></p></details>
-     <details class="faq"><summary data-i18n="faq.q12"></summary><p data-i18n="faq.a12"></p></details>
-     <details class="faq"><summary data-i18n="faq.q13"></summary><p data-i18n="faq.a13"></p></details>
    </div>
  </div>
 </section>
 
-<!-- 10. Les règles d'or -->
-<section class="alt" id="regles">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="ru.eyebrow"></div>
-     <h2 data-i18n="ru.title"></h2>
-   </div>
-   <figure class="schema rules-top schema--large" data-schema="images/schemas/10_regles_or.svg"><img src="images/schemas/10_regles_or.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure><figure class="schema rules-top schema--tel" data-schema="images/schemas/10_regles_or_tel.svg"><img src="images/schemas/10_regles_or_tel.svg" alt="" data-i18n-alt="s10.alt" loading="lazy"></figure>
-   <div class="rules">
-     <div class="rule reveal"><h4 data-i18n="ru.1.t"></h4><p data-i18n="ru.1.p"></p></div>
-     <div class="rule reveal"><h4 data-i18n="ru.2.t"></h4><p data-i18n="ru.2.p"></p></div>
-     <div class="rule reveal"><h4 data-i18n="ru.3.t"></h4><p data-i18n="ru.3.p"></p></div>
-     <div class="rule reveal"><h4 data-i18n="ru.4.t"></h4><p data-i18n="ru.4.p"></p></div>
-     <div class="rule reveal"><h4 data-i18n="ru.5.t"></h4><p data-i18n="ru.5.p"></p></div>
-     <div class="rule reveal"><h4 data-i18n="ru.6.t"></h4><p data-i18n="ru.6.p"></p></div>
-   </div>
- </div>
-</section>
 
 <!-- 11. Installateurs partenaires -->
 <section id="installateurs">
@@ -428,14 +224,6 @@
        <h2 data-i18n="pro.title"></h2>
      </div>
      <p class="lead" data-i18n="pro.lead"></p>
-   </div>
-   <div class="grid-3">
-     <div class="card reveal"><h4 data-i18n="pro.1.t"></h4><p data-i18n="pro.1.p"></p></div>
-     <div class="card reveal"><h4 data-i18n="pro.2.t"></h4><p data-i18n="pro.2.p"></p></div>
-     <div class="card reveal"><h4 data-i18n="pro.3.t"></h4><p data-i18n="pro.3.p"></p></div>
-     <div class="card reveal"><h4 data-i18n="pro.4.t"></h4><p data-i18n="pro.4.p"></p></div>
-     <div class="card reveal"><h4 data-i18n="pro.5.t"></h4><p data-i18n="pro.5.p"></p></div>
-     <div class="card reveal"><h4 data-i18n="pro.6.t"></h4><p data-i18n="pro.6.p"></p></div>
    </div>
    <div class="rulebox">
      <div class="yes reveal"><h4 data-i18n="pro.do.t"></h4><ul><li data-i18n="pro.do.1"></li><li data-i18n="pro.do.2"></li><li data-i18n="pro.do.3"></li><li data-i18n="pro.do.4"></li></ul></div>
@@ -475,21 +263,6 @@
      <div class="eyebrow" data-i18n="ab.eyebrow"></div>
      <h2 data-i18n="ab.title"></h2>
    </div>
-   <div class="vision">
-     <div class="card card--teal reveal"><h4 data-i18n="ab.v1.t"></h4><p data-i18n="ab.v1.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="ab.v2.t"></h4><p data-i18n="ab.v2.p"></p></div>
-     <div class="card card--teal reveal"><h4 data-i18n="ab.v3.t"></h4><p data-i18n="ab.v3.p"></p></div>
-   </div>
-   <div class="mission-q reveal">
-     <div class="eyebrow" data-i18n="ab.m.eyebrow"></div>
-     <blockquote data-i18n="ab.m.q"></blockquote>
-   </div>
-   <div class="words">
-     <div class="word reveal"><b>01</b><h4 data-i18n="ab.w1.t"></h4><p data-i18n="ab.w1.p"></p></div>
-     <div class="word reveal"><b>02</b><h4 data-i18n="ab.w2.t"></h4><p data-i18n="ab.w2.p"></p></div>
-     <div class="word reveal"><b>03</b><h4 data-i18n="ab.w3.t"></h4><p data-i18n="ab.w3.p"></p></div>
-     <div class="word reveal"><b>04</b><h4 data-i18n="ab.w4.t"></h4><p data-i18n="ab.w4.p"></p></div>
-   </div>
    <div class="who">
      <div class="card reveal"><h4 data-i18n="ab.who1.t"></h4><p data-i18n="ab.who1.p"></p></div>
      <div class="card reveal"><h4 data-i18n="ab.who2.t"></h4><p data-i18n="ab.who2.p"></p></div>
@@ -506,7 +279,6 @@
        <div class="eyebrow" data-i18n="cta.eyebrow"></div>
        <h2 data-i18n="cta.title"></h2>
        <p data-i18n="cta.p1"></p>
-       <p data-i18n="cta.p2"></p>
        <a class="wa wa-btn" href="https://wa.me/33635321561" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="wa.btn"></span><span class="wa-num" dir="ltr">+33 6 35 32 15 61</span></a>
        <a class="mail" href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
        <p class="who-sells" data-i18n="cta.who"></p>
@@ -528,9 +300,9 @@
          <option value="pro" data-i18n="l.pro"></option>
        </select></div>
        <fieldset class="full opts opts-app"><legend data-i18n="f.app"></legend><label class="opt"><input type="checkbox" name="app" value="frigo"><span data-i18n="a.frigo"></span></label><label class="opt"><input type="checkbox" name="app" value="lum"><span data-i18n="a.lum"></span></label><label class="opt"><input type="checkbox" name="app" value="tele"><span data-i18n="a.tele"></span></label><label class="opt"><input type="checkbox" name="app" value="ventil"><span data-i18n="a.ventil"></span></label><label class="opt"><input type="checkbox" name="app" value="clim"><span data-i18n="a.clim"></span></label><label class="opt"><input type="checkbox" name="app" value="pompe"><span data-i18n="a.pompe"></span></label></fieldset>
-       <label class="opt full voisins"><input type="checkbox" name="voisins" value="oui"><span data-i18n="f.voisins"></span></label>
+       <input type="hidden" name="voisins" value="">
        <fieldset class="full opts"><legend data-i18n="f.pv"></legend><label class="opt"><input type="radio" name="pv" value="oui" required><span data-i18n="pv.oui"></span></label><label class="opt"><input type="radio" name="pv" value="non"><span data-i18n="pv.non"></span></label><label class="opt"><input type="radio" name="pv" value="nsp"><span data-i18n="pv.nsp"></span></label></fieldset>
-       <fieldset class="full opts"><legend data-i18n="f.rappel"></legend><label class="opt"><input type="radio" name="rappel" value="fr"><span data-i18n="r.fr"></span></label><label class="opt"><input type="radio" name="rappel" value="darija"><span data-i18n="r.darija"></span></label><label class="opt"><input type="radio" name="rappel" value="en"><span data-i18n="r.en"></span></label></fieldset>
+       <fieldset class="full opts f-rappel" hidden><legend data-i18n="f.rappel"></legend><label class="opt"><input type="radio" name="rappel" value="fr"><span data-i18n="r.fr"></span></label><label class="opt"><input type="radio" name="rappel" value="darija"><span data-i18n="r.darija"></span></label><label class="opt"><input type="radio" name="rappel" value="en"><span data-i18n="r.en"></span></label></fieldset>
        <label class="full consent"><input type="checkbox" name="consent" required><span data-i18n="f.consent"></span></label>
        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
        <div class="full"><button type="submit" class="btn btn--primary" data-i18n="f.send"></button></div>
@@ -550,7 +322,7 @@
        <p class="ft-tag" data-i18n="ft.tag"></p>
      </div>
      <div><h5 data-i18n="ft.h1"></h5>
-       <a href="#comprendre" data-i18n="nav.how"></a><a href="#catalogue" data-i18n="nav.gamme"></a><a href="#regles" data-i18n="ru.eyebrow"></a>
+       <a href="#comprendre" data-i18n="nav.how"></a><a href="#catalogue" data-i18n="nav.gamme"></a><a href="bd.html" data-i18n="bd.link"></a>
      </div>
      <div><h5 data-i18n="ft.h2"></h5>
        <a href="#mission" data-i18n="nav.about"></a><a href="#installateurs" data-i18n="nav.pro"></a><a href="#faq" data-i18n="nav.faq"></a>
@@ -581,10 +353,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261207e"></script>
-<script src="catalogue.js?v=20261207e"></script>
-<script src="calc.js?v=20261207e"></script>
-<script src="analytics.js?v=20261207e"></script>
-<script src="materiel.js?v=20261207e"></script>
+<script src="script.js?v=20261208b"></script>
+<script src="catalogue.js?v=20261208b"></script>
+<script src="calc.js?v=20261208b"></script>
+<script src="analytics.js?v=20261208b"></script>
+<script src="materiel.js?v=20261208b"></script>
 </body>
 </html>
