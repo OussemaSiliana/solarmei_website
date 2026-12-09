@@ -1120,3 +1120,20 @@ html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}
 #achat .step p{display:none}
 #catGrid .pcard-plus,#catGrid .pcard-use,#catGrid .pcard-aio,#catPanneaux{display:none}
 .f-rappel[hidden],.opts[hidden]{display:none!important}
+/* Deux gains (09/12) : facture et coupure, exemples chiffrés */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.6rem}
+.g2-c{background:#fff;border:2px solid var(--ink,#111);border-radius:14px;padding:1.4rem 1.4rem 1.2rem;box-shadow:6px 6px 0 var(--ink,#111)}
+.g2-k{font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 .8rem;color:var(--teal,#1F6F6A)}
+.g2-c--cut .g2-k{color:#C2410C}
+.g2-ex{border-top:1px solid var(--line,#E3E8E6);padding:.9rem 0}
+.g2-t{margin:0;font-weight:700;font-size:1rem}
+.g2-s{margin:.15rem 0 .35rem;font-size:.9375rem;color:var(--muted,#4A5856)}
+.g2-v{display:block;font-size:2rem;line-height:1.15;font-weight:800;color:var(--teal,#1F6F6A)}
+.g2-c--cut .g2-v{color:#C2410C}
+.g2-v--sm{font-size:1.25rem;margin-top:.3rem}
+.g2-d{margin:.3rem 0 0;font-size:.9375rem}
+.g2-n{margin:.4rem 0 0;font-size:.9375rem;font-weight:600;border-top:1px solid var(--line,#E3E8E6);padding-top:.8rem}
+.g2-src{margin:1.2rem 0 0;font-size:.875rem;color:var(--muted,#4A5856);max-width:900px}
+.g2-cta{margin:1.2rem 0 0}
+@media (max-width:860px){.g2{grid-template-columns:1fr}.g2-v{font-size:1.7rem}}
+.g2-v--sm{white-space:pre-line}
