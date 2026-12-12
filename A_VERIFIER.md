@@ -322,3 +322,6 @@ Estimations à étayer si possible (étiquette « Estimation » ou mention « en
 3. Pour chaque numéro « introuvable » : retirer l'information du site.
 4. Mettre à jour la date « Dernière mise à jour » de la page Actualités.
 5. Supprimer ce fichier avant la mise en ligne sur `main`.
+
+## Décision du 12/12/2026
+- WhatsApp : le numéro +33 6 35 32 15 61 reste en ligne pour l’instant (décision d’Oussema). Le prompt v3 demande autre chose : à revoir quand un numéro tunisien sera prêt.
