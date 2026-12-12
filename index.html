@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261209a">
+<link rel="stylesheet" href="styles.css?v=20261212a">
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
@@ -52,7 +52,11 @@
        <a href="#cta" class="btn btn--big btn--line"><span data-i18n="hero.go2"></span><i class="bar bar--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i></a>
      </div>
    </div>
-   <figure class="schema hero-vis" data-schema="images/schemas/00_hero_jour.svg"><img src="images/schemas/00_hero_jour.svg" alt="" data-i18n-alt="hero.alt" width="600" height="440"></figure>
+   <a class="hero-ph" href="#apport">
+     <span class="hero-ph-img"><img src="images/produits/saj-h2-6k-ls2-s.webp" alt="" data-i18n-alt="hero.phalt" width="542" height="800"><img src="images/produits/saj-b3-16-0.webp" alt="" width="495" height="800"></span>
+     <span class="hero-kpi hero-kpi--bill"><b data-i18n="hero.k1v"></b><span data-i18n="hero.k1s"></span></span>
+     <span class="hero-kpi hero-kpi--cut"><b data-i18n="hero.k2v"></b><span data-i18n="hero.k2s"></span></span>
+   </a>
  </div>
 </section>
 
@@ -80,14 +84,21 @@
    <div class="g2">
      <article class="g2-c g2-c--bill">
        <h3 class="g2-k" data-i18n="g2.f.k"></h3>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.1t"></p><p class="g2-s" data-i18n="g2.f.1s"></p><b class="g2-v" data-i18n="g2.f.1v"></b><p class="g2-d" data-i18n="g2.f.1d"></p></div>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.2t"></p><p class="g2-s" data-i18n="g2.f.2s"></p><b class="g2-v" data-i18n="g2.f.2v"></b><p class="g2-d" data-i18n="g2.f.2d"></p></div>
+       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.1t"></p><p class="g2-s" data-i18n="g2.f.1a"></p><p class="g2-s" data-i18n="g2.f.1s"></p><div class="g2-row"><b class="g2-v" data-i18n="g2.f.1p"></b><span class="g2-m"><b data-i18n="g2.f.1v"></b><span data-i18n="g2.f.1d"></span></span></div></div>
+       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.2t"></p><p class="g2-s" data-i18n="g2.f.2a"></p><p class="g2-s" data-i18n="g2.f.2s"></p><div class="g2-row"><b class="g2-v" data-i18n="g2.f.2p"></b><span class="g2-m"><b data-i18n="g2.f.2v"></b><span data-i18n="g2.f.2d"></span></span></div></div>
        <p class="g2-n" data-i18n="g2.f.n"></p>
      </article>
      <article class="g2-c g2-c--cut">
        <h3 class="g2-k" data-i18n="g2.c.k"></h3>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.c.1t"></p><b class="g2-v g2-v--sm" data-i18n="g2.c.1v"></b></div>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.c.2t"></p><b class="g2-v g2-v--sm" data-i18n="g2.c.2v"></b></div>
+       <table class="g2-tab">
+         <thead><tr><th></th><th data-i18n="g2.c.h1"></th><th data-i18n="g2.c.h2"></th></tr></thead>
+         <tbody>
+         <tr><th scope="row" data-i18n="g2.c.r1"></th><td data-i18n="g2.c.v1a"></td><td data-i18n="g2.c.v1b"></td></tr>
+         <tr><th scope="row" data-i18n="g2.c.r2"></th><td data-i18n="g2.c.v2a"></td><td data-i18n="g2.c.v2b"></td></tr>
+         <tr><th scope="row" data-i18n="g2.c.r3"></th><td data-i18n="g2.c.v3a"></td><td data-i18n="g2.c.v3b"></td></tr>
+         <tr><th scope="row" data-i18n="g2.c.r4"></th><td data-i18n="g2.c.v4a"></td><td data-i18n="g2.c.v4b"></td></tr>
+         </tbody>
+       </table>
        <p class="g2-n" data-i18n="g2.c.n"></p>
      </article>
    </div>
@@ -356,10 +367,10 @@
  </div>
 </div>
 
-<script src="script.js?v=20261209a"></script>
-<script src="catalogue.js?v=20261209a"></script>
-<script src="calc.js?v=20261209a"></script>
-<script src="analytics.js?v=20261209a"></script>
-<script src="materiel.js?v=20261209a"></script>
+<script src="script.js?v=20261212a"></script>
+<script src="catalogue.js?v=20261212a"></script>
+<script src="calc.js?v=20261212a"></script>
+<script src="analytics.js?v=20261212a"></script>
+<script src="materiel.js?v=20261212a"></script>
 </body>
 </html>
