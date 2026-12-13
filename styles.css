@@ -273,7 +273,9 @@ footer{background:var(--cream2);border-top:1px solid var(--line);padding:3rem 0 
 .foot-note{color:var(--muted);font-size:.875rem;margin-top:.8rem;max-width:70ch}
 
 /* apparition */
-.reveal{opacity:0;transform:translateY(16px);transition:.6s cubic-bezier(.2,.7,.2,1)}
+.reveal{opacity:0;transform:translateY(10px);transition:opacity .35s cubic-bezier(.2,.7,.2,1),transform .35s cubic-bezier(.2,.7,.2,1)}
+html:not(.sm-js) .reveal{opacity:1;transform:none}
+.reveal:nth-child(2){transition-delay:50ms}.reveal:nth-child(3){transition-delay:100ms}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
@@ -1166,3 +1168,20 @@ html:not([data-cc="TN"]) .nw-pill,html:not([data-cc="TN"]) #actu{display:none}
 .hero-ph-img img{max-width:44%;object-fit:contain}
 @media (max-width:560px){.g2-row{flex-direction:column;align-items:flex-start;gap:.3rem}}
 .g2-row .g2-v,.g2-tab td{direction:ltr;unicode-bidi:isolate}
+
+/* Mouvement (déc. 2026) : bascule d'affichage en fondu, ancres sous l'en-tête, fenêtres et menu doux */
+html.th-swap *,html.th-swap *::before,html.th-swap *::after{transition:none!important}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.24s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+@media (prefers-reduced-motion:reduce){::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+html{scroll-padding-top:calc(var(--hdr,70px) + 12px);scrollbar-gutter:stable}
+section,#catGrid{scroll-margin-top:0}
+@media (prefers-reduced-motion:no-preference){
+ .pmodal.open{animation:smFade .2s ease-out}
+ .pmodal.open .pm-box{animation:smPop .26s cubic-bezier(.2,.7,.2,1)}
+ .nav-links.open{animation:smMenu .2s cubic-bezier(.2,.7,.2,1);transform-origin:top}
+}
+@keyframes smFade{from{opacity:0}}
+@keyframes smPop{from{opacity:0;transform:translateY(12px) scale(.985)}}
+@keyframes smMenu{from{opacity:0;transform:translateY(-6px)}}
+.btn{transition:background-color .18s,color .18s,border-color .18s,transform .18s,filter .18s}
+.faq summary::after{transition:transform .2s cubic-bezier(.2,.7,.2,1)}
