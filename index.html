@@ -11,11 +11,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261212a">
+<link rel="stylesheet" href="styles.css?v=20261213h">
 <link rel="stylesheet" href="chams.css?v=20261213g" id="chamsCss">
 <link rel="stylesheet" href="bd.css?v=20261213g">
-<script>try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
-<style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}html[data-theme="nuit"] #smSplash{background:#EFE6D6}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+<script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
+<style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .22s ease-out,visibility .22s}#smSplash.out{opacity:0;visibility:hidden}html[data-theme="nuit"] #smSplash{background:#EFE6D6}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .5s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
 <header>
@@ -40,7 +40,7 @@
 </header>
 
 <div id="smSplash" aria-hidden="true"><img src="images/logo.svg" alt="" width="300" height="139"><span class="sp-bar"><i></i></span></div>
-<script>(function(){var s=document.getElementById('smSplash');try{if(sessionStorage.getItem('smSplash')||matchMedia('(prefers-reduced-motion: reduce)').matches){s.remove();return}sessionStorage.setItem('smSplash','1')}catch(e){}var d=false;function off(){if(d)return;d=true;s.classList.add('out');setTimeout(function(){s.remove()},400)}addEventListener('DOMContentLoaded',function(){setTimeout(off,450)});setTimeout(off,800)})();</script>
+<script>(function(){var s=document.getElementById('smSplash');try{if(sessionStorage.getItem('smSplash')||matchMedia('(prefers-reduced-motion: reduce)').matches){s.remove();return}sessionStorage.setItem('smSplash','1')}catch(e){}var d=false;function off(){if(d)return;d=true;s.classList.add('out');setTimeout(function(){s.remove()},260)}addEventListener('DOMContentLoaded',function(){setTimeout(off,120)});setTimeout(off,600)})();</script>
 <main id="top">
 
 <!-- 1. Bandeau -->
@@ -383,11 +383,11 @@
  </div>
 </div>
 
-<script src="script.js?v=20261213d"></script>
+<script src="script.js?v=20261213h"></script>
 <script src="catalogue.js?v=20261213f"></script>
 <script src="calc.js?v=20261213d"></script>
 <script src="analytics.js?v=20261212a"></script>
 <script src="materiel.js?v=20261213d"></script>
-<script>(function(){var b=document.getElementById("thBtn"),r=document.documentElement,c=document.getElementById("chamsCss"),nx={clair:"nuit",nuit:"bd",bd:"clair"};function cur(){return r.dataset.theme||"clair"}function lab(){var t=b.querySelector(".th-to-"+nx[cur()]);if(t){b.setAttribute("aria-label",t.textContent);b.title=t.textContent}}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}lab()}setTimeout(lab,400);document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".lang button"))setTimeout(lab,50)});b.addEventListener("click",function(){set(nx[cur()])})})();</script>
+<script>(function(){var b=document.getElementById("thBtn"),r=document.documentElement,c=document.getElementById("chamsCss"),nx={clair:"nuit",nuit:"bd",bd:"clair"};function cur(){return r.dataset.theme||"clair"}function lab(){var t=b.querySelector(".th-to-"+nx[cur()]);if(t){b.setAttribute("aria-label",t.textContent);b.title=t.textContent}}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}lab()}setTimeout(lab,400);document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".lang button"))setTimeout(lab,50)});b.addEventListener("click",function(){var t=nx[cur()];if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})})})();</script>
 </body>
 </html>

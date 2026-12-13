@@ -1424,7 +1424,7 @@ function applyLang(l){
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
 document.getElementById('burger').addEventListener('click', e => { const o = document.getElementById('navlinks').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', o); });
 document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => { document.getElementById('navlinks').classList.remove('open'); document.getElementById('burger').setAttribute('aria-expanded', 'false'); }));
-const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: 0, rootMargin: '0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 /* WhatsApp SolarMei : lien wa.me avec un message prérempli dans la langue du site. */
