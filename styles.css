@@ -1185,3 +1185,8 @@ section,#catGrid{scroll-margin-top:0}
 @keyframes smMenu{from{opacity:0;transform:translateY(-6px)}}
 .btn{transition:background-color .18s,color .18s,border-color .18s,transform .18s,filter .18s}
 .faq summary::after{transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+/* Menu téléphone (13/12) : panneau plein écran sous l'en-tête, la page ne dépasse plus dessous */
+@media (max-width:560px){
+ .nav-links.open{position:absolute!important;top:100%!important;left:0!important;right:0!important;width:auto!important;height:100dvh;max-height:none!important;overflow-y:auto;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;transform:none;padding:1rem 1.4rem calc(2rem + var(--hdr,70px))!important;background:var(--cream,#fff)}
+ html:has(.nav-links.open){overflow:hidden}
+}
