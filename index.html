@@ -12,13 +12,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261212a">
-<link rel="stylesheet" href="chams.css?v=20261213a">
+<link rel="stylesheet" href="chams.css?v=20261213b">
+<script>try{if(localStorage.getItem("smTheme")==="nuit")document.documentElement.dataset.theme="nuit"}catch(e){}</script>
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
 <body>
 <header>
  <div class="wrap nav">
    <a class="brand" href="#top"><img src="images/logo.svg" alt="SolarMei" width="96" height="44"></a>
+   <button type="button" class="th-btn" id="thBtn" aria-pressed="false"><i aria-hidden="true"></i><span class="th-l" data-i18n="th.nuit"></span><span class="th-n" data-i18n="th.clair"></span></button>
    <button class="burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navlinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
@@ -57,7 +59,7 @@
        <a class="hero-kpi hero-kpi--cut" href="#apport"><b data-i18n="hero.k2v"></b><span data-i18n="hero.k2s"></span></a>
      </div>
    </div>
-   <figure class="hero-art" aria-hidden="true"><img src="images/schemas/hero_arc.svg" alt="" width="680" height="360"></figure>
+   <figure class="hero-art" aria-hidden="true"><img class="th-l" src="images/schemas/hero_arc.svg" alt="" width="680" height="360"><img class="th-n" src="images/schemas/hero_arc_nuit.svg" alt="" width="680" height="360" loading="lazy"></figure>
  </div>
 </section>
 
@@ -380,5 +382,6 @@
 <script src="calc.js?v=20261212a"></script>
 <script src="analytics.js?v=20261212a"></script>
 <script src="materiel.js?v=20261212a"></script>
+<script>(function(){var b=document.getElementById("thBtn"),r=document.documentElement;function s(){var n=r.dataset.theme==="nuit";b.setAttribute("aria-pressed",n?"true":"false");var t=b.querySelector(n?".th-n":".th-l");if(t)b.setAttribute("aria-label",t.textContent);b.title=t?t.textContent:""}setTimeout(s,400);document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".lang button"))setTimeout(s,50)});b.addEventListener("click",function(){if(r.dataset.theme==="nuit"){delete r.dataset.theme;try{localStorage.removeItem("smTheme")}catch(e){}}else{r.dataset.theme="nuit";try{localStorage.setItem("smTheme","nuit")}catch(e){}}s()})})();</script>
 </body>
 </html>
