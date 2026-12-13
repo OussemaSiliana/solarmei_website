@@ -1428,7 +1428,7 @@ const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting)
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 /* WhatsApp SolarMei : lien wa.me avec un message prérempli dans la langue du site. */
-const SM_WA = '33635321561';
+const SM_WA = '21655001879';
 function smWaLinks(){
   const href = 'https://wa.me/' + SM_WA + '?text=' + encodeURIComponent(T('wa.msg') || '');
   document.querySelectorAll('a.wa').forEach(a => { a.href = href; });
