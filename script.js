@@ -1613,7 +1613,7 @@ document.addEventListener('smlang', smDur);
 function smHdr(){ const h = document.querySelector('header'); if(h) document.documentElement.style.setProperty('--hdr', h.offsetHeight + 'px'); }
 addEventListener('resize', smHdr); smHdr(); smDur();
 /* Bulle WhatsApp : visible une fois le haut de page passé (masquée seulement sur téléphone, voir styles.css). */
-(function(){const f=document.querySelector('.wa-float');if(!f)return;const s=()=>f.classList.toggle('on',scrollY>200);addEventListener('scroll',s,{passive:true});s();})();
+(function(){const f=document.querySelector('.wa-float');if(!f)return;let t;const s=()=>{f.classList.toggle('on',scrollY>200);f.classList.add('sc');clearTimeout(t);t=setTimeout(()=>f.classList.remove('sc'),700);};addEventListener('scroll',s,{passive:true});s();})();
 
 /* Arrivée sur une ancre (#cta, #faq…) depuis une autre page : les dessins s'insèrent après le saut et allongent la page.
    On garde la cible en vue pendant le chargement, tant que le visiteur n'a pas défilé lui-même. */
