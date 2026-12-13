@@ -153,10 +153,9 @@ footer::before{content:"";position:absolute;top:0;inset-inline:0;height:24px;bac
 :lang(ar) .th-btn,[lang="zh-CN"] .th-btn{letter-spacing:.02em}
 .th-btn i{width:14px;height:14px;border-radius:50%;border:1.5px solid currentColor;background:#0F3533}
 .th-btn:hover{border-color:var(--teal)}
-.th-n{display:none!important}
-html[data-theme="nuit"] .th-n{display:inline!important}
-html[data-theme="nuit"] .th-l{display:none!important}
-html[data-theme="nuit"] .hero-art img.th-n{display:block!important}
+.hero-art .th-n{display:none!important}
+html[data-theme="nuit"] .hero-art .th-n{display:block!important}
+html[data-theme="nuit"] .hero-art .th-l{display:none!important}
 .nav .th-btn{order:9;margin-inline-start:auto}
 .nav .th-btn+.burger{margin-inline-start:10px!important}
 @media (min-width:1400px){.nav .th-btn{order:11;margin-inline-start:12px}}
@@ -213,7 +212,7 @@ html[data-theme="nuit"] .calc-app.on small,html[data-theme="nuit"] .calc-app.on 
 html[data-theme="nuit"] :is(.wa-btn span,.wa-btn small,.wa-btn b){color:var(--ink)!important}
 html[data-theme="nuit"] .wa-btn svg{color:#8FCFCB}
 html[data-theme="nuit"] .cat-status{color:var(--ink)!important}
-@media (min-width:1400px){.nav .th-btn{width:40px;padding:0;justify-content:center;order:11;margin-inline-start:10px}.nav .th-btn span{display:none!important}}
+@media (min-width:1400px){.nav .th-btn{width:40px;padding:0;justify-content:center;order:11;margin-inline-start:10px}.nav .th-btn .th-to{display:none!important}}
 html[data-theme="nuit"] :is(.sol-h,.sol-sub,.sol small,.pcard small){color:var(--muted)!important}
 @media (min-width:1400px){.nav .th-btn{flex:none;min-width:40px;height:40px}}
 html[data-theme="nuit"] :is(.form-ok.is-ok,.wa-btn,.pf-big span,.pf-p,.nw .lead,.nw-us p){color:var(--ink)!important}
