@@ -11,10 +11,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261213p">
-<link rel="stylesheet" href="chams.css?v=20261213k" id="chamsCss">
+<link rel="stylesheet" href="styles.css?v=20261213q">
+<link rel="stylesheet" href="chams.css?v=20261213l" id="chamsCss">
 <link rel="stylesheet" href="bd.css?v=20261213q">
-<script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
+<script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd"||t==="min")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .22s ease-out,visibility .22s}#smSplash.out{opacity:0;visibility:hidden}html[data-theme="nuit"] #smSplash{background:#EFE6D6}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .5s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SolarMei SUARL","url":"https://solarmei.com/","logo":"https://solarmei.com/images/logo.svg","email":"contact@solarmei.com","telephone":"+216 55 001 879","address":{"@type":"PostalAddress","addressLocality":"Aïn Zaghouan, Tunis","addressCountry":"TN"},"areaServed":"TN"}</script>
 </head>
@@ -22,6 +22,7 @@
 <header>
  <div class="wrap nav">
    <a class="brand" href="#top"><img src="images/logo.svg" alt="SolarMei" width="96" height="44"></a>
+   <div class="th-wrap"><button type="button" class="th-ico" id="thIco" aria-haspopup="true" aria-expanded="false" data-i18n-aria="th.lbl" aria-label="Affichage"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg></button><div class="th-pop" id="thPop" hidden><button type="button" data-th="clair" data-i18n="th.clair"></button><button type="button" data-th="nuit" data-i18n="th.nuit"></button><button type="button" data-th="min" data-i18n="th.min"></button><button type="button" data-th="bd" data-i18n="th.bd"></button></div></div>
    <button class="burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navlinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
@@ -96,7 +97,7 @@
      <div class="eyebrow" data-i18n="ap.e"></div>
      <h2 data-i18n="ap.t"></h2>
    </div>
-   <figure class="sm-fig reveal" data-fig="gain_facture"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_facture-tel.svg"><img src="images/schemas/gain_facture.svg" width="960" height="540" alt="" data-i18n-alt="fig.gain" loading="lazy" decoding="async"></picture></figure>
+   <figure class="sm-fig reveal" data-fig="gain_facture"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_facture-tel.svg"><img src="images/schemas/gain_facture.svg" width="960" height="572" alt="" data-i18n-alt="fig.gain" loading="lazy" decoding="async"></picture></figure>
    <div class="g2 g2--one">
 
      <article class="g2-c g2-c--cut">
@@ -365,7 +366,7 @@
      <span><svg class="tn-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#E70013"/><circle cx="15" cy="10" r="5" fill="#fff"/><circle cx="15" cy="10" r="3.75" fill="#E70013"/><circle cx="15.95" cy="10" r="3" fill="#fff"/><path d="M14.3 10l2.95-.96-1.82 2.51V8.45l1.82 2.51z" fill="#E70013"/></svg><span data-i18n="ft.legal"></span></span>
      <span class="ft-stats" data-i18n="ft.stats"></span>
      <span><a href="terms.html" data-i18n="ft.mentions"></a> · <a href="privacy.html" data-i18n="ft.privacy"></a></span>
-     <span class="th-sw" id="thSw"><span data-i18n="th.lbl"></span> <button type="button" data-th="clair" data-i18n="th.clair"></button> · <button type="button" data-th="nuit" data-i18n="th.nuit"></button> · <button type="button" data-th="bd" data-i18n="th.bd"></button></span>
+     <span class="th-sw" id="thSw"><span data-i18n="th.lbl"></span> <button type="button" data-th="clair" data-i18n="th.clair"></button> · <button type="button" data-th="nuit" data-i18n="th.nuit"></button> · <button type="button" data-th="min" data-i18n="th.min"></button> · <button type="button" data-th="bd" data-i18n="th.bd"></button></span>
    </div>
    <p class="foot-note" data-i18n="ft.note"></p>
  </div>
@@ -382,11 +383,11 @@
  </div>
 </div>
 
-<script src="script.js?v=20261213u"></script>
+<script src="script.js?v=20261213v"></script>
 <script src="catalogue.js?v=20261213g"></script>
 <script src="calc.js?v=20261213d"></script>
 <script src="analytics.js?v=20261212a"></script>
 <script src="materiel.js?v=20261213d"></script>
-<script>(function(){var w=document.getElementById("thSw"),r=document.documentElement,c=document.getElementById("chamsCss");function cur(){return r.dataset.theme||"clair"}function mark(){w.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.th===cur())})}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}mark()}mark();w.addEventListener("click",function(e){var x=e.target.closest("button[data-th]");if(!x||x.dataset.th===cur())return;var t=x.dataset.th;if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})})})();</script>
+<script>(function(){var r=document.documentElement,c=document.getElementById("chamsCss"),ico=document.getElementById("thIco"),pop=document.getElementById("thPop");function cur(){return r.dataset.theme||"clair"}function mark(){document.querySelectorAll("button[data-th]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.th===cur())})}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}mark()}function close(){pop.hidden=true;ico.setAttribute("aria-expanded","false")}mark();ico.addEventListener("click",function(e){e.stopPropagation();pop.hidden=!pop.hidden;ico.setAttribute("aria-expanded",String(!pop.hidden))});document.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("button[data-th]");if(!x){if(!pop.hidden&&!e.target.closest(".th-pop"))close();return}close();if(x.dataset.th===cur())return;var t=x.dataset.th;if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")close()})})();</script>
 </body>
 </html>

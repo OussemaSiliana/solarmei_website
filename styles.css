@@ -1235,3 +1235,14 @@ section,#catGrid{scroll-margin-top:0}
 @media (max-width:560px){.fd-l{min-width:0;width:100%}.fd-act{margin-inline-start:0}}
 /* Texte plus léger : sur-titres numérotés, introduction du schéma et note répétée retirés */
 main .head > .eyebrow,#comprendre .head > .lead,.qk-note{display:none}
+/* Choix d'affichage : petite icône dans l'en-tête, menu court */
+.th-wrap{position:relative;order:9;margin-inline-start:.25rem;display:flex;align-items:center}
+@media (max-width:1399px){.nav .th-wrap{margin-inline-start:auto}.nav .burger{margin-inline-start:.25rem!important}}
+.th-ico{display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;background:none;color:inherit;opacity:.6;cursor:pointer;border-radius:50%}
+.th-ico:hover,.th-ico[aria-expanded="true"]{opacity:1}
+.th-pop{position:absolute;top:calc(100% + 6px);inset-inline-end:0;z-index:60;display:grid;min-width:9.5rem;padding:.35rem;background:#fff;color:#16262A;border:1px solid #DCE3E1;border-radius:10px}
+.th-pop[hidden]{display:none}
+.th-pop button{font:inherit;font-size:.9375rem;text-align:start;padding:.5rem .7rem;border:0;background:none;color:inherit;cursor:pointer;border-radius:6px}
+.th-pop button:hover{background:#F2F5F4}
+.th-pop button[aria-pressed="true"]{font-weight:700}
+.th-pop button[aria-pressed="true"]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#FF883F;margin-inline-end:.5rem;vertical-align:2px}
