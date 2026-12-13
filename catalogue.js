@@ -11,7 +11,7 @@ const CAT_L = {
   aioB:'+ Vos panneaux',
   aioBs:'Si vous en avez ou en voulez, posés par l’installateur',
   aioC:'= Circuits secourus',
-  aioCs:'Le kit prend le relais tout seul à la coupure',
+  aioCs:'L\'onduleur prend le relais tout seul à la coupure',
   aioP:'Signature : onduleur et batterie dans un seul meuble, empilable.',
   aioTag:'Onduleur + batterie, assortis',
   aioTagP:'Tout-en-un · un seul meuble',
@@ -36,7 +36,7 @@ const CAT_L = {
   aioB:'+ Your solar panels',
   aioBs:'If you have or want them, fitted by the installer',
   aioC:'= Circuits backed up',
-  aioCs:'The kit takes over on its own when the power cuts',
+  aioCs:'The inverter takes over on its own when the power cuts',
   aioP:'Signature: inverter and battery in one cabinet, stackable.',
   aioTag:'Inverter + battery, matched',
   aioTagP:'All-in-one · single cabinet',
@@ -61,7 +61,7 @@ const CAT_L = {
   aioB:'+ ألواحك الشمسية',
   aioBs:'إن كانت لديك أو أردتها، يركّبها المركّب',
   aioC:'= الدوائر المؤمَّنة',
-  aioCs:'يتولّى الطقم التزويد تلقائيًا عند الانقطاع',
+  aioCs:'يتولّى العاكس التزويد تلقائيًا عند الانقطاع',
   aioP:'⁦Signature⁩: العاكس والبطارية في خزانة واحدة، قابلة للتكديس.',
   aioTag:'عاكس + بطارية، متوافقان',
   aioTagP:'الكلّ في واحد · خزانة واحدة',
@@ -86,7 +86,7 @@ const CAT_L = {
   aioB:'+ 您的光伏板',
   aioBs:'已有或想加装的光伏板，由安装商安装',
   aioC:'= 备用电路',
-  aioCs:'停电时套装自动接管',
+  aioCs:'停电时逆变器自动接管',
   aioP:'Signature：逆变器与电池集于一个机柜，可堆叠。',
   aioTag:'逆变器 + 电池，预先匹配',
   aioTagP:'一体化 · 单一机柜',
@@ -114,11 +114,11 @@ const R26 = {fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6
 const R4 = {fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'};
 
 const PRODUITS = [
- {id:'sm5', kwh:5, vente:true, brand:'SAJ', plus:PLUS_SAJ,
+ {id:'sm5', kwh:5.12, vente:true, brand:'SAJ', plus:PLUS_SAJ,
   name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي ⁦5 kWh⁩', zh:'基础 5 kWh'},
-  hours:{fr:'1 h 30 → 8 h 15', en:'1.5 h → 8 h 15 min', ar:'من 1h30 إلى 8h15', zh:'1 小时 30 分 → 8 小时 15 分'},
+  hours:{fr:'1 h 30 → 8 h 30', en:'1.5 h → 8.5 h', ar:'من 1h30 إلى 8h30', zh:'1 小时 30 分 → 8 小时 30 分'},
   range:R26, climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
-  usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h 15.', en:'Fridge, lights, router, TV and fan: about 8 h 15 min.', ar:'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات وربع.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时 15 分。'},
+  usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h 30.', en:'Fridge, lights, router, TV and fan: about 8.5 h.', ar:'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات ونصف.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时 30 分。'},
   compo:{fr:[SAJ_INV.fr,'Batterie SAJ B3 LFP 5 kWh',STEG_DEV.fr], en:[SAJ_INV.en,'SAJ B3 5 kWh LFP battery',STEG_DEV.en], ar:[SAJ_INV.ar,'بطارية SAJ B3 LFP 5 kWh',STEG_DEV.ar], zh:[SAJ_INV.zh,'SAJ B3 5 kWh 磷酸铁锂电池',STEG_DEV.zh]}},
 
  {id:'sig5', kwh:5.12, vente:true, aio:true, mod:1, brand:'Livoltek', plus:PLUS_SIG,
@@ -183,12 +183,27 @@ function smColonne(n){
     '<rect x="38" y="' + y0 + '" width="44" height="32" rx="5" fill="#fff" stroke="currentColor" stroke-width="2"/><rect x="46" y="' + (y0 + 8) + '" width="16" height="9" rx="2" fill="#2F8784"/><circle cx="72" cy="' + (y0 + 12.5) + '" r="3" fill="#FF883F"/>' + m + '</svg>';
 }
 const SM_PHOTO_T = {fr:'Photo fabricant', en:'Manufacturer photo', ar:'صورة المصنّع', zh:'制造商图片'};
+/* Appareils muraux SAJ : onduleur à gauche, batterie(s) à droite, reliés par un câble. Dessin, pas une photo. */
+function smMural(n, big){
+  const bh = big ? 92 : 58, by = 138 - bh;
+  let b = '';
+  for(let i = 0; i < n; i++){ const x = 66 + i * 30; b += '<rect x="' + x + '" y="' + by + '" width="26" height="' + bh + '" rx="4" fill="#E3F1F0" stroke="currentColor" stroke-width="2"/><path d="M' + (x + 7) + ' ' + (by + 12) + 'h12" stroke="currentColor" stroke-width="1.6" opacity=".45" stroke-linecap="round"/>'; }
+  const w = 66 + n * 30;
+  return '<svg viewBox="8 22 ' + (w + 4) + ' 124" aria-hidden="true"><ellipse cx="' + ((w + 18) / 2) + '" cy="140" rx="' + (w / 2) + '" ry="4" fill="currentColor" opacity=".12"/>' +
+    '<rect x="16" y="34" width="40" height="56" rx="5" fill="#fff" stroke="currentColor" stroke-width="2"/><rect x="23" y="42" width="16" height="9" rx="2" fill="#2F8784"/><circle cx="48" cy="46.5" r="3" fill="#FF883F"/>' +
+    '<path d="M36 90v14q0 6 6 6h24" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>' + b + '</svg>';
+}
+const SM_MURAL = {sm5:[1,false], sm16:[1,true], au32:[2,true]};
+const SM_DRAW_SAJ = {fr:'appareils muraux', en:'wall-mounted units', ar:'أجهزة جدارية', zh:'壁挂设备'};
+const SM_DRAW_LIV = {fr:'un seul meuble', en:'one cabinet', ar:'خزانة واحدة', zh:'一体机柜'};
+/* Même règle pour les cinq cartes : un dessin. Les photos fabricant sont dans « Détails » et « Le matériel ». */
 function smVisuel(p){
-  const f = SM_PHOTO[p.id];
-  if(p.aio) return '<span class="vis-plug vis-col">' + smColonne(p.mod) + '</span><span class="vis-cap">' + esc(SM_DRAW_T[CATLANG] || SM_DRAW_T.fr) + ' · <span dir="ltr">Livoltek iPower</span></span>';
-  if(f) return '<img class="vis-photo" src="images/produits/' + f[0] + '.webp" alt="' + esc(f[1]) + '" width="450" height="300" loading="lazy" decoding="async"><span class="vis-cap">' + esc(SM_PHOTO_T[CATLANG] || SM_PHOTO_T.fr) + ' · <span dir="ltr">' + esc(f[1]) + '</span></span>';
+  const d = esc(SM_DRAW_T[CATLANG] || SM_DRAW_T.fr), m = SM_MURAL[p.id];
+  if(p.aio) return '<span class="vis-plug vis-col">' + smColonne(p.mod) + '</span><span class="vis-cap">' + d + ' · <span dir="ltr">Livoltek</span>' + SEP[CATLANG] + esc(SM_DRAW_LIV[CATLANG]) + '</span>';
+  if(m) return '<span class="vis-plug vis-col">' + smMural(m[0], m[1]) + '</span><span class="vis-cap">' + d + ' · <span dir="ltr">SAJ</span>' + SEP[CATLANG] + esc(SM_DRAW_SAJ[CATLANG]) + '</span>';
   return '<span class="vis-plug" aria-hidden="true">' + SM_IC.plug + '</span>';
 }
+const SM_PM_T = {fr:'Photo fabricant · modèle indicatif', en:'Manufacturer photo · indicative model', ar:'صورة المصنّع · طراز للاسترشاد', zh:'制造商图片 · 型号仅供参考'};
 
 /* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
 const SM_IC = {
@@ -247,6 +262,7 @@ function smOpenProd(id){
   document.getElementById('pmName').textContent = p.name[L];
   const blk = (h, inner) => '<div class="pm-block"><h4>' + esc(h) + '</h4>' + inner + '</div>';
   document.getElementById('pmBody').innerHTML =
+    (SM_PHOTO[p.id] ? '<figure class="pm-photo"><span><img src="images/produits/saj-h2-6k-ls2-s.webp" alt="SAJ H2" width="542" height="800" loading="lazy" decoding="async"><img src="images/produits/' + SM_PHOTO[p.id][0] + '.webp" alt="' + esc(SM_PHOTO[p.id][1]) + '" width="450" height="300" loading="lazy" decoding="async"></span><figcaption>' + esc(SM_PM_T[L] || SM_PM_T.fr) + '</figcaption></figure>' : '') +
     '<div class="pm-power"><b><span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + SEP[L] + '<span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></em></div>' +
     (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
     (p.steps ? blk(t.how, '<p>' + esc(p.note[L]) + '</p>')
@@ -354,7 +370,7 @@ function smRenderQuick(){
 /* Laquelle choisir ? Trois questions ; la plus petite solution qui couvre le besoin est mise en avant.
    Heures : tableau g2 (batterie pleine, sans soleil, estimation). Besoin : quelques heures 4 h, une nuit 10 h, plus d'un jour 24 h. */
 const FD_ROW = {sm5:1, sig5:1, sig10:2, sm16:3, au32:4};
-const FD_H = {sm5:[8.25,3], sig5:[8.5,3], sig10:[17.25,6], sm16:[27,9.5], au32:[54,19]};
+const FD_H = {sm5:[8.5,3], sig5:[8.5,3], sig10:[17.25,6], sm16:[27,9.5], au32:[54,19]};
 const FD_FMT = {m:['sig5','sig10'], w:['sm5','sm16','au32'], x:['sm5','sig5','sig10','sm16','au32']};
 const FD = {clim:null, dur:null, fmt:'x'};
 function smFinder(){

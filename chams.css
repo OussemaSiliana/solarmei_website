@@ -210,13 +210,10 @@ html[data-theme="nuit"] .wa-btn svg{color:#133F3D}
 @media (min-width:1400px){.nav .th-btn{width:40px;padding:0;justify-content:center;order:11;margin-inline-start:10px}.nav .th-btn .th-to{display:none!important}}
 @media (min-width:1400px){.nav .th-btn{flex:none;min-width:40px;height:40px}}
 html[data-theme="nuit"] .pcard-vis .vis-cap.vis-cap{background:#EFE6D6!important}
-html[data-theme="nuit"] body a.wa.wa-float.wa-float{background:#133F3D!important;color:#EFE6D6!important}html[data-theme="nuit"] .wa-float *{color:#EFE6D6!important}
 /* ===== Revue DA (13/12) ===== */
 .calc-bar{background:var(--line-soft)!important}
 .calc-bar i{background:var(--teal-d)!important}
 .calc-row.is-trial .calc-bar i{background:var(--line)!important}
-.wa-float{background:var(--teal-d)!important;color:#fff!important}
-.wa-float:hover{background:var(--teal)!important}
 .wa-btn svg{background:var(--teal-l)!important;color:var(--teal-d)!important}
 .cat-notes .cat-status{background:var(--mist)!important;color:var(--ink)!important;border:1.5px solid var(--line)}
 .pcard-sub{font-weight:500!important;color:var(--muted)!important;font-size:16px}
@@ -251,5 +248,5 @@ html[data-theme="min"] :is(.sol,.pcard,.g2-c,.calc-card,.finder){border:1px soli
 html[data-theme="min"] .sols .sol.is-match{outline-color:var(--ink)}
 html[data-theme="min"] :is(.ch-n,.steps .step-n,.pillar .pl-n,.sch-n){clip-path:none!important;border-radius:0!important;background:var(--ink)!important}
 html[data-theme="min"] .nav-links a{font-weight:500}
-html[data-theme="min"] a.wa.wa-float{background:var(--ink)!important;color:#fff!important;border-radius:0!important}
+
 html[data-theme="min"]:not([dir="rtl"]) .fig-svg svg{font-family:'Inter',system-ui,sans-serif}
