@@ -1319,3 +1319,9 @@ html[data-theme="min"] body a.wa.wa-float{border-radius:0}
 .pm-photo figcaption{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
 .pcard-vis img.vis-photo,.sol-vis img.vis-photo{position:absolute;inset:0}
 .wp-opt.wp-free{background:transparent;border-style:dashed}
+/* Téléphone : le schéma Produire/Stocker/Utiliser passe entre la phrase et les chiffres, en petit (13/12/2026). */
+@media (max-width:900px){html .hero .hero-art.pv-wrap{order:4!important;max-width:240px!important;margin:.2rem auto .4rem!important}}
+/* Bulle WhatsApp : logo seul pendant le défilement, libellé à l'arrêt, pour ne pas cacher les cartes. */
+html body a.wa.wa-float{transition:padding .2s,opacity .25s,transform .25s}
+html body a.wa.wa-float.sc{padding:0;width:48px;justify-content:center;gap:0}
+html body a.wa.wa-float.sc .wa-lbl{display:none}
