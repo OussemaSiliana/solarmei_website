@@ -19,7 +19,7 @@ const CAT_L = {
   eyebrow:'La gamme', title:'Choisissez vos heures de secours.',
   lead:'Onduleur hybride et batterie lithium-fer-phosphate (LFP), séparés ou dans un seul meuble, posés par un installateur agréé. Heures estimées batterie pleine, sans soleil.',
   hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', climP:'Une clim inverter branchée dessus', price:'Prix sur devis',
-  details:'Détails', notify:'Être prévenu', callKit:'Demander ce kit', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour le kit {k}.', waResa:'Bonjour SolarMei, je voudrais réserver le kit {k}, sans paiement.',
+  details:'Détails', notify:'Être prévenu', callKit:'Demander un devis', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour la solution {k}.', waResa:'Bonjour SolarMei, je voudrais réserver la solution {k}, sans paiement.',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
   status:'Marques retenues : SAJ (onduleur et batterie séparés) et Livoltek (tout-en-un). Contrat fournisseur en cours. Le modèle exact, accepté par la STEG, est écrit sur votre devis.',
   money:'Prix ferme sur devis, pose comprise, le même pour tous, écrit avant toute commande. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
@@ -44,7 +44,7 @@ const CAT_L = {
   eyebrow:'The range', title:'Choose your hours of backup.',
   lead:'Hybrid inverter and lithium iron phosphate (LFP) battery, separate or in one cabinet, fitted by an approved installer. Hours estimated on a full battery, without sun.',
   hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', climP:'One inverter A/C plugged into it', price:'Price on quotation',
-  details:'Details', notify:'Notify me', callKit:'Request this kit', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} kit.', waResa:'Hello SolarMei, I would like to reserve the {k} kit, with no payment.',
+  details:'Details', notify:'Notify me', callKit:'Request a quote', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} solution.', waResa:'Hello SolarMei, I would like to reserve the {k} solution, with no payment.',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
   status:'Selected brands: SAJ (separate inverter and battery) and Livoltek (all-in-one). Supplier contract in progress. The exact model, accepted by STEG, is written on your quote.',
   money:'Firm price on the quote, installation included, the same for everyone, written before any order. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
@@ -69,7 +69,7 @@ const CAT_L = {
   eyebrow:'المجموعة', title:'اختر ساعات التشغيل الاحتياطي.',
   lead:'عاكس هجين وبطارية ليثيوم-حديد-فوسفات (LFP)، منفصلان أو في خزانة واحدة، يركّبهما مركّب معتمد. الساعات مقدّرة والبطارية مشحونة بالكامل، ودون شمس.',
   hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', climP:'مكيّف إنفرتر موصول بها', price:'السعر حسب عرض السعر',
-  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب هذا الطقم', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لطقم «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز طقم «{k}»، دون دفع.',
+  details:'التفاصيل', notify:'أعلمني', callKit:'اطلب عرض سعر', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لحلّ «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز حلّ «{k}»، دون دفع.',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
   status:'العلامات المختارة: SAJ (عاكس وبطارية منفصلان) وLivoltek (الكلّ في واحد). عقد المورّد قيد الإبرام. الطراز الدقيق، الذي قبلته الستاغ، مكتوب في عرض السعر الخاص بك.',
   money:'سعر نهائي في عرض السعر، شامل التركيب، نفسه للجميع، ومكتوب قبل أي طلب شراء. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
@@ -94,7 +94,7 @@ const CAT_L = {
   eyebrow:'产品系列', title:'选择您需要的备用时长。',
   lead:'混合逆变器和磷酸铁锂（LFP）电池，分体或一体机柜，由认证安装商安装。时长按电池充满、无日照估算。',
   hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', climP:'直接接一台变频空调', price:'价格以报价单为准',
-  details:'详情', notify:'上市时通知我', callKit:'咨询购买此套装', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 套装的报价。', waResa:'您好 SolarMei，我想预订 {k} 套装（暂不付款）。',
+  details:'详情', notify:'上市时通知我', callKit:'获取报价', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 方案的报价。', waResa:'您好 SolarMei，我想预订 {k} 方案（暂不付款）。',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
   status:'选定品牌：SAJ（逆变器与电池分体）和 Livoltek（一体机）。供应商合同洽谈中。经 STEG 认可的具体型号写在您的报价单上。',
   money:'固定价格写在报价单上，含安装，人人相同，下单前写明。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们会建议您咨询您的银行、小额信贷机构或伊斯兰金融机构。',
@@ -324,8 +324,8 @@ function smRenderQuick(){
   const L = CATLANG, n = v => (L === 'en' || L === 'zh' ? String(v) : String(v).replace('.', ',')) + ' kW';
   const iso = v => L === 'ar' ? '⁦' + v + '⁩' : v;
   const nb = x => String(x).replace(/(\d) (k?Wh?)/g, '$1 $2');
-  const card = (vis, brand, tag, name, kw, h, go, href) =>
-    '<a class="sol" href="' + (href || '#catGrid') + '"' + (go ? ' onclick="' + go + ';return false"' : '') + '><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
+  const card = (vis, brand, tag, name, kw, h, go, href, id) =>
+    '<a class="sol"' + (id ? ' data-id="' + id + '"' : '') + ' href="' + (href || '#catGrid') + '"' + (go ? ' onclick="' + go + ';return false"' : '') + '><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
     '<span class="sol-tags"><span class="sol-brand" dir="ltr">' + esc(brand) + '</span>' + (tag ? '<span class="sol-tag">' + esc(tag) + '</span>' : '') + '</span>' +
     '<b class="sol-name">' + esc(nb(name)) + '</b><span class="sol-kw">' + esc(nb(kw)) + '</span><span class="sol-h">' + esc(nb(h)) + '</span></span></a>';
   const P = id => PRODUITS.find(x => x.id === id);
@@ -333,7 +333,7 @@ function smRenderQuick(){
     const brand = p.brand;
     /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
     return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
-      use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')"); };
+      use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')", '', id); };
   let html;
   if(SM_AUD === 'pro'){
     html = kit('sig10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + kit('au32') +
@@ -347,7 +347,36 @@ function smRenderQuick(){
   }
   box.innerHTML = html;
   const h = document.getElementById('qkHead'); if(h) h.textContent = T({part:'qk.hPart', pro:'qk.hPro', inst:'qk.hInst'}[SM_AUD]);
+  const fd = document.getElementById('finder'); if(fd) fd.hidden = SM_AUD !== 'part';
+  smFinder();
 }
+
+/* Laquelle choisir ? Trois questions ; la plus petite solution qui couvre le besoin est mise en avant.
+   Heures : tableau g2 (batterie pleine, sans soleil, estimation). Besoin : quelques heures 4 h, une nuit 10 h, plus d'un jour 24 h. */
+const FD_ROW = {sm5:1, sig5:1, sig10:2, sm16:3, au32:4};
+const FD_H = {sm5:[8.25,3], sig5:[8.5,3], sig10:[17.25,6], sm16:[27,9.5], au32:[54,19]};
+const FD_FMT = {m:['sig5','sig10'], w:['sm5','sm16','au32'], x:['sm5','sig5','sig10','sm16','au32']};
+const FD = {clim:null, dur:null, fmt:'x'};
+function smFinder(){
+  const fd = document.getElementById('finder'); if(!fd) return;
+  fd.querySelectorAll('.fd-o').forEach(g => g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(FD[g.dataset.q] === b.dataset.v))));
+  const res = fd.querySelector('.fd-res'), box = document.getElementById('qkSols');
+  const cards = box ? [...box.querySelectorAll('.sol[data-id]')] : [];
+  if(FD.clim === null || FD.dur === null || SM_AUD !== 'part'){ res.innerHTML = ''; cards.forEach(c => c.classList.remove('is-match', 'is-dim')); return; }
+  const need = {s:4, n:10, l:24}[FD.dur], k = FD.clim === '1' ? 1 : 0;
+  const ids = FD_FMT[FD.fmt];
+  let id = ids.find(x => FD_H[x][k] >= need), near = false;
+  if(!id){ id = ids[ids.length - 1]; near = true; }
+  const p = PRODUITS.find(x => x.id === id);
+  const hrs = T('g2.c.v' + FD_ROW[id] + (k ? 'b' : 'a'));
+  res.innerHTML = '<span class="fd-k">' + esc(T(near ? 'fd.near' : 'fd.r')) + '</span> <b>' + esc(p.name[CATLANG]) + '</b> <span class="fd-h">' + esc(T('fd.h').replace('{h}', hrs)) + '</span>' +
+    ' <span class="fd-act"><a href="#cta" class="btn btn--primary btn--sm" onclick="smPickKit(\'' + id + '\');">' + esc(T('fd.go')) + '</a> <button type="button" class="btn btn--ghost btn--sm" onclick="smOpenProd(\'' + id + '\')">' + esc(T('fd.see')) + '</button></span>';
+  cards.forEach(c => { c.classList.toggle('is-match', c.dataset.id === id); c.classList.toggle('is-dim', c.dataset.id !== id); });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('#finder .fd-o button'); if(!b) return;
+  FD[b.closest('.fd-o').dataset.q] = b.dataset.v; smFinder();
+});
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-aud]'); if(!b) return;
   SM_AUD = b.dataset.aud;

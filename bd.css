@@ -28,3 +28,7 @@ html[data-theme="bd"] .lex dd{margin:0}
 .vis-col svg{width:auto!important;height:150px!important;max-height:none!important;max-width:none!important}
 .sol-vis .vis-col{padding:0}
 .sol-vis .vis-col svg{height:96px!important}
+.tn-flag{display:inline-block;vertical-align:-2px;margin-inline-end:6px;border-radius:2px;outline:1px solid rgba(0,0,0,.12)}
+/* drapeau tunisien dans le bouton WhatsApp : pas de pastille ronde */
+html body .wa-btn .wa-num svg.tn-flag{grid-row:auto;width:21px!important;height:14px!important;padding:0!important;border-radius:2px!important;background:none!important;display:inline-block;vertical-align:-1px;margin-inline-end:8px}
+.wa-btn .wa-num{white-space:nowrap}

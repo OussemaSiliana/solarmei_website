@@ -11,9 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261213n">
+<link rel="stylesheet" href="styles.css?v=20261213p">
 <link rel="stylesheet" href="chams.css?v=20261213k" id="chamsCss">
-<link rel="stylesheet" href="bd.css?v=20261213g">
+<link rel="stylesheet" href="bd.css?v=20261213q">
 <script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .22s ease-out,visibility .22s}#smSplash.out{opacity:0;visibility:hidden}html[data-theme="nuit"] #smSplash{background:#EFE6D6}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .5s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
@@ -21,7 +21,6 @@
 <header>
  <div class="wrap nav">
    <a class="brand" href="#top"><img src="images/logo.svg" alt="SolarMei" width="96" height="44"></a>
-   <button type="button" class="th-btn" id="thBtn"><i aria-hidden="true"></i><span class="th-to th-to-nuit" data-i18n="th.nuit"></span><span class="th-to th-to-bd" data-i18n="th.bd"></span><span class="th-to th-to-clair" data-i18n="th.clair"></span></button>
    <button class="burger" id="burger" aria-label="Menu" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navlinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
    <nav class="nav-links" id="navlinks">
      <a href="#comprendre" data-i18n="nav.how"></a>
@@ -78,6 +77,12 @@
  </div></div></div>
  <div class="wrap">
    <div class="choix-sol-h"><h2 class="choix-h" id="qkHead"></h2><a href="#catGrid" data-i18n="qk.more"></a></div>
+   <div class="finder" id="finder">
+     <div class="fd-q"><span class="fd-l" data-i18n="fd.q1"></span><div class="fd-o" data-q="clim"><button type="button" data-v="0" data-i18n="fd.q1a"></button><button type="button" data-v="1" data-i18n="fd.q1b"></button></div></div>
+     <div class="fd-q"><span class="fd-l" data-i18n="fd.q2"></span><div class="fd-o" data-q="dur"><button type="button" data-v="s" data-i18n="fd.q2a"></button><button type="button" data-v="n" data-i18n="fd.q2b"></button><button type="button" data-v="l" data-i18n="fd.q2c"></button></div></div>
+     <div class="fd-q"><span class="fd-l" data-i18n="fd.q3"></span><div class="fd-o" data-q="fmt"><button type="button" data-v="x" data-i18n="fd.q3c"></button><button type="button" data-v="m" data-i18n="fd.q3a"></button><button type="button" data-v="w" data-i18n="fd.q3b"></button></div></div>
+     <p class="fd-res" aria-live="polite"></p>
+   </div>
    <div class="sols" id="qkSols"></div>
    <p class="qk-note" data-i18n="qk.note"></p>
  </div>
@@ -90,13 +95,9 @@
      <div class="eyebrow" data-i18n="ap.e"></div>
      <h2 data-i18n="ap.t"></h2>
    </div>
-   <div class="g2">
-     <article class="g2-c g2-c--bill">
-       <h3 class="g2-k" data-i18n="g2.f.k"></h3>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.1t"></p><p class="g2-s" data-i18n="g2.f.1a"></p><p class="g2-s" data-i18n="g2.f.1s"></p><div class="g2-row"><b class="g2-v" data-i18n="g2.f.1p"></b><span class="g2-m"><b data-i18n="g2.f.1v"></b><span data-i18n="g2.f.1d"></span></span></div></div>
-       <div class="g2-ex"><p class="g2-t" data-i18n="g2.f.2t"></p><p class="g2-s" data-i18n="g2.f.2a"></p><p class="g2-s" data-i18n="g2.f.2s"></p><div class="g2-row"><b class="g2-v" data-i18n="g2.f.2p"></b><span class="g2-m"><b data-i18n="g2.f.2v"></b><span data-i18n="g2.f.2d"></span></span></div></div>
-       <p class="g2-n" data-i18n="g2.f.n"></p>
-     </article>
+   <figure class="sm-fig reveal" data-fig="gain_facture"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_facture-tel.svg"><img src="images/schemas/gain_facture.svg" width="960" height="540" alt="" data-i18n-alt="fig.gain" loading="lazy" decoding="async"></picture></figure>
+   <div class="g2 g2--one">
+
      <article class="g2-c g2-c--cut">
        <h3 class="g2-k" data-i18n="g2.c.k"></h3>
        <table class="g2-tab">
@@ -127,11 +128,7 @@
      <p class="lead" data-i18n="how.lead"></p>
      <p class="bd-link"><a class="btn btn--ghost btn--sm" id="bdLink" href="bd.html"><span data-i18n="bd.link"></span></a> <a class="btn btn--ghost btn--sm" id="coLink" href="cours.html"><span data-i18n="co.link"></span></a></p>
    </div>
-   <ol class="ch-steps">
-     <li><span class="ch-n">1</span><h3 data-i18n="ch.1t"></h3><p data-i18n="ch.1p"></p></li>
-     <li class="attn"><span class="ch-n">2</span><h3 data-i18n="ch.2t"></h3><p data-i18n="ch.2p"></p></li>
-     <li><span class="ch-n">3</span><h3 data-i18n="ch.3t"></h3><p data-i18n="ch.3p"></p></li>
-   </ol>
+   <figure class="sm-fig reveal" data-fig="gain_archi"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_archi-tel.svg"><img src="images/schemas/gain_archi.svg" width="960" height="570" alt="" data-i18n-alt="fig.archi" loading="lazy" decoding="async"></picture></figure>
  </div>
 </section>
 
@@ -186,7 +183,7 @@
    <div class="pm-cta">
      <button type="button" class="btn btn--primary" id="pmAdd"></button>
      <button type="button" class="btn btn--ghost" id="pmResa"></button>
-     <a class="pm-wa" id="pmWa" href="https://wa.me/33635321561" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span>WhatsApp</span></a>
+     <a class="pm-wa" id="pmWa" href="https://wa.me/21655001879" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span>WhatsApp</span></a>
    </div>
  </div>
 </div>
@@ -309,7 +306,7 @@
        <div class="eyebrow" data-i18n="cta.eyebrow"></div>
        <h2 data-i18n="cta.title"></h2>
        <p data-i18n="cta.p1"></p>
-       <a class="wa wa-btn" href="https://wa.me/33635321561" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="wa.btn"></span><span class="wa-num" dir="ltr">+33 6 35 32 15 61</span></a>
+       <a class="wa wa-btn" href="https://wa.me/21655001879" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="wa.btn"></span><span class="wa-num" dir="ltr"><svg class="tn-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#E70013"/><circle cx="15" cy="10" r="5" fill="#fff"/><circle cx="15" cy="10" r="3.75" fill="#E70013"/><circle cx="15.95" cy="10" r="3" fill="#fff"/><path d="M14.3 10l2.95-.96-1.82 2.51V8.45l1.82 2.51z" fill="#E70013"/></svg>+216 55 001 879</span></a>
        <a class="mail" href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
        <p class="who-sells" data-i18n="cta.who"></p>
      </div>
@@ -317,7 +314,7 @@
        <div class="full kitpick" id="kitPick" hidden><span data-i18n="f.kit"></span> <b></b><button type="button" class="kit-x" onclick="smClearKit()" data-i18n-aria="f.kitX">&times;</button></div>
        <fieldset class="full opts kit-int"><legend data-i18n="f.dem"></legend><label class="opt"><input type="radio" name="demande" value="achat" checked><span data-i18n="f.dBuy"></span></label><label class="opt"><input type="radio" name="demande" value="resa"><span data-i18n="f.dResa"></span></label></fieldset>
        <p class="full kit-note" id="kitNote" data-i18n="f.resaNote" hidden></p>
-       <p class="full kit-wa"><a id="kitWa" href="https://wa.me/33635321561" target="_blank" rel="noopener" data-i18n="f.kitWa"></a></p>
+       <p class="full kit-wa"><a id="kitWa" href="https://wa.me/21655001879" target="_blank" rel="noopener" data-i18n="f.kitWa"></a></p>
        <input type="hidden" name="kit" id="d-kit">
        <div><label for="d-nom" data-i18n="f.nom"></label><input id="d-nom" name="nom" required autocomplete="given-name"></div>
        <div><label for="d-tel" data-i18n="f.tel"></label>
@@ -358,7 +355,7 @@
        <a href="#mission" data-i18n="nav.about"></a><a href="#installateurs" data-i18n="nav.pro"></a><a href="#faq" data-i18n="nav.faq"></a>
      </div>
      <div><h5 data-i18n="ft.h3"></h5>
-       <a class="wa" href="https://wa.me/33635321561" target="_blank" rel="noopener" dir="ltr">WhatsApp +33 6 35 32 15 61</a>
+       <a class="wa" href="https://wa.me/21655001879" target="_blank" rel="noopener" dir="ltr"><svg class="tn-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#E70013"/><circle cx="15" cy="10" r="5" fill="#fff"/><circle cx="15" cy="10" r="3.75" fill="#E70013"/><circle cx="15.95" cy="10" r="3" fill="#fff"/><path d="M14.3 10l2.95-.96-1.82 2.51V8.45l1.82 2.51z" fill="#E70013"/></svg>WhatsApp +216 55 001 879</a>
        <a href="mailto:contact@solarmei.com" dir="ltr">contact@solarmei.com</a>
        <a href="#cta" data-i18n="nav.cta"></a>
      </div>
@@ -367,12 +364,13 @@
      <span data-i18n="ft.legal"></span>
      <span class="ft-stats" data-i18n="ft.stats"></span>
      <span><a href="terms.html" data-i18n="ft.mentions"></a> · <a href="privacy.html" data-i18n="ft.privacy"></a></span>
+     <span class="th-sw" id="thSw"><span data-i18n="th.lbl"></span> <button type="button" data-th="clair" data-i18n="th.clair"></button> · <button type="button" data-th="nuit" data-i18n="th.nuit"></button> · <button type="button" data-th="bd" data-i18n="th.bd"></button></span>
    </div>
    <p class="foot-note" data-i18n="ft.note"></p>
  </div>
 </footer>
 
-<a class="wa wa-float" href="https://wa.me/33635321561" target="_blank" rel="noopener" data-i18n-aria="wa.btn" aria-label="WhatsApp SolarMei"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a>
+<a class="wa wa-float" href="https://wa.me/21655001879" target="_blank" rel="noopener" data-i18n-aria="wa.btn" aria-label="WhatsApp SolarMei"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a>
 
 <div class="pmodal wapick" id="waPick" onclick="if(event.target===this)smWaClose()">
  <div class="pm-box wp-box" role="dialog" aria-modal="true" aria-labelledby="wpTitle" tabindex="-1">
@@ -383,11 +381,11 @@
  </div>
 </div>
 
-<script src="script.js?v=20261213h"></script>
-<script src="catalogue.js?v=20261213f"></script>
+<script src="script.js?v=20261213r"></script>
+<script src="catalogue.js?v=20261213g"></script>
 <script src="calc.js?v=20261213d"></script>
 <script src="analytics.js?v=20261212a"></script>
 <script src="materiel.js?v=20261213d"></script>
-<script>(function(){var b=document.getElementById("thBtn"),r=document.documentElement,c=document.getElementById("chamsCss"),nx={clair:"nuit",nuit:"bd",bd:"clair"};function cur(){return r.dataset.theme||"clair"}function lab(){var t=b.querySelector(".th-to-"+nx[cur()]);if(t){b.setAttribute("aria-label",t.textContent);b.title=t.textContent}}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}lab()}setTimeout(lab,400);document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".lang button"))setTimeout(lab,50)});b.addEventListener("click",function(){var t=nx[cur()];if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})})})();</script>
+<script>(function(){var w=document.getElementById("thSw"),r=document.documentElement,c=document.getElementById("chamsCss");function cur(){return r.dataset.theme||"clair"}function mark(){w.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.th===cur())})}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}mark()}mark();w.addEventListener("click",function(e){var x=e.target.closest("button[data-th]");if(!x||x.dataset.th===cur())return;var t=x.dataset.th;if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})})})();</script>
 </body>
 </html>
