@@ -23,3 +23,8 @@ html[data-theme="bd"] .lex-t{margin:2rem 0 .8rem;font-size:1.15rem}
 html[data-theme="bd"] .lex{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:10px 18px;margin:0;max-width:880px}
 html[data-theme="bd"] .lex dt{font-weight:800}
 html[data-theme="bd"] .lex dd{margin:0}
+/* Signature (tout-en-un) : dessin de la colonne, à l'échelle des photos */
+.vis-col{padding:0 0 26px;box-sizing:border-box}
+.vis-col svg{width:auto!important;height:150px!important;max-height:none!important;max-width:none!important}
+.sol-vis .vis-col{padding:0}
+.sol-vis .vis-col svg{height:96px!important}

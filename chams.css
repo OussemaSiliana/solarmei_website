@@ -161,58 +161,53 @@ html[data-theme="nuit"] .hero-art .th-l{display:none!important}
 @media (min-width:1400px){.nav .th-btn{order:11;margin-inline-start:12px}}
 @media (max-width:420px){.th-btn{padding:0 12px;letter-spacing:.06em}}
 
+/* ===== Affichage « Sable » : deux couleurs seulement, sable et sarcelle profonde, traits fins (esprit Treffel) ===== */
 html[data-theme="nuit"]{
- color-scheme:dark;
- --bg:#0F3533;--bg-alt:#0C2D2B;--card:#154441;
- --ink:#F4EFE6;--muted:#BFD6D3;--line:#3A7471;--line-soft:#1B4846;--mist:#0C2D2B;
- --teal-d:#F4EFE6;--teal:#8FCFCB;--teal-l:#1B4846;--logo-l:#1B4846;
- --copper:#FFA26A;--copper-d:#FFA26A;--copper-l:#2A3B33;--logo-sun-l:#2A3B33;
- --cream:#0F3533;--cream2:#0F3533;--chaux:#0F3533;--grad-card:#154441;
- --bd:1.5px solid #3A7471;
+ --bg:#EFE6D6;--bg-alt:#E7DCC8;--card:transparent;
+ --ink:#133F3D;--muted:#3E5C59;--line:#B9AC92;--line-soft:#D6C9AF;--mist:#E7DCC8;
+ --teal-d:#133F3D;--teal:#1F5F5D;--teal-l:#E7DCC8;--logo-l:#E7DCC8;
+ --copper:#9E3D08;--copper-d:#9E3D08;--copper-l:#E7DCC8;--logo-sun-l:#E7DCC8;
+ --cream:#EFE6D6;--cream2:#EFE6D6;--chaux:#EFE6D6;--grad-card:transparent;
+ --logo-d:#133F3D;--logo:#1F5F5D;--sky-l:#E7DCC8;--sky-200:#B9AC92;--sky-d:#133F3D;--sky:#1F5F5D;--logo-btn:#133F3D;--sun:#FF883F;
+ --bd:1px solid #B9AC92;
 }
 html[data-theme="nuit"] body,
-html[data-theme="nuit"] :is(section,.hero,.choix,.apport,.cat,.mat,#calcul,.calc,footer,header,.aud-bar,.nav-links.open){background:var(--bg)!important;color:var(--ink)}
-html[data-theme="nuit"] :is(section.alt,#comprendre,#achat,#mission){background:var(--bg-alt)!important}
-html[data-theme="nuit"] :is(.card,.pcard,.mat-card,.sol,.need,.pillar,.ap-b,.pf,.nw,.step,.rule,.rulebox>div,.word,.resa,.pm-box,.calc-app,.calc-card,.aio,.aio-i,.kitpick,.wp-opt,.tbl-wrap,.faq,.dur,.g2-c,.cta,.join,.wa-btn,.nw-pill,.ch-steps li,.pcard-vis,.sol-vis,.mat-vis,.vis-cap,.lang,.aud,.mat-more summary,.tag,.sol-brand,.pcard-badge){background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
-html[data-theme="nuit"] .faq[open]{background:#1B4846!important}
-html[data-theme="nuit"] :is(h1,h2,h3,h4,.h1-big,.h1-acc,.eyebrow,.g2-k,.faq summary,.lex dt,.pcard h3,.pcard .pcard-name,.devis label,.devis legend,.cta h2,.join strong,.cta .eyebrow,a){color:var(--ink)!important}
-html[data-theme="nuit"] :is(.lead,.note,.sub,.g2-src,.g2-s,.hero-kpi span,.cat-notes p,.qk-note,.calc-note,.who-sells,.consent,p){color:var(--ink)}
-html[data-theme="nuit"] :is(.lead,.note,.g2-src,.hero-kpi span,.qk-note,.cat-notes p,.calc-note){color:var(--muted)!important}
-html[data-theme="nuit"] :is(.hero-kpi--bill b,.g2-v,.g2-row .g2-v){color:#8FCFCB!important}
-html[data-theme="nuit"] :is(.hero-kpi--cut b,.g2-tab td,.g2-c--cut .g2-k,.ch-steps li.attn h3,.rulebox .no h4,.tag--est){color:#FFA26A!important}
-html[data-theme="nuit"] .ch-steps li.attn{border-color:#FF883F!important}
-/* boutons : crème sur sarcelle */
-html[data-theme="nuit"] :is(.btn--primary,.btn--teal,.btn--primary:hover,.btn--teal:hover){background:#F4EFE6!important;color:#0F3533!important;border-color:#F4EFE6!important}
-html[data-theme="nuit"] :is(.btn--line,.btn--ghost,.btn--line:hover,.btn--ghost:hover){background:transparent!important;color:#F4EFE6!important;border-color:#F4EFE6!important}
-html[data-theme="nuit"] :is(.lang button.on,.aud button[aria-selected="true"],.calc-app.on,.sol-tag,.nw-pill b){background:#F4EFE6!important;color:#0F3533!important}
-html[data-theme="nuit"] :is(.lang button,.aud button){color:var(--ink)}
-html[data-theme="nuit"] :is(.steps .step-n,.ch-n,.pillar .pl-n,.sch-n){background:#F4EFE6!important;color:#0F3533!important}
-html[data-theme="nuit"] .tbl th{background:#1B4846!important;color:#F4EFE6!important}
+html[data-theme="nuit"] :is(section,section.alt,#comprendre,#achat,#mission,.hero,.choix,.apport,.cat,.mat,#calcul,.calc,footer,header,.aud-bar,.nav-links.open){background:var(--bg)!important;color:var(--ink)}
+html[data-theme="nuit"] :is(.card,.pcard,.mat-card,.sol,.need,.pillar,.ap-b,.pf,.nw,.step,.rule,.rulebox>div,.word,.resa,.calc-app,.calc-card,.aio,.aio-i,.kitpick,.wp-opt,.tbl-wrap,.faq,.dur,.g2-c,.cta,.join,.wa-btn,.nw-pill,.ch-steps li,.pcard-vis,.sol-vis,.mat-vis,.vis-cap,.lang,.aud,.mat-more summary,.tag,.sol-brand,.pcard-badge,.steps .step){background:transparent!important;color:var(--ink)!important;border-color:var(--line)!important;border-width:1px!important}
+html[data-theme="nuit"] :is(.pm-box,.wp-box){background:#EFE6D6!important;color:var(--ink)!important}
+html[data-theme="nuit"] :is(.pcard-vis,.sol-vis,.mat-vis){border:0!important}
+html[data-theme="nuit"] :is(.vis-photo,.mat-vis img,.hero-ph img){mix-blend-mode:multiply}
+html[data-theme="nuit"] .faq[open]{background:#E7DCC8!important}
+html[data-theme="nuit"] :is(h1,h2,h3,h4,.h1-big,.h1-acc,.eyebrow,.g2-k,.faq summary,.lex dt,.pcard h3,.pcard .pcard-name,.devis label,.devis legend,.cta h2,.join strong,.cta .eyebrow,a,p,li,dd,td,th){color:var(--ink)!important}
+html[data-theme="nuit"] :is(.lead,.note,.g2-src,.g2-s,.hero-kpi span,.qk-note,.cat-notes p,.calc-note,.sol-h,.sol-sub,.sol small,.pcard small,.vis-cap,.vis-cap span){color:var(--muted)!important}
+html[data-theme="nuit"] :is(.hero-kpi--cut b,.g2-tab td,.g2-c--cut .g2-k,.ch-steps li.attn h3,.rulebox .no h4,.tag--est,.sol-kw,.pcard-pow,.pcard-pow span){color:var(--copper)!important}
+html[data-theme="nuit"] .ch-steps li.attn,html[data-theme="nuit"] .tag--est{border-color:#9E3D08!important}
+/* boutons : encre pleine ou trait */
+html[data-theme="nuit"] :is(.btn--primary,.btn--teal,.btn--primary:hover,.btn--teal:hover){background:#133F3D!important;color:#EFE6D6!important;border-color:#133F3D!important}
+html[data-theme="nuit"] :is(.btn--line,.btn--ghost,.btn--line:hover,.btn--ghost:hover){background:transparent!important;color:#133F3D!important;border-color:#133F3D!important;border-width:1.5px!important}
+html[data-theme="nuit"] :is(.lang button,.aud button){background:transparent!important;color:var(--ink)!important}
+html[data-theme="nuit"] :is(.lang button.on,.aud button[aria-selected="true"],.calc-app.on,.sol-tag,.nw-pill b){background:#133F3D!important;color:#EFE6D6!important}
+html[data-theme="nuit"] .calc-app.on *{color:#EFE6D6!important}
+html[data-theme="nuit"] :is(.steps .step-n,.ch-n,.pillar .pl-n,.sch-n){background:#133F3D!important;color:#EFE6D6!important}
+html[data-theme="nuit"] .tbl th{background:#133F3D!important;color:#EFE6D6!important}
+html[data-theme="nuit"] .calc-bar i{background:#133F3D!important}
 /* formulaire */
-html[data-theme="nuit"] :is(.devis input,.devis select,.devis textarea,.devis .tel-cc,.devis .opt){background:#0F3533!important;color:#F4EFE6!important;border-color:#3A7471!important}
-html[data-theme="nuit"] .devis .opt:has(input:checked){background:#1B4846!important;border-color:#8FCFCB!important}
-html[data-theme="nuit"] .devis input::placeholder{color:#8FAFAC}
-html[data-theme="nuit"] .devis option{background:#0F3533;color:#F4EFE6}
-/* logo jamais redessiné : posé sur une pastille claire */
-html[data-theme="nuit"] :is(.brand,.ft-logo){background:#F4EFE6;border-radius:10px;padding:4px 8px;display:inline-block}
-html[data-theme="nuit"] .brand img{display:block}
-/* traits et frise */
-html[data-theme="nuit"] :is(.g2-ex,.g2-n,.g2-tab th,.g2-tab td,.hero-kpis,main section .head,header,.aud-bar){border-color:#1B4846!important}
-html[data-theme="nuit"] footer::before{opacity:.35}
+html[data-theme="nuit"] :is(.devis input,.devis select,.devis textarea,.devis .tel-cc,.devis .opt){background:#F6F0E6!important;color:#133F3D!important;border-color:#B9AC92!important}
+html[data-theme="nuit"] .devis .opt:has(input:checked){background:#E7DCC8!important;border-color:#133F3D!important}
+html[data-theme="nuit"] .devis input::placeholder{color:#6D7F7B}
+/* traits */
+html[data-theme="nuit"] :is(.g2-ex,.g2-n,.g2-tab th,.g2-tab td,.hero-kpis,main section .head,header,.aud-bar){border-color:var(--line-soft)!important}
+html[data-theme="nuit"] header{border-bottom:1px solid var(--line)!important}
+html[data-theme="nuit"] .hero+section,html[data-theme="nuit"] .hero+*{border-top:1px solid var(--line)!important}
+html[data-theme="nuit"] :is(section+section){border-top:1px solid var(--line-soft)}
+html[data-theme="nuit"] footer::before{filter:sepia(.6) saturate(.6)}
 html[data-theme="nuit"] .burger{color:var(--ink)}
-html[data-theme="nuit"] .th-btn{color:#F4EFE6;border-color:#3A7471}
-html[data-theme="nuit"] .th-btn i{background:#F4EFE6}
-html[data-theme="nuit"] .pmodal{background:rgba(5,20,19,.7)}
-html[data-theme="nuit"] .hero+section,html[data-theme="nuit"] .hero+*{border-top-color:#0C2D2B!important}
-/* correctifs Sarcelle */
-html[data-theme="nuit"]{--logo-d:#8FCFCB;--logo:#8FCFCB;--sky-l:#1B4846;--sky-200:#3A7471;--sky-d:#8FCFCB;--sky:#8FCFCB;--logo-btn:#F4EFE6;--sun:#FF883F}
-html[data-theme="nuit"] .lang button{background:transparent!important}
-html[data-theme="nuit"] .lang button.on{background:#F4EFE6!important}
-html[data-theme="nuit"] .calc-app.on small,html[data-theme="nuit"] .calc-app.on *{color:#0F3533!important}
-html[data-theme="nuit"] :is(.wa-btn span,.wa-btn small,.wa-btn b){color:var(--ink)!important}
-html[data-theme="nuit"] .wa-btn svg{color:#8FCFCB}
-html[data-theme="nuit"] .cat-status{color:var(--ink)!important}
+html[data-theme="nuit"] .th-btn{color:#133F3D;border-color:#B9AC92}
+html[data-theme="nuit"] .th-btn i{background:#133F3D}
+html[data-theme="nuit"] .pmodal{background:rgba(19,63,61,.45)}
+html[data-theme="nuit"] .wa-btn svg{color:#133F3D}
+.th-btn i{background:#EFE6D6}
 @media (min-width:1400px){.nav .th-btn{width:40px;padding:0;justify-content:center;order:11;margin-inline-start:10px}.nav .th-btn .th-to{display:none!important}}
-html[data-theme="nuit"] :is(.sol-h,.sol-sub,.sol small,.pcard small){color:var(--muted)!important}
 @media (min-width:1400px){.nav .th-btn{flex:none;min-width:40px;height:40px}}
-html[data-theme="nuit"] :is(.form-ok.is-ok,.wa-btn,.pf-big span,.pf-p,.nw .lead,.nw-us p){color:var(--ink)!important}
+html[data-theme="nuit"] .pcard-vis .vis-cap.vis-cap{background:#EFE6D6!important}
+html[data-theme="nuit"] body a.wa.wa-float.wa-float{background:#133F3D!important;color:#EFE6D6!important}html[data-theme="nuit"] .wa-float *{color:#EFE6D6!important}

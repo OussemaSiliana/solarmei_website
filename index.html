@@ -12,8 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261212a">
-<link rel="stylesheet" href="chams.css?v=20261213c" id="chamsCss">
-<link rel="stylesheet" href="bd.css?v=20261213c">
+<link rel="stylesheet" href="chams.css?v=20261213g" id="chamsCss">
+<link rel="stylesheet" href="bd.css?v=20261213g">
 <script>try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
 <style>#smSplash{position:fixed;inset:0;z-index:999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .35s ease,visibility .35s}#smSplash.out{opacity:0;visibility:hidden}#smSplash img{width:min(64vw,300px);height:auto;animation:spRise .5s ease-out both}#smSplash .sp-bar{width:120px;height:4px;border-radius:4px;background:#E4F3F2;overflow:hidden}#smSplash .sp-bar i{display:block;height:100%;background:#2F8784;transform-origin:left;animation:spBar .8s ease-in-out both}@keyframes spRise{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}@keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
 </head>
@@ -60,7 +60,7 @@
        <a class="hero-kpi hero-kpi--cut" href="#apport"><b data-i18n="hero.k2v"></b><span data-i18n="hero.k2s"></span></a>
      </div>
    </div>
-   <figure class="hero-art" aria-hidden="true"><img class="th-l" src="images/schemas/hero_arc.svg" alt="" width="680" height="360"><img class="th-n" src="images/schemas/hero_arc_nuit.svg" alt="" width="680" height="360" loading="lazy"></figure>
+   <figure class="hero-art" aria-hidden="true"><img class="th-l" src="images/schemas/hero_arc.svg" alt="" width="680" height="360"><img class="th-n" src="images/schemas/hero_arc_sable.svg" alt="" width="680" height="360" loading="lazy"></figure>
    <a class="hero-ph" href="#apport">
      <span class="hero-ph-img"><img src="images/produits/saj-h2-6k-ls2-s.webp" alt="" data-i18n-alt="hero.phalt" width="542" height="800" loading="lazy"><img src="images/produits/saj-b3-16-0.webp" alt="" width="495" height="800" loading="lazy"></span>
      <span class="hero-kpi hero-kpi--bill"><b data-i18n="hero.k1v"></b><span data-i18n="hero.k1s"></span></span>
@@ -383,11 +383,11 @@
  </div>
 </div>
 
-<script src="script.js?v=20261212a"></script>
-<script src="catalogue.js?v=20261212a"></script>
-<script src="calc.js?v=20261212a"></script>
+<script src="script.js?v=20261213d"></script>
+<script src="catalogue.js?v=20261213f"></script>
+<script src="calc.js?v=20261213d"></script>
 <script src="analytics.js?v=20261212a"></script>
-<script src="materiel.js?v=20261212a"></script>
+<script src="materiel.js?v=20261213d"></script>
 <script>(function(){var b=document.getElementById("thBtn"),r=document.documentElement,c=document.getElementById("chamsCss"),nx={clair:"nuit",nuit:"bd",bd:"clair"};function cur(){return r.dataset.theme||"clair"}function lab(){var t=b.querySelector(".th-to-"+nx[cur()]);if(t){b.setAttribute("aria-label",t.textContent);b.title=t.textContent}}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}lab()}setTimeout(lab,400);document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".lang button"))setTimeout(lab,50)});b.addEventListener("click",function(){set(nx[cur()])})})();</script>
 </body>
 </html>
