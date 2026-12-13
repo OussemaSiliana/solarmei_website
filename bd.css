@@ -1,0 +1,30 @@
+/* Bascule à trois affichages : Clair (Chams), Sarcelle, BD (version précédente). Feuille toujours chargée. */
+.th-to{display:none}
+html:not([data-theme]) .th-to-nuit,html[data-theme="nuit"] .th-to-bd,html[data-theme="bd"] .th-to-clair{display:inline}
+.hero-ph{display:none!important}
+html[data-theme="bd"] .hero-ph{display:block!important}
+html[data-theme="bd"] :is(.hero-art,.hero-kpis){display:none!important}
+html[data-theme="nuit"] .th-btn i{background:#FF883F;border-color:#111}
+html[data-theme="bd"] .th-btn i{background:#fff}
+
+/* éléments ajoutés, au style BD */
+html[data-theme="bd"] .th-btn{display:inline-flex;align-items:center;gap:.45rem;min-height:40px;padding:0 14px;border:2px solid #111;border-radius:6px;background:#fff;color:#111;font:inherit;font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;box-shadow:3px 3px 0 #111;order:9;margin-inline-start:auto;white-space:nowrap}
+html[data-theme="bd"] .th-btn i{width:14px;height:14px;border-radius:50%;border:2px solid #111}
+html[data-theme="bd"] .th-btn+.burger{margin-inline-start:10px}
+@media (min-width:1400px){html[data-theme="bd"] .th-btn{order:11;margin-inline-start:10px;width:40px;padding:0;justify-content:center;flex:none}html[data-theme="bd"] .th-btn .th-to{display:none}}
+html[data-theme="bd"] .ch-steps{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+html[data-theme="bd"] .ch-steps li{background:#fff;border:3px solid #111;border-radius:6px;padding:20px;box-shadow:6px 6px 0 #111}
+html[data-theme="bd"] .ch-steps li.attn{box-shadow:6px 6px 0 var(--logo-sun,#FF883F)}
+html[data-theme="bd"] .ch-n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:4px;background:#111;color:#fff;font-weight:800}
+html[data-theme="bd"] .ch-steps h3{margin:.6em 0 .3em;font-size:1.15rem}
+html[data-theme="bd"] .ch-steps p{margin:0}
+@media (max-width:820px){html[data-theme="bd"] .ch-steps{grid-template-columns:1fr}}
+html[data-theme="bd"] .lex-t{margin:2rem 0 .8rem;font-size:1.15rem}
+html[data-theme="bd"] .lex{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:10px 18px;margin:0;max-width:880px}
+html[data-theme="bd"] .lex dt{font-weight:800}
+html[data-theme="bd"] .lex dd{margin:0}
+/* Signature (tout-en-un) : dessin de la colonne, à l'échelle des photos */
+.vis-col{padding:0 0 26px;box-sizing:border-box}
+.vis-col svg{width:auto!important;height:150px!important;max-height:none!important;max-width:none!important}
+.sol-vis .vis-col{padding:0}
+.sol-vis .vis-col svg{height:96px!important}

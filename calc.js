@@ -9,8 +9,8 @@ const CALC_APPS = [
   {id:'pompe',  w:520, k:'a.pompe',  on:false},
   {id:'clim',   w:870, k:'a.clim',   on:false}
 ];
-/* Puissance maximale retenue en secours pour chaque kit. sm5 : 2,6 kW = cas « Cabinet médical » de la brochure clients du 04/12/2026 (p. 2) ; prise : 2,5 kW (p. 9). */
-const CALC_MAX = {sm5:2600, sm10:4000, sm16:4000, prise:2500};
+/* Puissance maximale retenue en secours pour chaque système (prudente) : 2,6 kW pour les 5 kWh, 4 kW au-delà. */
+const CALC_MAX = {sm5:2600, sig5:2600, sig10:4000, sm16:4000, au32:4000};
 const CALC_STATE = {};
 CALC_APPS.forEach(a => CALC_STATE[a.id] = a.on);
 
