@@ -1194,3 +1194,44 @@ section,#catGrid{scroll-margin-top:0}
 .sm-fig{margin:1.6rem auto 0;max-width:960px}
 .sm-fig img{display:block;width:100%;height:auto}
 .g2.g2--one{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
+/* Sélecteur d'affichage, discret, en pied de page */
+.th-sw{font-size:.875rem;opacity:.85}
+.th-sw button{font:inherit;color:inherit;background:none;border:0;padding:.2rem .1rem;cursor:pointer;text-decoration:none;border-bottom:1px solid transparent}
+.th-sw button[aria-pressed="true"]{font-weight:700;border-bottom-color:currentColor}
+.th-sw button:hover{border-bottom-color:currentColor}
+.sm-fig.is-inline picture{display:none}
+.fig-svg svg{display:block;width:100%;height:auto}
+/* Mouvement utile : les flux se dessinent état par état, la barre « avec » descend */
+@media (prefers-reduced-motion:no-preference){
+ .sm-fig .flow{stroke-dasharray:100;stroke-dashoffset:100}
+ .sm-fig .flow-h,.sm-fig .bar-save{opacity:0}
+ .sm-fig.in .flow{animation:smFlow .9s ease-out forwards}
+ .sm-fig.in .flow-h{animation:smFadeIn .25s ease-out forwards;animation-delay:.75s}
+ .sm-fig.in .st1 .flow{animation-delay:.6s}.sm-fig.in .st1 .flow-h{animation-delay:1.35s}
+ .sm-fig.in .st2 .flow{animation-delay:1.2s}.sm-fig.in .st2 .flow-h{animation-delay:1.95s}
+ .sm-fig .bar-after{transform:scaleY(var(--s0,1))}
+ .sm-fig.in .bar-after{animation:smBar .8s cubic-bezier(.3,.7,.2,1) .3s forwards}
+ .sm-fig.in .bar-save{animation:smFadeIn .35s ease-out 1s forwards}
+}
+@keyframes smFlow{to{stroke-dashoffset:0}}
+@keyframes smFadeIn{to{opacity:1}}
+@keyframes smBar{to{transform:scaleY(1)}}
+/* Laquelle choisir ? */
+.finder{display:grid;gap:.8rem;margin:0 0 1.4rem;padding:1.1rem 1.2rem;border:1px solid var(--line,#C1DBDA);border-radius:16px}
+.fd-q{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem}
+.fd-l{font-weight:700;min-width:11rem}
+.fd-o{display:flex;flex-wrap:wrap;gap:.4rem}
+.fd-o button{font:inherit;font-size:.9375rem;min-height:40px;padding:.35rem .95rem;border-radius:999px;border:1.5px solid var(--line,#C1DBDA);background:transparent;color:inherit;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.fd-o button:hover{border-color:currentColor}
+.fd-o button[aria-pressed="true"]{background:var(--teal-d,#1F5F5D);border-color:var(--teal-d,#1F5F5D);color:#fff}
+.fd-res:empty{display:none}
+.fd-res{margin:.2rem 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;font-size:1.0625rem}
+.fd-h{opacity:.8}
+.fd-act{display:inline-flex;gap:.5rem;margin-inline-start:auto}
+.sols .sol{transition:opacity .2s,transform .2s}
+.sols .sol.is-dim{opacity:.5}
+.sols .sol.is-match{outline:2px solid var(--teal,#2F8784);outline-offset:3px;transform:translateY(-4px)}
+@media (prefers-reduced-motion:reduce){.sols .sol.is-match{transform:none}}
+@media (max-width:560px){.fd-l{min-width:0;width:100%}.fd-act{margin-inline-start:0}}
+/* Texte plus léger : sur-titres numérotés, introduction du schéma et note répétée retirés */
+main .head > .eyebrow,#comprendre .head > .lead,.qk-note{display:none}
