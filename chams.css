@@ -211,3 +211,25 @@ html[data-theme="nuit"] .wa-btn svg{color:#133F3D}
 @media (min-width:1400px){.nav .th-btn{flex:none;min-width:40px;height:40px}}
 html[data-theme="nuit"] .pcard-vis .vis-cap.vis-cap{background:#EFE6D6!important}
 html[data-theme="nuit"] body a.wa.wa-float.wa-float{background:#133F3D!important;color:#EFE6D6!important}html[data-theme="nuit"] .wa-float *{color:#EFE6D6!important}
+/* ===== Revue DA (13/12) ===== */
+.calc-bar{background:var(--line-soft)!important}
+.calc-bar i{background:var(--teal-d)!important}
+.calc-row.is-trial .calc-bar i{background:var(--line)!important}
+.wa-float{background:var(--teal-d)!important;color:#fff!important}
+.wa-float:hover{background:var(--teal)!important}
+.wa-btn svg{background:var(--teal-l)!important;color:var(--teal-d)!important}
+.cat-notes .cat-status{background:var(--mist)!important;color:var(--ink)!important;border:1.5px solid var(--line)}
+.pcard-sub{font-weight:500!important;color:var(--muted)!important;font-size:16px}
+.grid-prod{display:flex!important;flex-wrap:wrap;justify-content:center}
+.grid-prod>.pcard{flex:0 1 340px}
+#achat .steps .step{display:flex;align-items:center;gap:12px;padding:16px 18px!important}
+#achat .steps .step h4{margin:0;font-size:18px}
+main section:not(.hero):not(.choix){padding-block:clamp(3rem,6vw,5rem)!important}
+main section .head{margin-bottom:24px}
+@media (min-width:641px){main section .head::before,#installateurs .pro-head>div:first-child::before{width:44px;height:44px;font-size:15px}}
+.mat-more>summary{border:2px solid var(--teal-d)!important;border-radius:999px!important;color:var(--teal-d);min-height:52px;padding-inline:22px}
+html[data-theme="nuit"] main section .head::before,html[data-theme="nuit"] #installateurs .pro-head>div:first-child::before{background:#133F3D;color:#EFE6D6}
+html[data-theme="nuit"] .ch-steps li.attn{border-color:#133F3D!important}
+html[data-theme="nuit"] .cat-notes .cat-status{background:transparent!important}
+html[data-theme="nuit"] .calc-bar{background:#D6C9AF!important}
+html[data-theme="nuit"] .mat-more>summary{border-color:#133F3D!important;color:#133F3D!important}
