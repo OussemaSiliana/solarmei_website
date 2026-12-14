@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261213u">
+<link rel="stylesheet" href="styles.css?v=20261214a">
 <link rel="stylesheet" href="chams.css?v=20261213m" id="chamsCss">
 <link rel="stylesheet" href="bd.css?v=20261213q">
 <script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd"||t==="min")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
@@ -103,7 +103,7 @@
  <g class="pv-logo" transform="translate(-14.0 45.0) scale(0.5)"><path fill="#FF883F" d="M462.398 218.360 L588.000 106.700 L713.602 218.360 A143 143 0 1 0 462.398 218.360Z M477.770 241.095 L577.500 152.434 L577.500 292.614 A143 143 0 0 1 477.770 241.095Z M698.230 241.095 L598.500 152.434 L598.500 292.614 A143 143 0 0 0 698.230 241.095Z"/></g>
 </svg></figure>
    <a class="hero-ph" href="#apport">
-     <span class="hero-ph-img"><img src="images/produits/saj-h2-6k-ls2-s.webp" alt="" data-i18n-alt="hero.phalt" width="542" height="800" loading="lazy"><img src="images/produits/saj-b3-16-0.webp" alt="" width="495" height="800" loading="lazy"></span>
+     
      <span class="hero-kpi hero-kpi--bill"><b data-i18n="hero.k1v"></b><span data-i18n="hero.k1s"></span></span>
      <span class="hero-kpi hero-kpi--cut"><b data-i18n="hero.k2v"></b><span data-i18n="hero.k2s"></span></span>
    </a>
@@ -465,11 +465,11 @@
  </div>
 </div>
 
-<script src="script.js?v=20261213z"></script>
-<script src="catalogue.js?v=20261213h"></script>
+<script src="script.js?v=20261214a"></script>
+<script src="catalogue.js?v=20261214a"></script>
 <script src="calc.js?v=20261213d"></script>
 <script src="analytics.js?v=20261212a"></script>
-<script src="materiel.js?v=20261213e"></script>
+<script src="materiel.js?v=20261214a"></script>
 <script>(function(){var r=document.documentElement,c=document.getElementById("chamsCss"),ico=document.getElementById("thIco"),pop=document.getElementById("thPop");function cur(){return r.dataset.theme||"clair"}function mark(){document.querySelectorAll("button[data-th]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.th===cur())})}function set(t){if(t==="clair")delete r.dataset.theme;else r.dataset.theme=t;c.disabled=(t==="bd");try{t==="clair"?localStorage.removeItem("smTheme"):localStorage.setItem("smTheme",t)}catch(e){}mark()}function close(){pop.hidden=true;ico.setAttribute("aria-expanded","false")}mark();ico.addEventListener("click",function(e){e.stopPropagation();pop.hidden=!pop.hidden;ico.setAttribute("aria-expanded",String(!pop.hidden))});document.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("button[data-th]");if(!x){if(!pop.hidden&&!e.target.closest(".th-pop"))close();return}close();if(x.dataset.th===cur())return;var t=x.dataset.th;if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){set(t);return}r.classList.add("th-swap");document.startViewTransition(function(){set(t)}).finished.finally(function(){r.classList.remove("th-swap")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")close()})})();</script>
 </body>
 </html>
