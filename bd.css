@@ -32,3 +32,20 @@ html[data-theme="bd"] .lex dd{margin:0}
 /* drapeau tunisien dans le bouton WhatsApp : pas de pastille ronde */
 html body .wa-btn .wa-num svg.tn-flag{grid-row:auto;width:21px!important;height:14px!important;padding:0!important;border-radius:2px!important;background:none!important;display:inline-block;vertical-align:-1px;margin-inline-end:8px}
 .wa-btn .wa-num{white-space:nowrap}
+
+/* BD allégé (14/12/2026) : sections numérotées, titres en minuscules, une idée par écran, fonds alternés. */
+html[data-theme="bd"] .hero-ph{display:none!important}
+html[data-theme="bd"] .hero .hero-kpis{display:grid!important}
+html[data-theme="bd"] .hero .hero-kpi{border:2px solid #111!important;border-radius:6px!important;box-shadow:4px 4px 0 #111!important}
+html[data-theme="bd"] .hero .kpi-ic{border-radius:4px}
+html[data-theme="bd"] :is(h1,h2,.h1-big){text-transform:none!important;letter-spacing:-.01em!important;word-spacing:.1em;line-height:1.08!important}
+html[data-theme="bd"] main h3{text-transform:none!important}
+html[data-theme="bd"] main{counter-reset:smsec}
+html[data-theme="bd"] main .head > .eyebrow{display:block!important;counter-increment:smsec;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;font-size:15px!important;font-weight:500!important;letter-spacing:.02em!important;text-transform:none!important;color:#111!important;margin:0 0 .8rem!important;background:none!important;padding:0!important}
+html[data-theme="bd"] main .head > .eyebrow::before{content:counter(smsec,decimal-leading-zero) " / 09 ";color:#555;border:0!important;background:none!important;width:auto!important;height:auto!important;position:static!important;display:inline!important}
+html[data-theme="bd"] main .head .lead{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:620px}
+html[data-theme="bd"] main > section{border-top:2px solid #111}
+html[data-theme="bd"] main > section:nth-of-type(odd):not(.hero){background-color:#F3FAF9!important;background-image:radial-gradient(#9BCFCA 1.2px,transparent 1.3px)!important;background-size:16px 16px!important}
+html[data-theme="bd"] main > section:nth-of-type(even){background:#fff!important}
+html[data-theme="bd"] .hero{background:#fff!important;border-top:0}
+@media (max-width:900px){html[data-theme="bd"] .hero .hero-kpis{order:4!important;margin:.2rem 0 1.2rem!important}html[data-theme="bd"] .hero .hero-cta{order:5!important}}
