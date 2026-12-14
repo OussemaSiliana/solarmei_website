@@ -1343,3 +1343,14 @@ html .hero .hero-kpi:hover{transform:none}
 .hero-kpi .kpi-ic{grid-row:auto;width:30px;height:30px;margin-bottom:4px}
 html .hero .hero-kpi b{white-space:normal!important}
 @media (max-width:900px){html .hero .hero-kpi--more{grid-template-columns:auto 1fr!important;column-gap:10px}html .hero .hero-kpi--more .kpi-ic{grid-row:span 2;margin:0}}
+/* Coupes (14/12/2026) : barre d'audience non collante, schéma à deux états, hypothèses et étapes repliées. */
+html body .aud-bar{position:static!important}
+.sm-fig[data-fig="gain_archi"]{max-width:640px;margin-inline:auto}
+details.fold{margin-top:1rem}
+details.fold>summary,details.g2-fold>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border:1.5px solid var(--teal,#2F8784);border-radius:999px;font-weight:600;color:var(--teal-d,#1F5F5D)}
+details.g2-fold>summary{border:0;padding:0;min-height:44px}
+details.fold>summary::-webkit-details-marker,details.g2-fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after,details.g2-fold>summary::after{content:"+";font-weight:700}
+details.fold[open]>summary::after,details.g2-fold[open]>summary::after{content:"−"}
+details.fold[open]>summary{margin-bottom:1rem}
+html[data-theme="bd"] details.fold>summary{border:2px solid #111;border-radius:6px;box-shadow:3px 3px 0 #111;color:#111}
