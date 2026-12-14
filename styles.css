@@ -1275,9 +1275,9 @@ main .head > .eyebrow,#comprendre .head > .lead,.qk-note{display:none}
   .pv-wrap.pv-anim .pv-sun{transform-box:fill-box;transform-origin:center;opacity:0;transform:rotate(-45deg) scale(.8)}
   .pv-wrap.pv-anim .pv-plug{fill:transparent}
 
-  .pv-wrap.in .pv-bat-lvl{animation:pvLvl .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1s + var(--i) * .5s)}
-  .pv-wrap.in .pv-sun{animation:pvSun 4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * .4s)}
-  .pv-wrap.in .pv-plug{animation:pvPlug 1.2s ease both;animation-delay:2.8s}
+  .pv-wrap.in .pv-bat-lvl{animation:pvLvl .4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.35s + var(--i) * .15s)}
+  .pv-wrap.in .pv-sun{animation:pvSun 1.2s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * .1s)}
+  .pv-wrap.in .pv-plug{animation:pvPlug .5s ease both;animation-delay:.9s}
 }
 
 @keyframes pvFlow{to{stroke-dashoffset:-20}}
@@ -1319,8 +1319,38 @@ html[data-theme="min"] body a.wa.wa-float{border-radius:0}
 .pcard-vis img.vis-photo,.sol-vis img.vis-photo{position:absolute;inset:0}
 .wp-opt.wp-free{background:transparent;border-style:dashed}
 /* Téléphone : le schéma Produire/Stocker/Utiliser passe entre la phrase et les chiffres, en petit (13/12/2026). */
-@media (max-width:900px){html .hero .hero-art.pv-wrap{order:4!important;max-width:240px!important;margin:.2rem auto .4rem!important}}
+@media (max-width:900px){html .hero .hero-art.pv-wrap{order:8!important;max-width:220px!important;margin:1.4rem auto 0!important}}
 /* Bulle WhatsApp : logo seul pendant le défilement, libellé à l'arrêt, pour ne pas cacher les cartes. */
 html body a.wa.wa-float{transition:padding .2s,opacity .25s,transform .25s}
 html body a.wa.wa-float.sc{padding:0;width:48px;justify-content:center;gap:0}
 html body a.wa.wa-float.sc .wa-lbl{display:none}
+
+/* Haut de page centré sur les chiffres (14/12/2026) : trois tuiles, gain, coupure, évolutif. */
+html .hero .hero-kpis{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px!important;margin:1.4rem 0 1.6rem!important;padding:0!important;border:0!important}
+html .hero .hero-kpi{position:relative!important;display:grid!important;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-content:start;padding:14px 14px 13px!important;border:1px solid rgba(20,32,31,.12)!important;border-radius:14px!important;background:#fff!important;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+html .hero .hero-kpi:hover{border-color:var(--teal,#2F8784)!important;transform:translateY(-1px)}
+.hero-kpi .kpi-ic{grid-row:span 2;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#E6F2F1;color:#2F8784}
+.hero-kpi--cut .kpi-ic{background:#FFF0E6;color:#C2410C}
+.hero-kpi .kpi-ic svg{width:20px;height:20px}
+html .hero .hero-kpi b{font-size:clamp(1.35rem,2vw,1.7rem)!important;line-height:1.1;white-space:nowrap}
+html .hero .hero-kpi span{font-size:14px!important;line-height:1.35}
+html .hero .hero-kpi--more b{color:#14201F!important}
+html[data-theme="min"] .hero .hero-kpi{border-radius:0!important}
+@media (max-width:900px){html .hero .hero-kpis{grid-template-columns:1fr 1fr}html .hero .hero-kpi--more{grid-column:1/-1}}
+@media (max-width:380px){html .hero .hero-kpi b{font-size:1.2rem!important}}
+html .hero .hero-kpi{inset:auto!important;top:auto!important;bottom:auto!important;transform:none;grid-template-columns:1fr!important;row-gap:4px;max-width:none!important}
+html .hero .hero-kpi:hover{transform:none}
+.hero-kpi .kpi-ic{grid-row:auto;width:30px;height:30px;margin-bottom:4px}
+html .hero .hero-kpi b{white-space:normal!important}
+@media (max-width:900px){html .hero .hero-kpi--more{grid-template-columns:auto 1fr!important;column-gap:10px}html .hero .hero-kpi--more .kpi-ic{grid-row:span 2;margin:0}}
+/* Coupes (14/12/2026) : barre d'audience non collante, schéma à deux états, hypothèses et étapes repliées. */
+html body .aud-bar{position:static!important}
+.sm-fig[data-fig="gain_archi"]{max-width:640px;margin-inline:auto}
+details.fold{margin-top:1rem}
+details.fold>summary,details.g2-fold>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border:1.5px solid var(--teal,#2F8784);border-radius:999px;font-weight:600;color:var(--teal-d,#1F5F5D)}
+details.g2-fold>summary{border:0;padding:0;min-height:44px}
+details.fold>summary::-webkit-details-marker,details.g2-fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after,details.g2-fold>summary::after{content:"+";font-weight:700}
+details.fold[open]>summary::after,details.g2-fold[open]>summary::after{content:"−"}
+details.fold[open]>summary{margin-bottom:1rem}
+html[data-theme="bd"] details.fold>summary{border:2px solid #111;border-radius:6px;box-shadow:3px 3px 0 #111;color:#111}
