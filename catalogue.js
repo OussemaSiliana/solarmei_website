@@ -1,5 +1,5 @@
 /* SolarMei — La gamme du lancement : Essentiel 5, Signature 5 et 10 (tout-en-un), Confort 16, Autonomie 32 · FR / EN / AR / ZH
- * Marques retenues : SAJ (onduleur + batterie séparés) et Livoltek (tout-en-un). Modèle exact écrit sur le devis.
+ * Deux formats : onduleur et batterie séparés, ou tout-en-un. Modèle exact écrit sur le devis.
  * Heures de secours : capacité × 0,81 ÷ puissance, arrondi vers le bas (batterie pleine, sans soleil).
  * Aucun prix affiché : prix ferme sur devis, le même pour tous. Aucun paiement en ligne. */
 
@@ -21,7 +21,7 @@ const CAT_L = {
   hoursLbl:'Heures de secours, selon ce qui est branché', clim:'Maison + une clim inverter', climP:'Une clim inverter branchée dessus', price:'Prix sur devis',
   details:'Détails', notify:'Être prévenu', callKit:'Demander un devis', resaKit:'Réserver sans paiement', waBuy:'Bonjour SolarMei, je voudrais un devis pour la solution {k}.', waResa:'Bonjour SolarMei, je voudrais réserver la solution {k}, sans paiement.',
   compo:'Composition', usage:'Ce qui tient', autonomy:'Heures de secours', warranty:'Garantie', panels:'Panneaux', how:'Comment ça marche',
-  status:'Marques retenues : SAJ (onduleur et batterie séparés) et Livoltek (tout-en-un). Contrat fournisseur en cours. Le modèle exact, accepté par la STEG, est écrit sur votre devis.',
+  status:'Deux formats : onduleur et batterie séparés, ou tout-en-un. Contrat fournisseur en cours. Le modèle exact, accepté par la STEG, est écrit sur votre devis.',
   money:'Prix ferme sur devis, pose comprise, le même pour tous, écrit avant toute commande. Vous ne payez rien avant l’acceptation du matériel par la STEG et la signature de votre devis. Pour payer en plusieurs fois, nous vous orientons vers votre banque, la microfinance ou la finance islamique.',
   ref:'Plus de 15 kWh (Confort 16, Autonomie 32) : batterie posée dans un local adapté, vérifié à la visite.',
   panneaux:'Panneaux : homologués ANME, fournis et posés par l’installateur partenaire.',
@@ -46,7 +46,7 @@ const CAT_L = {
   hoursLbl:'Backup time, depending on what is plugged in', clim:'Home + one inverter A/C', climP:'One inverter A/C plugged into it', price:'Price on quotation',
   details:'Details', notify:'Notify me', callKit:'Request a quote', resaKit:'Reserve, no payment', waBuy:'Hello SolarMei, I would like a quote for the {k} solution.', waResa:'Hello SolarMei, I would like to reserve the {k} solution, with no payment.',
   compo:'What’s included', usage:'What it runs', autonomy:'Hours of backup', warranty:'Warranty', panels:'Panels', how:'How it works',
-  status:'Selected brands: SAJ (separate inverter and battery) and Livoltek (all-in-one). Supplier contract in progress. The exact model, accepted by STEG, is written on your quote.',
+  status:'Two formats: separate inverter and battery, or all-in-one. Supplier contract in progress. The exact model, accepted by STEG, is written on your quote.',
   money:'Firm price on the quote, installation included, the same for everyone, written before any order. You pay nothing until STEG has accepted the equipment and you have signed your quote. To pay in instalments, we can point you to your bank, microfinance or Islamic finance.',
   ref:'Above 15 kWh (Comfort 16, Autonomy 32): battery installed in a suitable room, checked at the visit.',
   panneaux:'Panels: ANME-approved, supplied and fitted by the partner installer.',
@@ -71,7 +71,7 @@ const CAT_L = {
   hoursLbl:'تشغيل احتياطي، حسب الأجهزة الموصولة', clim:'المنزل + مكيّف إنفرتر', climP:'مكيّف إنفرتر موصول بها', price:'السعر حسب عرض السعر',
   details:'التفاصيل', notify:'أعلمني', callKit:'اطلب عرض سعر', resaKit:'احجز دون دفع', waBuy:'مرحبًا SolarMei، أودّ عرض سعر لحلّ «{k}».', waResa:'مرحبًا SolarMei، أودّ حجز حلّ «{k}»، دون دفع.',
   compo:'المكوّنات', usage:'ما يمكن تشغيله', autonomy:'ساعات التشغيل الاحتياطي', warranty:'الضمان', panels:'الألواح', how:'طريقة العمل',
-  status:'العلامات المختارة: SAJ (عاكس وبطارية منفصلان) وLivoltek (الكلّ في واحد). عقد المورّد قيد الإبرام. الطراز الدقيق، الذي قبلته الستاغ، مكتوب في عرض السعر الخاص بك.',
+  status:'صيغتان: عاكس وبطارية منفصلان، أو الكلّ في واحد. عقد المورّد قيد الإبرام. الطراز الدقيق، الذي قبلته الستاغ، مكتوب في عرض السعر الخاص بك.',
   money:'سعر نهائي في عرض السعر، شامل التركيب، نفسه للجميع، ومكتوب قبل أي طلب شراء. لا تدفع شيئًا قبل قبول الستاغ للمعدّات وتوقيعك على عرض السعر. وللدفع بالتقسيط، نوجّهك نحو بنكك أو التمويل الصغير أو التمويل الإسلامي.',
   ref:'أكثر من ⁦15 kWh⁩ (الراحة ⁦16⁩، الاستقلالية ⁦32⁩): تُركَّب البطارية في غرفة مناسبة، يُتحقَّق منها عند الزيارة.',
   panneaux:'الألواح: معتمدة من الوكالة الوطنية للتحكم في الطاقة، يوفّرها ويركّبها المركّب الشريك.',
@@ -96,7 +96,7 @@ const CAT_L = {
   hoursLbl:'备用时长，视所接电器而定', clim:'住宅 + 一台变频空调', climP:'直接接一台变频空调', price:'价格以报价单为准',
   details:'详情', notify:'上市时通知我', callKit:'获取报价', resaKit:'免付款预订', waBuy:'您好 SolarMei，我想获取 {k} 方案的报价。', waResa:'您好 SolarMei，我想预订 {k} 方案（暂不付款）。',
   compo:'包含内容', usage:'可带动的电器', autonomy:'备用时长', warranty:'质保', panels:'光伏板', how:'工作原理',
-  status:'选定品牌：SAJ（逆变器与电池分体）和 Livoltek（一体机）。供应商合同洽谈中。经 STEG 认可的具体型号写在您的报价单上。',
+  status:'两种形式：逆变器与电池分体，或一体机。供应商合同洽谈中。经 STEG 认可的具体型号写在您的报价单上。',
   money:'固定价格写在报价单上，含安装，人人相同，下单前写明。在 STEG 认可设备且您签署报价单之前，无需任何付款。如需分期付款，我们会建议您咨询您的银行、小额信贷机构或伊斯兰金融机构。',
   ref:'超过 15 kWh（舒适 16、自主 32）：电池安装在合适的房间，上门时核实。',
   panneaux:'光伏板：经 ANME 认证，由合作安装商供货并安装。',
@@ -106,62 +106,62 @@ const CAT_L = {
  }
 };
 
-const SAJ_INV = {fr:'Onduleur hybride SAJ H2 5 kW', en:'SAJ H2 5 kW hybrid inverter', ar:'عاكس هجين SAJ H2 5 kW', zh:'SAJ H2 5 kW 混合逆变器'};
-const STEG_DEV = {fr:'Marque acceptée par la STEG écrite sur votre devis', en:'STEG-accepted brand written on your quote', ar:'العلامة التي قبلتها الستاغ مكتوبة في عرض السعر الخاص بك', zh:'经 STEG 认可的品牌写在报价单上'};
-const PLUS_SAJ = {fr:['Bascule automatique en coupure', 'Vos panneaux existants : raccordables', 'Suivi sur l’application du fabricant'],en:['Automatic switch-over in an outage', 'Connects to your existing panels', 'Monitoring in the maker’s app'],ar:['تحويل تلقائي عند الانقطاع', 'يُربط بألواحكم الموجودة', 'متابعة عبر تطبيق المصنّع'],zh:['停电时自动切换', '可接入您现有的光伏板', '通过厂家应用监控']};
+const INV5 = {fr:'Onduleur hybride 5 kW', en:'5 kW hybrid inverter', ar:'عاكس هجين ⁦5 kW⁩', zh:'5 kW 混合逆变器'};
+const STEG_DEV = {fr:'Modèle accepté par la STEG écrit sur votre devis', en:'STEG-accepted model written on your quote', ar:'الطراز الذي قبلته الستاغ مكتوب في عرض السعر الخاص بك', zh:'经 STEG 认可的型号写在您的报价单上'};
+const PLUS_SEP = {fr:['Bascule automatique en coupure', 'Vos panneaux existants : raccordables', 'Suivi sur l’application du fabricant'],en:['Automatic switch-over in an outage', 'Connects to your existing panels', 'Monitoring in the maker’s app'],ar:['تحويل تلقائي عند الانقطاع', 'يُربط بألواحكم الموجودة', 'متابعة عبر تطبيق المصنّع'],zh:['停电时自动切换', '可接入您现有的光伏板', '通过厂家应用监控']};
 const PLUS_SIG = {fr:['Onduleur et batterie dans un seul meuble', 'Empilable : un module s’ajoute plus tard', 'Onduleur donné jusqu’à 60 °C par le fabricant'],en:['Inverter and battery in one cabinet', 'Stackable: add a module later', 'Inverter rated up to 60 °C by the maker'],ar:['العاكس والبطارية في خزانة واحدة', 'قابلة للتكديس: تُضاف وحدة لاحقًا', 'العاكس مصنَّف حتى ⁦60 °C⁩ حسب المصنّع'],zh:['逆变器与电池集于一个机柜', '可堆叠：日后可加装模块', '厂家标称逆变器可在 60 °C 下运行']};
 const R26 = {fr:'de 2,6 kW à 480 W', en:'from 2.6 kW to 480 W', ar:'من ⁦2,6 kW⁩ إلى ⁦480 W⁩', zh:'负载 2.6 kW 至 480 W'};
 const R4 = {fr:'de 4 kW à 480 W', en:'from 4 kW to 480 W', ar:'من ⁦4 kW⁩ إلى ⁦480 W⁩', zh:'负载 4 kW 至 480 W'};
 
 const PRODUITS = [
- {id:'sm5', kwh:5.12, vente:true, brand:'SAJ', plus:PLUS_SAJ,
+ {id:'sm5', kwh:5.12, vente:true, fmt:'sep', cyc:'6 000', plus:PLUS_SEP,
   name:{fr:'Essentiel 5 kWh', en:'Essential 5 kWh', ar:'الأساسي ⁦5 kWh⁩', zh:'基础 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 30', en:'1.5 h → 8.5 h', ar:'من 1h30 إلى 8h30', zh:'1 小时 30 分 → 8 小时 30 分'},
   range:R26, climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
   usage:{fr:'Frigo, lumières, box, télé et ventilateur : environ 8 h 30.', en:'Fridge, lights, router, TV and fan: about 8.5 h.', ar:'الثلاجة والإنارة والمودم والتلفاز والمروحة: نحو 8 ساعات ونصف.', zh:'冰箱、照明、路由器、电视和风扇：约 8 小时 30 分。'},
-  compo:{fr:[SAJ_INV.fr,'Batterie SAJ B3 LFP 5 kWh',STEG_DEV.fr], en:[SAJ_INV.en,'SAJ B3 5 kWh LFP battery',STEG_DEV.en], ar:[SAJ_INV.ar,'بطارية SAJ B3 LFP 5 kWh',STEG_DEV.ar], zh:[SAJ_INV.zh,'SAJ B3 5 kWh 磷酸铁锂电池',STEG_DEV.zh]}},
+  compo:{fr:[INV5.fr,'Batterie LFP 5 kWh',STEG_DEV.fr], en:[INV5.en,'5 kWh LFP battery',STEG_DEV.en], ar:[INV5.ar,'بطارية LFP ⁦5 kWh⁩',STEG_DEV.ar], zh:[INV5.zh,'5 kWh 磷酸铁锂电池',STEG_DEV.zh]}},
 
- {id:'sig5', kwh:5.12, vente:true, aio:true, mod:1, brand:'Livoltek', plus:PLUS_SIG,
+ {id:'sig5', kwh:5.12, vente:true, aio:true, mod:1, fmt:'aio', cyc:'6 000', plus:PLUS_SIG,
   name:{fr:'Signature 5 kWh', en:'Signature 5 kWh', ar:'⁦Signature 5 kWh⁩', zh:'Signature 5 kWh'},
   hours:{fr:'1 h 30 → 8 h 30', en:'1.5 h → 8 h 30 min', ar:'من 1h30 إلى 8h30', zh:'1 小时 30 分 → 8 小时 30 分'},
   range:R26, climH:{fr:'≈ 3 h', en:'≈ 3 h', ar:'≈ 3h', zh:'约 3 小时'},
   usage:{fr:'Un seul meuble, discret : frigo, lumières, box, télé et ventilateur, environ 8 h 30.', en:'One discreet cabinet: fridge, lights, router, TV and fan, about 8 h 30 min.', ar:'خزانة واحدة متناسقة: الثلاجة والإنارة والمودم والتلفاز والمروحة، نحو 8 ساعات ونصف.', zh:'一个机柜，整洁低调：冰箱、照明、路由器、电视和风扇，约 8 小时 30 分。'},
-  compo:{fr:['Colonne tout-en-un Livoltek iPower : onduleur hybride 5 kW et batterie LFP 5 kWh','Modules de batterie empilables : on en ajoute plus tard',STEG_DEV.fr],
-         en:['Livoltek iPower all-in-one column: 5 kW hybrid inverter and 5 kWh LFP battery','Stackable battery modules: add more later',STEG_DEV.en],
-         ar:['عمود الكلّ في واحد Livoltek iPower: عاكس هجين ⁦5 kW⁩ وبطارية LFP ⁦5 kWh⁩','وحدات بطارية قابلة للتكديس: تُضاف لاحقًا',STEG_DEV.ar],
-         zh:['Livoltek iPower 一体机柜：5 kW 混合逆变器与 5 kWh 磷酸铁锂电池','电池模块可堆叠：日后可加装',STEG_DEV.zh]}},
+  compo:{fr:['Colonne tout-en-un : onduleur hybride 5 kW et batterie LFP 5 kWh','Modules de batterie empilables : on en ajoute plus tard',STEG_DEV.fr],
+         en:['All-in-one column: 5 kW hybrid inverter and 5 kWh LFP battery','Stackable battery modules: add more later',STEG_DEV.en],
+         ar:['عمود الكلّ في واحد: عاكس هجين ⁦5 kW⁩ وبطارية LFP ⁦5 kWh⁩','وحدات بطارية قابلة للتكديس: تُضاف لاحقًا',STEG_DEV.ar],
+         zh:['一体机柜：5 kW 混合逆变器与 5 kWh 磷酸铁锂电池','电池模块可堆叠：日后可加装',STEG_DEV.zh]}},
 
- {id:'sig10', kwh:10.24, vente:true, aio:true, mod:2, brand:'Livoltek', plus:PLUS_SIG,
+ {id:'sig10', kwh:10.24, vente:true, aio:true, mod:2, fmt:'aio', cyc:'6 000', plus:PLUS_SIG,
   name:{fr:'Signature 10 kWh', en:'Signature 10 kWh', ar:'⁦Signature 10 kWh⁩', zh:'Signature 10 kWh'},
   hours:{fr:'2 h → 17 h 15', en:'2 h → 17 h 15 min', ar:'من 2h إلى 17h15', zh:'2 小时 → 17 小时 15 分'},
   range:R4, climH:{fr:'≈ 6 h', en:'≈ 6 h', ar:'≈ 6h', zh:'约 6 小时'},
   usage:{fr:'Un seul meuble : toute la soirée, et la clim environ 6 h.', en:'One cabinet: the whole evening, and the A/C for about 6 h.', ar:'خزانة واحدة: السهرة كلها، والمكيّف نحو 6 ساعات.', zh:'一个机柜：可用整个晚间，空调约 6 小时。'},
-  compo:{fr:['Colonne tout-en-un Livoltek iPower : onduleur hybride 5 kW et batterie LFP 10 kWh (2 modules)','Modules de batterie empilables : on en ajoute plus tard',STEG_DEV.fr],
-         en:['Livoltek iPower all-in-one column: 5 kW hybrid inverter and 10 kWh LFP battery (2 modules)','Stackable battery modules: add more later',STEG_DEV.en],
-         ar:['عمود الكلّ في واحد Livoltek iPower: عاكس هجين ⁦5 kW⁩ وبطارية LFP ⁦10 kWh⁩ (وحدتان)','وحدات بطارية قابلة للتكديس: تُضاف لاحقًا',STEG_DEV.ar],
-         zh:['Livoltek iPower 一体机柜：5 kW 混合逆变器与 10 kWh 磷酸铁锂电池（2 个模块）','电池模块可堆叠：日后可加装',STEG_DEV.zh]}},
+  compo:{fr:['Colonne tout-en-un : onduleur hybride 5 kW et batterie LFP 10 kWh (2 modules)','Modules de batterie empilables : on en ajoute plus tard',STEG_DEV.fr],
+         en:['All-in-one column: 5 kW hybrid inverter and 10 kWh LFP battery (2 modules)','Stackable battery modules: add more later',STEG_DEV.en],
+         ar:['عمود الكلّ في واحد: عاكس هجين ⁦5 kW⁩ وبطارية LFP ⁦10 kWh⁩ (وحدتان)','وحدات بطارية قابلة للتكديس: تُضاف لاحقًا',STEG_DEV.ar],
+         zh:['一体机柜：5 kW 混合逆变器与 10 kWh 磷酸铁锂电池（2 个模块）','电池模块可堆叠：日后可加装',STEG_DEV.zh]}},
 
- {id:'sm16', kwh:16, vente:true, brand:'SAJ',
+ {id:'sm16', kwh:16, vente:true, fmt:'sep', cyc:'8 000',
   plus:{fr:['Bascule automatique en coupure', 'Vos panneaux existants : raccordables', 'Silencieux : ni bruit ni carburant'],en:['Automatic switch-over in an outage', 'Connects to your existing panels', 'Silent: no noise, no fuel'],ar:['تحويل تلقائي عند الانقطاع', 'يُربط بألواحكم الموجودة', 'صامت: بلا ضجيج ولا وقود'],zh:['停电时自动切换', '可接入您现有的光伏板', '静音：无噪音、无燃料']},
   name:{fr:'Confort 16 kWh', en:'Comfort 16 kWh', ar:'الراحة ⁦16 kWh⁩', zh:'舒适 16 kWh'},
   hours:{fr:'3 h → 27 h', en:'3 h → 27 h', ar:'من 3h إلى 27h', zh:'3 小时 → 27 小时'},
   range:R4, climH:{fr:'≈ 9 h 30', en:'≈ 9 h 30 min', ar:'≈ 9h30', zh:'约 9 小时 30 分'},
   usage:{fr:'Toute la coupure du soir, la clim comprise : environ 9 h 30 avec une clim inverter.', en:'The whole evening outage, A/C included: about 9 h 30 min with one inverter A/C.', ar:'طوال انقطاع المساء، بما في ذلك المكيّف: نحو 9 ساعات ونصف مع مكيّف إنفرتر واحد.', zh:'整个晚间停电期间都有电，包括空调：一台变频空调约 9 小时 30 分。'},
-  compo:{fr:[SAJ_INV.fr,'Batterie SAJ B3 LFP 16 kWh, un seul bloc','Bloc de plus de 15 kWh : posé dans un local adapté'],
-         en:[SAJ_INV.en,'SAJ B3 16 kWh LFP battery, single block','Block above 15 kWh: installed in a suitable room'],
-         ar:[SAJ_INV.ar,'بطارية SAJ B3 LFP 16 kWh، كتلة واحدة','كتلة تفوق ⁦15 kWh⁩: تُركَّب في غرفة مناسبة'],
-         zh:[SAJ_INV.zh,'SAJ B3 16 kWh 磷酸铁锂电池，单台整机','超过 15 kWh 的电池需安装在合适的房间']}},
+  compo:{fr:[INV5.fr,'Batterie LFP 16 kWh, un seul bloc','Bloc de plus de 15 kWh : posé dans un local adapté'],
+         en:[INV5.en,'16 kWh LFP battery, single block','Block above 15 kWh: installed in a suitable room'],
+         ar:[INV5.ar,'بطارية LFP ⁦16 kWh⁩، كتلة واحدة','كتلة تفوق ⁦15 kWh⁩: تُركَّب في غرفة مناسبة'],
+         zh:[INV5.zh,'16 kWh 磷酸铁锂电池，单台整机','超过 15 kWh 的电池需安装在合适的房间']}},
 
- {id:'au32', kwh:32, vente:true, brand:'SAJ',
+ {id:'au32', kwh:32, vente:true, fmt:'sep', cyc:'8 000',
   plus:{fr:['Bascule automatique en coupure', 'Deux batteries de 16 kWh en parallèle', 'Silencieux : ni bruit ni carburant'],en:['Automatic switch-over in an outage', 'Two 16 kWh batteries in parallel', 'Silent: no noise, no fuel'],ar:['تحويل تلقائي عند الانقطاع', 'بطاريتان من ⁦16 kWh⁩ على التوازي', 'صامت: بلا ضجيج ولا وقود'],zh:['停电时自动切换', '两台 16 kWh 电池并联', '静音：无噪音、无燃料']},
   name:{fr:'Autonomie 32 kWh', en:'Autonomy 32 kWh', ar:'الاستقلالية ⁦32 kWh⁩', zh:'自主 32 kWh'},
   hours:{fr:'6 h 15 → 54 h', en:'6 h 15 min → 54 h', ar:'من 6h15 إلى 54h', zh:'6 小时 15 分 → 54 小时'},
   range:R4, climH:{fr:'≈ 19 h', en:'≈ 19 h', ar:'≈ 19h', zh:'约 19 小时'},
   usage:{fr:'Les longues coupures, la clim comprise : environ 19 h avec une clim inverter.', en:'Long outages, A/C included: about 19 h with one inverter A/C.', ar:'الانقطاعات الطويلة، بما في ذلك المكيّف: نحو 19 ساعة مع مكيّف إنفرتر واحد.', zh:'长时间停电，包括空调：一台变频空调约 19 小时。'},
-  compo:{fr:[SAJ_INV.fr,'2 batteries SAJ B3 LFP de 16 kWh, en parallèle','Plus de 15 kWh : posé dans un local adapté, vérifié à la visite'],
-         en:[SAJ_INV.en,'2 × SAJ B3 16 kWh LFP batteries, in parallel','Above 15 kWh: installed in a suitable room, checked at the visit'],
-         ar:[SAJ_INV.ar,'بطاريتان SAJ B3 LFP من ⁦16 kWh⁩، على التوازي','أكثر من ⁦15 kWh⁩: تُركَّب في غرفة مناسبة، يُتحقَّق منها عند الزيارة'],
-         zh:[SAJ_INV.zh,'2 台 SAJ B3 16 kWh 磷酸铁锂电池，并联','超过 15 kWh：安装在合适的房间，上门时核实']}}
+  compo:{fr:[INV5.fr,'2 batteries LFP de 16 kWh, en parallèle','Plus de 15 kWh : posé dans un local adapté, vérifié à la visite'],
+         en:[INV5.en,'2 × 16 kWh LFP batteries, in parallel','Above 15 kWh: installed in a suitable room, checked at the visit'],
+         ar:[INV5.ar,'بطاريتان LFP من ⁦16 kWh⁩، على التوازي','أكثر من ⁦15 kWh⁩: تُركَّب في غرفة مناسبة، يُتحقَّق منها عند الزيارة'],
+         zh:[INV5.zh,'2 台 16 kWh 磷酸铁锂电池，并联','超过 15 kWh：安装在合适的房间，上门时核实']}}
 ];
 
 let CATLANG = 'fr';
@@ -171,8 +171,12 @@ const COL = {fr:'\u00a0: ', en:': ', ar:': ', zh:'：'};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 /* Batterie en perspective : un bloc par 5 kWh (16 kWh : un grand bloc), jauge ciel. */
-/* Visuel de carte : photo fabricant de la batterie du kit. Le dessin « maison, panneaux, prise » ne sert plus qu'une fois, dans la planche réseau. */
-const SM_PHOTO = {sm5:['saj-b3-5-0','SAJ B3-5.0'], sm16:['saj-b3-16-0','SAJ B3-16.0'], au32:['saj-b3-16-0','SAJ B3-16.0 × 2']};
+const SM_FMT = {sep:{fr:'Mural', en:'Wall-mounted', ar:'جداري', zh:'壁挂式'}, aio:{fr:'Tout-en-un', en:'All-in-one', ar:'الكلّ في واحد', zh:'一体机'}};
+function smBrand(p, L){ return (SM_FMT[p.fmt] || SM_FMT.sep)[L] || SM_FMT[p.fmt].fr; }
+const SM_CYC = {fr:['Durée de vie de la batterie','Durée de vie annoncée par le fabricant : {n} cycles, dans ses conditions d\u2019essai. Un cycle, c\u2019est une charge complète puis une décharge complète. Une batterie utilisée chaque jour fait environ un cycle par jour ; sa capacité baisse peu à peu avec les cycles. Garantie écrite sur votre devis.'],
+ en:['Battery lifetime','Lifetime stated by the manufacturer: {n} cycles, under its test conditions. One cycle is one full charge then one full discharge. A battery used every day does about one cycle a day; its capacity falls slowly with the cycles. Warranty written on your quote.'],
+ ar:['عمر البطارية','العمر الذي يعلنه المصنّع: ⁦{n}⁩ دورة، وفق شروط اختباره. الدورة هي شحن كامل ثم تفريغ كامل. البطارية المستعملة يوميًا تقوم بنحو دورة واحدة في اليوم، وتنخفض سعتها تدريجيًا مع الدورات. الضمان مكتوب في عرض السعر.'],
+ zh:['电池寿命','制造商标称寿命：{n} 次循环（按其测试条件）。一次循环即一次完整充电再一次完整放电。每天使用的电池大约每天一次循环，容量会随循环逐渐下降。质保写在您的报价单上。']};
 const SM_DRAW_T = {fr:'Dessin', en:'Drawing', ar:'رسم', zh:'示意图'};
 /* Colonne tout-en-un : onduleur en haut, un module de batterie par 5 kWh. Dessin, pas une photo. */
 function smColonne(n){
@@ -183,7 +187,7 @@ function smColonne(n){
     '<rect x="38" y="' + y0 + '" width="44" height="32" rx="5" fill="#fff" stroke="currentColor" stroke-width="2"/><rect x="46" y="' + (y0 + 8) + '" width="16" height="9" rx="2" fill="#2F8784"/><circle cx="72" cy="' + (y0 + 12.5) + '" r="3" fill="#FF883F"/>' + m + '</svg>';
 }
 const SM_PHOTO_T = {fr:'Photo fabricant', en:'Manufacturer photo', ar:'صورة المصنّع', zh:'制造商图片'};
-/* Appareils muraux SAJ : onduleur à gauche, batterie(s) à droite, reliés par un câble. Dessin, pas une photo. */
+/* Appareils muraux : onduleur à gauche, batterie(s) à droite, reliés par un câble. Dessin, pas une photo. */
 function smMural(n, big){
   const bh = big ? 92 : 58, by = 138 - bh;
   let b = '';
@@ -194,16 +198,15 @@ function smMural(n, big){
     '<path d="M36 90v14q0 6 6 6h24" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>' + b + '</svg>';
 }
 const SM_MURAL = {sm5:[1,false], sm16:[1,true], au32:[2,true]};
-const SM_DRAW_SAJ = {fr:'appareils muraux', en:'wall-mounted units', ar:'أجهزة جدارية', zh:'壁挂设备'};
+const SM_DRAW_SEP = {fr:'appareils muraux', en:'wall-mounted units', ar:'أجهزة جدارية', zh:'壁挂设备'};
 const SM_DRAW_LIV = {fr:'un seul meuble', en:'one cabinet', ar:'خزانة واحدة', zh:'一体机柜'};
 /* Même règle pour les cinq cartes : un dessin. Les photos fabricant sont dans « Détails » et « Le matériel ». */
 function smVisuel(p){
   const d = esc(SM_DRAW_T[CATLANG] || SM_DRAW_T.fr), m = SM_MURAL[p.id];
-  if(p.aio) return '<span class="vis-plug vis-col">' + smColonne(p.mod) + '</span><span class="vis-cap">' + d + ' · <span dir="ltr">Livoltek</span>' + SEP[CATLANG] + esc(SM_DRAW_LIV[CATLANG]) + '</span>';
-  if(m) return '<span class="vis-plug vis-col">' + smMural(m[0], m[1]) + '</span><span class="vis-cap">' + d + ' · <span dir="ltr">SAJ</span>' + SEP[CATLANG] + esc(SM_DRAW_SAJ[CATLANG]) + '</span>';
+  if(p.aio) return '<span class="vis-plug vis-col">' + smColonne(p.mod) + '</span><span class="vis-cap">' + d + ' · ' + esc(SM_DRAW_LIV[CATLANG]) + '</span>';
+  if(m) return '<span class="vis-plug vis-col">' + smMural(m[0], m[1]) + '</span><span class="vis-cap">' + d + ' · ' + esc(SM_DRAW_SEP[CATLANG]) + '</span>';
   return '<span class="vis-plug" aria-hidden="true">' + SM_IC.plug + '</span>';
 }
-const SM_PM_T = {fr:'Photo fabricant · modèle indicatif', en:'Manufacturer photo · indicative model', ar:'صورة المصنّع · طراز للاسترشاد', zh:'制造商图片 · 型号仅供参考'};
 
 /* Pictos « tout-en-un » : trait 1,8, coins ronds, palette du site. */
 const SM_IC = {
@@ -233,12 +236,12 @@ function smRenderCatalogue(){
 
   q('catGrid').innerHTML = PRODUITS.map(p => {
     const action = '<a href="#cta" class="btn ' + 'btn--teal' + ' btn--sm" onclick="event.stopPropagation();smPickKit(\'' + p.id + '\')">' + esc(t.callKit) + '</a>';
-    const share = '<a class="share-kit" data-kit="' + p.id + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://wa.me/?text=' + encodeURIComponent(T('share.msg') + ' ' + p.name[L] + ' (' + p.brand + ') · ' + p.hours[L] + ' — https://solarmei.com/#catalogue') + '" aria-label="' + esc(T('share') + ' · ' + p.name[L]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="18" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="19" r="2.6" fill="currentColor"/></svg>' + esc(T('share')) + '</a>';
+    const share = '<a class="share-kit" data-kit="' + p.id + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://wa.me/?text=' + encodeURIComponent(T('share.msg') + ' ' + p.name[L] + ' (' + smBrand(p, L) + ') · ' + p.hours[L] + ' — https://solarmei.com/#catalogue') + '" aria-label="' + esc(T('share') + ' · ' + p.name[L]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="18" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="12" r="2.6" fill="currentColor"/><circle cx="18" cy="19" r="2.6" fill="currentColor"/></svg>' + esc(T('share')) + '</a>';
     const body = p.steps
       ? '<p class="pcard-ex">' + esc(p.note[L]) + '</p><p class="pcard-status">' + esc(p.status[L]) + '</p>'
       : '<p class="pcard-use">' + esc(p.usage[L]) + '</p>';
     const head = '<div class="pcard-vis">' + smVisuel(p) + '</div>' +
-      '<span class="pcard-badge" dir="ltr">' + esc(p.brand) + '</span>' +
+      '<span class="pcard-badge">' + esc(smBrand(p, L)) + '</span>' +
       '<span class="pcard-aio">' + SM_IC.kit + esc(p.aio ? t.aioTagP : t.aioTag) + '</span>' +
       '<h3 class="pcard-name">' + esc(p.name[L]) + '</h3>' +
       '<div class="pcard-pow"><span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.hours[L]) + '</span></div>' +
@@ -258,17 +261,17 @@ function smRenderCatalogue(){
 
 function smOpenProd(id){
   const p = PRODUITS.find(x => x.id === id), t = CAT_L[CATLANG], L = CATLANG;
-  document.getElementById('pmBadge').textContent = p.brand;
+  document.getElementById('pmBadge').textContent = smBrand(p, L);
   document.getElementById('pmName').textContent = p.name[L];
   const blk = (h, inner) => '<div class="pm-block"><h4>' + esc(h) + '</h4>' + inner + '</div>';
   document.getElementById('pmBody').innerHTML =
-    (SM_PHOTO[p.id] ? '<figure class="pm-photo"><span><img src="images/produits/saj-h2-6k-ls2-s.webp" alt="SAJ H2" width="542" height="800" loading="lazy" decoding="async"><img src="images/produits/' + SM_PHOTO[p.id][0] + '.webp" alt="' + esc(SM_PHOTO[p.id][1]) + '" width="450" height="300" loading="lazy" decoding="async"></span><figcaption>' + esc(SM_PM_T[L] || SM_PM_T.fr) + '</figcaption></figure>' : '') +
     '<div class="pm-power"><b><span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.hours[L]) + '</span></b><em>' + esc(t.hoursLbl) + SEP[L] + '<span' + (L === 'ar' ? '' : ' class="num"') + '>' + esc(p.range[L]) + '</span></em></div>' +
     (p.status ? '<p class="pcard-status">' + esc(p.status[L]) + '</p>' : '') +
     (p.steps ? blk(t.how, '<p>' + esc(p.note[L]) + '</p>')
              : blk(t.usage, '<p>' + esc(p.usage[L]) + '</p>')) +
     blk(t.autonomy, '<p>' + esc(p.vente ? t.clim : t.climP) + COL[L] + '<b class="num">' + esc(p.climH[L]) + '</b>. ' + esc(t.heat) + '</p>') +
     blk(t.compo, '<ul>' + p.compo[L].map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>') +
+    (p.cyc ? blk(SM_CYC[L][0], '<p>' + esc(SM_CYC[L][1].replace('{n}', L === 'en' || L === 'zh' ? p.cyc.replace(' ', ',') : p.cyc)) + '</p>') : '') +
     blk(t.warranty, '<p>' + esc(p.warranty ? p.warranty[L] : t.warrantyTxt) + '</p>') +
     (p.vente ? blk(t.panels, '<p>' + esc(t.panelsTxt) + '</p>') : '') +
     (p.vente ? blk(t.price, '<p>' + esc(t.money) + '</p>') : '');
@@ -316,7 +319,7 @@ function smRenderKit(){
   const box = document.getElementById('kitPick'), inp = document.getElementById('d-kit');
   if(!box) return;
   const p = PRODUITS.find(x => x.id === KIT);
-  inp.value = p ? p.name.fr + ' (' + p.brand + ')' : '';
+  inp.value = p ? p.name.fr + ' (' + smBrand(p, 'fr') + ')' : '';
   box.hidden = !p;
   const f = document.getElementById('devis');
   f.classList.toggle('has-kit', !!p);
@@ -346,7 +349,7 @@ function smRenderQuick(){
     '<b class="sol-name">' + esc(nb(name)) + '</b><span class="sol-kw">' + esc(nb(kw)) + '</span><span class="sol-h">' + esc(nb(h)) + '</span></span></a>';
   const P = id => PRODUITS.find(x => x.id === id);
   const kit = (id, name, use) => { const p = P(id); if(!p) return '';
-    const brand = p.brand;
+    const brand = smBrand(p, L);
     /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
     return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
       use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')", '', id); };

@@ -646,8 +646,7 @@ footer::after{content:"";position:absolute;inset-inline:0;top:-1px;height:3px;ba
 .pcard-vis::before{content:"";position:absolute;inset-block-start:10px;inset-inline-start:10px;inline-size:30px;block-size:30px;background:url(images/logo/mark-maison.svg) center/contain no-repeat}
 .pcard--trial .pcard-vis::before{background-image:url(images/logo/mark-prise.svg)}
 .mat-card .mat-vis::before{content:"";position:absolute;inset-block-start:10px;inset-inline-start:10px;inline-size:26px;block-size:26px;background:url(images/logo/mark-maison.svg) center/contain no-repeat;opacity:.9}
-.mat-card:is([data-mat="saj-h2"],[data-mat="sol-m2hs"],[data-mat="aps-ezhi"]) .mat-vis::before{background-image:url(images/logo/mark-panneau.svg)}
-.mat-card:is([data-mat="marstek"],[data-mat="zendure"]) .mat-vis::before{background-image:url(images/logo/mark-prise.svg)}
+.mat-card[data-mat="inv5"] .mat-vis::before{background-image:url(images/logo/mark-panneau.svg)}
 .mat-card--etude .mat-vis::before{filter:grayscale(1);opacity:.5}
 .hero .hero-vis{position:relative}
 .cat{background:url(images/logo/filigrane-girih.svg) 0 0/80px 80px,var(--cream2)}
