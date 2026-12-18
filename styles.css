@@ -1354,3 +1354,6 @@ details.fold>summary::after,details.g2-fold>summary::after{content:"+";font-weig
 details.fold[open]>summary::after,details.g2-fold[open]>summary::after{content:"−"}
 details.fold[open]>summary{margin-bottom:1rem}
 html[data-theme="bd"] details.fold>summary{border:2px solid #111;border-radius:6px;box-shadow:3px 3px 0 #111;color:#111}
+
+/* 17/12 : mention installateurs agréés visible sous les solutions */
+.qk-note{display:block;margin:1rem 0 0;max-width:62ch}
