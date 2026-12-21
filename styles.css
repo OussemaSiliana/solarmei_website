@@ -1376,3 +1376,42 @@ html[data-theme="bd"] details.fold>summary{border:2px solid #111;border-radius:6
 .how-links a::after{content:none}
 .how-links span::after{content:" ↓";color:var(--copper,#C2540F);font-weight:700}
 @media (max-width:700px){.how-links{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.how-links a{display:block;border-radius:14px;padding:.6rem .8rem}.how-links b{display:block}}
+
+/* 21/12 : « Une journée avec une batterie » (journee.js) */
+.sm-day{max-width:900px;margin:0 auto;background:#fff;border:1.5px solid var(--line,#C1DBDA);border-radius:20px;padding:clamp(.8rem,2vw,1.3rem)}
+.smd-head{display:grid;grid-template-columns:1fr auto;gap:.5rem 1rem;align-items:center}
+.smd-title{margin:0;font-size:1.15rem;color:var(--teal-d,#1F5F5D)}
+.smd-clock{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink,#16262A);text-align:end}
+.smd-ctr,.smd-kits{display:flex;flex-wrap:wrap;gap:.4rem;grid-column:1/-1}
+.smd-seg,.smd-play{font:inherit;font-size:.95rem;font-weight:700;padding:.4rem .85rem;border-radius:999px;border:1.5px solid var(--teal,#2F8784);background:#fff;color:var(--teal-d,#1F5F5D);cursor:pointer}
+.smd-seg[aria-pressed="true"]{background:var(--teal-d,#1F5F5D);border-color:var(--teal-d,#1F5F5D);color:#fff}
+.smd-play{margin-inline-start:auto;border-color:var(--ink,#16262A);color:var(--ink,#16262A)}
+.smd-scene{position:relative;margin-top:.8rem}
+.smd-s,.smd-c{display:block;width:100%;height:auto}
+.smd-flow{animation:smdFlow .9s linear infinite}
+@keyframes smdFlow{to{stroke-dashoffset:-28}}
+.smd-tag{position:absolute;transform:translateX(-50%);background:#fff;border:1.5px solid var(--line,#C1DBDA);border-radius:10px;padding:.2rem .5rem;font-size:.875rem;line-height:1.25;text-align:center;white-space:nowrap;box-shadow:0 2px 6px rgba(22,38,42,.08);font-variant-numeric:tabular-nums}
+.smd-tag b{display:block;font-size:.875rem}
+.smd-tag--sun b{color:#C2540F}.smd-tag--bat b{color:var(--teal-d,#1F5F5D)}.smd-tag--bat.is-dis b{color:#C2540F}.smd-tag--grid b{color:#4A5B5E}.smd-tag--grid.is-off{border-color:#16262A}
+.smd-band{margin:.7rem 0 .4rem;padding:.55rem .9rem;border-radius:12px;background:#F2F8F8;border-inline-start:4px solid var(--teal,#2F8784);font-size:1rem;font-weight:600;min-height:2.9em}
+.smd-band[data-ph="cut"]{border-color:#16262A;background:#EEF1F1}.smd-band[data-ph="eve"]{border-color:#C2540F}.smd-band[data-ph="charge"],.smd-band[data-ph="full"],.smd-band[data-ph="rise"]{border-color:#FF883F}
+.smd-leg{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.3rem 0 0;font-size:.875rem;color:#4A5B5E}
+.smd-leg span::before{content:"";display:inline-block;width:18px;height:3px;margin-inline-end:.35rem;vertical-align:middle;background:currentColor}
+.smd-leg .k-sun{color:#C2540F}.smd-leg .k-home{color:#16262A}.smd-leg .k-bat{color:var(--teal-d,#1F5F5D)}.smd-leg .k-grid{color:#4A5B5E}
+.smd-end{margin-top:.8rem;padding:1rem 1.1rem;border-radius:14px;background:#F2F8F8;border:1.5px solid var(--line,#C1DBDA)}
+.smd-end h4{margin:0 0 .5rem;font-size:1.05rem}
+.smd-end ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.smd-end li{font-size:1rem}.smd-end b{font-size:1.25rem;margin-inline-end:.35rem;font-variant-numeric:tabular-nums}
+.smd-end .c-teal{color:var(--teal-d,#1F5F5D)}.smd-end .c-cop{color:#C2540F}.smd-end .c-ink{color:#16262A}
+.smd-acts{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 0}
+.smd-note{margin:.6rem 0 0;font-size:.875rem;color:#4A5B5E}
+@media (max-width:560px){.smd-tag{font-size:.875rem;padding:.15rem .35rem}.smd-tag b{font-size:.875rem}}
+@media (prefers-reduced-motion:reduce){.smd-flow{animation:none}}
+@media (max-width:640px){
+ .smd-tags{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:.5rem}
+ .smd-tag{position:static!important;transform:none;white-space:normal;text-align:start}
+ .smd-seg,.smd-play{padding:.35rem .7rem;font-size:.9rem}
+ .smd-title{font-size:1.05rem}
+}
+.sm-day svg{direction:ltr}
+.smd-seg[data-k]{direction:ltr;unicode-bidi:isolate}

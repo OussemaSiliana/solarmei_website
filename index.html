@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261221a">
+<link rel="stylesheet" href="styles.css?v=20261221c">
 <link rel="stylesheet" href="chams.css?v=20261213m" id="chamsCss">
 <link rel="stylesheet" href="bd.css?v=20261214b">
 <script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd"||t==="min")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
@@ -139,7 +139,8 @@
      <h2 data-i18n="how.title">Comment ça marche</h2>
      <p class="lead" data-i18n="how.lead">Des panneaux qui produisent, un onduleur hybride qui pilote, une batterie qui stocke. Sept schémas, du soleil jusqu'à votre prise.</p>
    </div>
-   <figure class="sm-fig reveal" data-fig="gain_archi"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_archi-tel.svg?v=4"><img src="images/schemas/gain_archi.svg?v=4" width="720" height="556" alt="" data-i18n-alt="fig.archi" loading="lazy" decoding="async"></picture></figure>
+   <div class="sm-day" data-kit="sm5"></div>
+   <figure class="sm-fig reveal smd-fallback" data-fig="gain_archi"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_archi-tel.svg?v=4"><img src="images/schemas/gain_archi.svg?v=4" width="720" height="556" alt="" data-i18n-alt="fig.archi" loading="lazy" decoding="async"></picture></figure>
    <p class="how-links"><a href="#gain-facture"><b data-i18n="how.l1k">Au quotidien</b> <span data-i18n="how.l1">voir la baisse de facture</span></a><a href="#gain-coupure"><b data-i18n="how.l2k">En coupure</b> <span data-i18n="how.l2">voir les heures par gamme</span></a></p>
  </div>
 </section>
@@ -472,6 +473,7 @@
 </div>
 
 <script src="script.js?v=20261221a"></script>
+<script src="journee.js?v=20261221b" defer></script>
 <script src="catalogue.js?v=20261221a"></script>
 <script src="calc.js?v=20261214a"></script>
 <script src="analytics.js?v=20261212a"></script>
