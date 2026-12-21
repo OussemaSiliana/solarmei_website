@@ -11,7 +11,7 @@ const TX = {
    eve:'Le soleil baisse : la batterie prend le relais.', cut:'Coupure : le réseau est coupé, la batterie garde l’essentiel allumé.',
    res:'Batterie à sa réserve : le réseau reprend.'},
   cutL:'Coupure', kitL:'Gamme', climOff:'essentiel, clim éteinte', end:'Bilan de la journée', e1:'de soleil stockés dans la batterie', e2:'rendus le soir et pendant la coupure', e2w:'rendus le soir',
-  e3:'achetés au réseau, au lieu de {x}', note:'Simulation SolarMei, estimation : {kwc} kWc, batterie {kwh} kWh, {day}.', dS:'journée d’été ensoleillée, une clim, coupure de 2 h le soir', dW:'journée d’hiver, sans clim', want:'Cette solution m’intéresse', h:'h', axis:'kW', soc:'Batterie'},
+  e3:'achetés au réseau, au lieu de {x}', note:'Simulation SolarMei, estimation : {kwc} kWc, batterie {kwh} kWh, {day}.', dS:'journée d’été ensoleillée, une clim, coupure de 2 h le soir', dW:'journée d’hiver ensoleillée, sans clim (moins par temps couvert)', want:'Cette solution m’intéresse', h:'h', axis:'kW', soc:'Batterie'},
  en:{title:'One day with a battery', sum:'Summer', win:'Winter', play:'Play', pause:'Pause', again:'Replay',
   sun:'Sun', bat:'Battery', grid:'Grid', home:'Home', chg:'charging', dis:'discharging', idle:'standby', imp:'import', exp:'surplus non compté', off:'down',
   st:{night:'Night: the grid powers the home, the battery keeps its reserve.', rise:'Sunrise: the sun powers the home first.',
@@ -19,7 +19,7 @@ const TX = {
    eve:'The sun goes down: the battery takes over.', cut:'Outage: the grid is down, the battery keeps the essentials on.',
    res:'Battery at its reserve: the grid takes over again.'},
   cutL:'Outage', kitL:'Range', climOff:'essentials, A/C off', end:'The day in figures', e1:'of sunshine stored in the battery', e2:'delivered in the evening and during the outage', e2w:'delivered in the evening',
-  e3:'bought from the grid, instead of {x}', note:'SolarMei simulation, estimate: {kwc} kWp, {kwh} kWh battery, {day}.', dS:'sunny summer day, one A/C, 2-hour evening outage', dW:'winter day, no A/C', want:'I’m interested in this solution', h:'h', axis:'kW', soc:'Battery'},
+  e3:'bought from the grid, instead of {x}', note:'SolarMei simulation, estimate: {kwc} kWp, {kwh} kWh battery, {day}.', dS:'sunny summer day, one A/C, 2-hour evening outage', dW:'sunny winter day, no A/C (less when overcast)', want:'I’m interested in this solution', h:'h', axis:'kW', soc:'Battery'},
  ar:{title:'يوم مع بطارية', sum:'الصيف', win:'الشتاء', play:'تشغيل', pause:'إيقاف', again:'إعادة',
   sun:'الشمس', bat:'البطارية', grid:'الشبكة', home:'المنزل', chg:'شحن', dis:'تفريغ', idle:'انتظار', imp:'شراء', exp:'فائض', off:'مقطوعة',
   st:{night:'الليل: الشبكة تغذّي المنزل، والبطارية تحتفظ باحتياطيها.', rise:'شروق الشمس: تغذّي المنزل أولًا.',
@@ -27,14 +27,14 @@ const TX = {
    eve:'الشمس تنخفض: البطارية تتولّى المهمة.', cut:'انقطاع: الشبكة مقطوعة، والبطارية تُبقي الأساسي مشتغلًا.',
    res:'البطارية عند احتياطيها: الشبكة تعود.'},
   cutL:'انقطاع', kitL:'الطراز', climOff:'الأساسي، المكيّف مطفأ', end:'حصيلة اليوم', e1:'من الشمس مخزّنة في البطارية', e2:'تُعاد مساءً وأثناء الانقطاع', e2w:'تُعاد مساءً',
-  e3:'تُشترى من الشبكة بدل {x}', note:'محاكاة SolarMei، تقدير: ⁦{kwc} kWc⁩، بطارية ⁦{kwh} kWh⁩، {day}.', dS:'يوم صيفي مشمس، مكيّف واحد، انقطاع ساعتين مساءً', dW:'يوم شتوي، دون مكيّف', want:'يهمّني هذا الحلّ', h:'س', axis:'kW', soc:'البطارية'},
+  e3:'تُشترى من الشبكة بدل {x}', note:'محاكاة SolarMei، تقدير: ⁦{kwc} kWc⁩، بطارية ⁦{kwh} kWh⁩، {day}.', dS:'يوم صيفي مشمس، مكيّف واحد، انقطاع ساعتين مساءً', dW:'يوم شتوي مشمس، دون مكيّف (أقلّ في الطقس الغائم)', want:'يهمّني هذا الحلّ', h:'س', axis:'kW', soc:'البطارية'},
  zh:{title:'电池的一天', sum:'夏季', win:'冬季', play:'播放', pause:'暂停', again:'重播',
   sun:'阳光', bat:'电池', grid:'电网', home:'住宅', chg:'充电', dis:'放电', idle:'待机', imp:'购电', exp:'余电', off:'停电',
   st:{night:'夜间：电网为住宅供电，电池保留储备。', rise:'日出：阳光先为住宅供电。',
    charge:'发电超过用电：余电为电池充电。', full:'电池已满：余电不计入估算。',
    eve:'日落：电池接力供电。', cut:'停电：电网中断，电池维持基本用电。', res:'电池到达储备：电网恢复供电。'},
   cutL:'停电', kitL:'型号', climOff:'基本用电，空调关闭', end:'当天小结', e1:'阳光电量存入电池', e2:'在晚间和停电时释放', e2w:'在晚间释放',
-  e3:'从电网购电，原本需 {x}', note:'SolarMei 模拟，估算：{kwc} kWp，{kwh} kWh 电池，{day}。', dS:'晴朗夏日，一台空调，晚间停电 2 小时', dW:'冬日，无空调', want:'我对此方案感兴趣', h:'时', axis:'kW', soc:'电池'}
+  e3:'从电网购电，原本需 {x}', note:'SolarMei 模拟，估算：{kwc} kWp，{kwh} kWh 电池，{day}。', dS:'晴朗夏日，一台空调，晚间停电 2 小时', dW:'晴朗冬日，无空调（阴天更少）', want:'我对此方案感兴趣', h:'时', axis:'kW', soc:'电池'}
 };
 const LANG = () => { const l = (document.documentElement.lang || 'fr').slice(0, 2); return TX[l] ? l : 'fr'; };
 const num = (v, d, L) => { const s = v.toFixed(d); return (L === 'fr' || L === 'ar') ? s.replace('.', ',') : s; };
