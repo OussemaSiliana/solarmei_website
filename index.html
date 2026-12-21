@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Archivo:wght@900&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261217a">
+<link rel="stylesheet" href="styles.css?v=20261221a">
 <link rel="stylesheet" href="chams.css?v=20261213m" id="chamsCss">
 <link rel="stylesheet" href="bd.css?v=20261214b">
 <script>document.documentElement.classList.add("sm-js");try{var t=localStorage.getItem("smTheme");if(t==="nuit"||t==="bd"||t==="min")document.documentElement.dataset.theme=t;if(t==="bd")document.getElementById("chamsCss").disabled=true}catch(e){}</script>
@@ -127,9 +127,23 @@
      <p class="fd-res" aria-live="polite"></p>
    </div>
    <div class="sols" id="qkSols"></div>
-   <p class="qk-note" data-i18n="qk.note">Prix ferme sur devis, le même pour tous. Nous travaillons avec des installateurs agréés pour la pose, le suivi et le dossier STEG.</p>
+   <p class="qk-note" data-i18n="qk.note">Devis sans engagement, rien à payer avant la signature. Nous travaillons avec des installateurs agréés pour la pose, le suivi et le dossier STEG.</p>
  </div>
 </section>
+
+<!-- 3. Comment ça marche -->
+<section class="alt" id="comprendre" data-pole="use">
+ <div class="wrap">
+   <div class="head">
+     <div class="eyebrow" data-i18n="how.eyebrow">Comment ça marche</div>
+     <h2 data-i18n="how.title">Comment ça marche</h2>
+     <p class="lead" data-i18n="how.lead">Des panneaux qui produisent, un onduleur hybride qui pilote, une batterie qui stocke. Sept schémas, du soleil jusqu'à votre prise.</p>
+   </div>
+   <figure class="sm-fig reveal" data-fig="gain_archi"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_archi-tel.svg?v=4"><img src="images/schemas/gain_archi.svg?v=4" width="720" height="556" alt="" data-i18n-alt="fig.archi" loading="lazy" decoding="async"></picture></figure>
+   <p class="how-links"><a href="#gain-facture"><b data-i18n="how.l1k">Au quotidien</b> <span data-i18n="how.l1">voir la baisse de facture</span></a><a href="#gain-coupure"><b data-i18n="how.l2k">En coupure</b> <span data-i18n="how.l2">voir les heures par gamme</span></a></p>
+ </div>
+</section>
+
 
 <!-- 1 ter. Ce que la batterie apporte : deux services, trois cas (estimations) -->
 <section class="alt apport" id="apport" data-pole="prod">
@@ -138,11 +152,12 @@
      <div class="eyebrow" data-i18n="ap.e">Ce que vous gagnez</div>
      <h2 data-i18n="ap.t">La facture et la coupure, en chiffres.</h2>
    </div>
+   <h3 class="g2-k g2-k--top" id="gain-facture" data-i18n="g2.f.k">1 · La facture, toute l’année</h3>
    <figure class="sm-fig reveal" data-fig="gain_facture"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_facture-tel.svg"><img src="images/schemas/gain_facture.svg" width="960" height="572" alt="" data-i18n-alt="fig.gain" loading="lazy" decoding="async"></picture></figure>
    <div class="g2 g2--one">
 
      <article class="g2-c g2-c--cut">
-       <h3 class="g2-k" data-i18n="g2.c.k">2 · Pendant la coupure, par gamme</h3>
+       <h3 class="g2-k" id="gain-coupure" data-i18n="g2.c.k">2 · En coupure : les heures par gamme</h3>
        <table class="g2-tab">
          <thead><tr><th></th><th data-i18n="g2.c.h1">Frigo, lumières, box, télé</th><th data-i18n="g2.c.h2">+ une clim</th></tr></thead>
          <tbody>
@@ -160,20 +175,6 @@
  </div>
 </section>
 
-
-
-<!-- 3. Comment ça marche -->
-<section class="alt" id="comprendre" data-pole="use">
- <div class="wrap">
-   <div class="head">
-     <div class="eyebrow" data-i18n="how.eyebrow">Comment ça marche</div>
-     <h2 data-i18n="how.title">Comment ça marche</h2>
-     <p class="lead" data-i18n="how.lead">Des panneaux qui produisent, un onduleur hybride qui pilote, une batterie qui stocke. Sept schémas, du soleil jusqu'à votre prise.</p>
-     <p class="bd-link"><a class="btn btn--ghost btn--sm" id="bdLink" href="bd.html"><span data-i18n="bd.link">La bande dessinée</span></a> <a class="btn btn--ghost btn--sm" id="coLink" href="cours.html"><span data-i18n="co.link">Le cours</span></a></p>
-   </div>
-   <figure class="sm-fig reveal" data-fig="gain_archi"><picture><source media="(max-width:700px)" srcset="images/schemas/gain_archi-tel.svg"><img src="images/schemas/gain_archi.svg" width="640" height="570" alt="" data-i18n-alt="fig.archi" loading="lazy" decoding="async"></picture></figure>
- </div>
-</section>
 
 
 <!-- 4 bis. Calculateur -->
@@ -470,8 +471,8 @@
  </div>
 </div>
 
-<script src="script.js?v=20261218a"></script>
-<script src="catalogue.js?v=20261214a"></script>
+<script src="script.js?v=20261221a"></script>
+<script src="catalogue.js?v=20261221a"></script>
 <script src="calc.js?v=20261214a"></script>
 <script src="analytics.js?v=20261212a"></script>
 <script src="materiel.js?v=20261214a"></script>

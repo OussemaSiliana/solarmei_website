@@ -1357,3 +1357,22 @@ html[data-theme="bd"] details.fold>summary{border:2px solid #111;border-radius:6
 
 /* 17/12 : mention installateurs agréés visible sous les solutions */
 .qk-note{display:block;margin:1rem 0 0;max-width:62ch}
+
+/* 21/12 : schéma relié aux chiffres, bouton d'intérêt par gamme */
+.sm-fig[data-fig=gain_archi]{max-width:720px}
+.how-links{display:flex;flex-wrap:wrap;gap:.6rem 1rem;justify-content:center;margin:1.1rem 0 0}
+.how-links a{display:inline-flex;flex-wrap:wrap;gap:.35rem;align-items:baseline;padding:.6rem 1.1rem;border:1.5px solid var(--teal,#2F8784);border-radius:999px;background:#fff;text-decoration:none;color:var(--ink);font-size:1rem;line-height:1.3}
+.how-links a::after{content:"↓";color:var(--copper,#C2540F);font-weight:700}
+.how-links b{color:var(--teal-d,#1F5F5D)}
+.how-links a:hover,.how-links a:focus-visible{border-color:var(--ink)}
+#gain-facture,#gain-coupure{scroll-margin-top:96px}
+.g2-k--top{margin:0 0 .8rem}
+.sol-w{display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.sol-w>.sol{flex:1}
+.sol-int{width:100%;justify-content:center;text-align:center;font-size:.95rem}
+.sol-w:has(.is-dim) .sol-int{opacity:.5}
+.sol-int{white-space:normal;line-height:1.25;padding:.5rem .7rem}
+.sol-h{font-size:.875rem}
+.how-links a::after{content:none}
+.how-links span::after{content:" ↓";color:var(--copper,#C2540F);font-weight:700}
+@media (max-width:700px){.how-links{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.how-links a{display:block;border-radius:14px;padding:.6rem .8rem}.how-links b{display:block}}

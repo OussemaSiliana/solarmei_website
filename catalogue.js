@@ -347,12 +347,15 @@ function smRenderQuick(){
     '<a class="sol"' + (id ? ' data-id="' + id + '"' : '') + ' href="' + (href || '#catGrid') + '"' + (go ? ' onclick="' + go + ';return false"' : '') + '><span class="sol-vis">' + vis + '</span><span class="sol-txt">' +
     '<span class="sol-tags"><span class="sol-brand" dir="ltr">' + esc(brand) + '</span>' + (tag ? '<span class="sol-tag">' + esc(tag) + '</span>' : '') + '</span>' +
     '<b class="sol-name">' + esc(nb(name)) + '</b><span class="sol-kw">' + esc(nb(kw)) + '</span><span class="sol-h">' + esc(nb(h)) + '</span></span></a>';
+  /* Chaque gamme : la carte ouvre la fiche, le bouton pré-remplit la demande. */
+  const cardI = (vis, brand, tag, name, kw, h, go, href, id) => '<div class="sol-w">' + card(vis, brand, tag, name, kw, h, go, href, id) +
+    '<a class="btn btn--ghost btn--sm sol-int" href="#cta" data-int="' + id + '" onclick="smPickKit(\'' + id + '\');return false">' + esc(T('qk.int')) + '</a></div>';
   const P = id => PRODUITS.find(x => x.id === id);
   const kit = (id, name, use) => { const p = P(id); if(!p) return '';
     const brand = smBrand(p, L);
     /* Ligne orange : à quoi sert le kit. Ligne grise : la puissance de secours, ou l'usage pro. */
-    return card(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
-      use || T('qk.kw').replace('{x}', iso(n(QK_KW[id]))), "smOpenProd('" + id + "')", '', id); };
+    return cardI(smVisuel(p), brand, '', name || p.name[L], T('qk.u.' + id),
+      use || T('qk.hrs').replace('{h}', T('g2.c.v' + FD_ROW[id] + 'a')), "smOpenProd('" + id + "')", '', id); };
   let html;
   if(SM_AUD === 'pro'){
     html = kit('sig10', '', T('qk.n4s')) + kit('sm16', '', T('qk.proU2')) + kit('au32') +
